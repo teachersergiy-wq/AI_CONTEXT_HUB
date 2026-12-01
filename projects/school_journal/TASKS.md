@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-11-23.
+Last reviewed by Claude: 2026-12-01.
 
 ## Phase 0 — Decisions and foundation
 | ID | Who | Task | Status |
@@ -43,7 +43,7 @@ Last reviewed by Claude: 2026-11-23.
 |---|---|---|
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
 | T-031 | MVP-1 journal: journals list and lesson dates from Supabase | IN PROGRESS (code merged in PR #8; live sign-in check not yet performed) |
-| T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | REWORK (PR #14; fixes submitted for Claude re-review) |
+| T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | DONE (PR #14 merged 2026-11-28; follow-up T-064 adds the student × lesson dialog) |
 | T-033 | MVP-1 journal: edit/delete lesson, context menu, assessments, export | BLOCKED until T-032 |
 | T-034 | MVP-2: attendance submission | DEFERRED |
 | T-035 | MVP-2: meals and reports | DEFERRED |
@@ -61,25 +61,25 @@ Schedule-model review: ACCEPTED as input to DATA_CONTRACT v1.2. T-070 and later 
 
 | Stage | ID | Who | Task | Status |
 |---|---|---|---|---|
-| A | T-069 | Grok | Add `assessments.in_journal` | ACCEPTED (branch `grok/T-069`; pull request not opened; not applied) |
+| A | T-069 | Grok | Add `assessments.in_journal` and journal-mark RPCs/view fields | DONE (owner reports applied to live database 2026-11-28) |
 | A | T-031L | Owner | Live sign-in check | PLANNED |
 | A | T-060 | Codex | Navigation to journals | ACCEPTED (PR #11) |
-| A | T-062 | Codex | Lesson-to-journal link | ACCEPTED (PR #12) |
-| A | T-063 | Codex | Add a lesson manually | ACCEPTED (PR #13) |
-| A | T-032 | Codex | Lesson window save | REWORK (PR #14) |
-| A | T-061 | Codex | Journal grid | PLANNED (waits for T-069) |
-| A | T-064 | Codex | Student-by-lesson dialog | PLANNED (waits for T-069) |
+| A | T-062 | Codex | Lesson-to-journal link | DONE (PR #12 merged) |
+| A | T-063 | Codex | Add a lesson manually | DONE (PR #13 merged) |
+| A | T-032 | Codex | Lesson window save | DONE (PR #14 merged 2026-11-28) |
+| A | T-061 | ChatGPT | Journal grid | IN PROGRESS (T-069 live dependency reported by owner; implementation not yet submitted) |
+| A | T-064 | ChatGPT | Student-by-lesson dialog | IN PROGRESS (T-069 live dependency reported by owner; implementation not yet submitted) |
 | A | T-033 | Codex | Edit/delete lessons and export | PLANNED |
-| B | T-070 | Grok | Terms, bells, and calendar | PLANNED |
-| B | T-071 | Grok | Weekly schedule and resolvers | PLANNED |
-| B | T-072 | Grok | Lesson status/type, generation, and continuous number | PLANNED |
-| B | T-073 | Grok | Lesson plan and topic shifting | PLANNED |
+| B | T-070 | Grok | Terms, bells, and calendar | PLANNED (sequential) |
+| B | T-071 | Grok | Weekly schedule and resolvers | PLANNED (after T-070) |
+| B | T-072 | Grok | Lesson status/type, generation, and continuous number | PLANNED (after T-071) |
+| B | T-073 | Grok | Lesson plan and topic shifting | PLANNED (after T-072) |
 | B | T-074 | Codex | Home screen with today's schedule | PLANNED |
 | B | T-075 | Codex | Week view | PLANNED |
 | B | T-076 | Codex | Lesson sequence view | PLANNED |
 | B | T-077 | Codex | Lesson-plan editor | PLANNED |
-| C | T-078 | Grok | Day exceptions | PLANNED |
+| C | T-078 | Grok | Day exceptions | PLANNED (after T-073) |
 | C | T-079 | Codex | Day-exceptions editor | PLANNED |
 | C | T-080 | Codex | Schedule setup screens | PLANNED |
-| C | T-081 | Claude | DATA_CONTRACT v1.2 | PLANNED |
+| C | T-081 | ChatGPT | DATA_CONTRACT v1.2 replacement in app repo | BLOCKED (owner-approved `DATA_CONTRACT_v1.2.md` attachment not available in this turn; exact-text replacement and PR # not yet done) |
 
