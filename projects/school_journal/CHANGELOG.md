@@ -48,3 +48,11 @@
 
 ## 2026-10-31
 - Project created by merging school-attendance and school-gradebook.
+
+
+## 2026-12-01 — DATA_CONTRACT v1.2 and journal-grid handoff
+- Recorded the owner's 2026-11-29 acceptance of DATA_CONTRACT v1.2 and the O-1…O-5 default decisions.
+- Updated the Hub contract summary with the v1.2 concepts and the owner-reported live T-069 additions; no database operation was run in this update.
+- Updated task statuses from the owner-provided T-069 report and verified GitHub state: app PRs #12, #13, and #14 are merged; PR #14 merged on 2026-11-28.
+- T-061 and T-064 are tracked IN PROGRESS. T-070, T-071, T-072, T-073 and T-078 remain PLANNED in Grok's sequential order.
+- T-081 remains BLOCKED until the exact owner-supplied `DATA_CONTRACT_v1.2.md` source file is available for a byte-for-byte text replacement in the app repository.
