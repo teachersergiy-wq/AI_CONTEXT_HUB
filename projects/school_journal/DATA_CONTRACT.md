@@ -1,29 +1,37 @@
-# DATA_CONTRACT.md — School Journal (T-013, v1.1 proposed)
+# DATA_CONTRACT — School Journal (Hub summary)
 
-Status: **v0 ACCEPTED (2026-11-01); v1.1 PROPOSED (2026-11-16), awaiting owner confirmation.**
-Scope: core + class journal (stage 1). Attendance/meals after T-011.
-Implemented by Grok in `supabase/` of the app repo. Changes only via Claude + owner.
+Status: **v0 ACCEPTED (2026-11-01); v1.1 ACCEPTED (2026-11-21); v1.2 ACCEPTED by the owner (2026-11-29).**
+Scope: core + class journal (stage 1). Attendance/meals remain later priority.
+The full field-level contract is maintained in `teachersergiy-wq/school_journal/DATA_CONTRACT.md`; the app-repository v1.2 replacement is tracked by T-081.
 
-## Owner answers (2026-11-01) — closed open items
-| Q | Answer |
-|---|---|
-| Q1 Behaviour marks | Starting set of 6 codes (disrupts, talks, uses_phone, rude, active, helps); extensible via dictionary |
-| Q2 Scale | 12-point; kinds: `current`, `independent`, `control`, `thematic`, `board`; `current` is the default. Owner expanded the kinds on 2026-11-15 (T-014) |
-| Q3 Class moves | No history in stage 1 (`students.class_id` only) |
-| Q4 Board work | Either assessment (`kind='board'`) **or** refusal flag (`lesson_records.board_refused`) |
-| Q5 Journal uniqueness | Unique by `(class_id, subject_id, teacher_id)`, matching the current database constraint; no schema change (owner decision, 2026-11-16). With one user there is one journal. For multiple visible journals for the same class and subject, the picker shows the teacher's name (T-050) |
+## v1.2 accepted — concise summary
 
-## Current access model
-Only the owner account is active. The `teacher` role is prepared but inactive; there are no teacher accounts yet (T-050). The application never filters data by teacher or role; access is restricted only by the database through Row-Level Security. Row-Level Security helper functions live in the `private` schema, which is not exposed in the Data API.
+The accepted v1.2 extends the contract with these entities and concepts:
+- **Terms / semesters** — the teaching periods used to scope schedules and lessons.
+- **Bell schedules** — the standard lesson start/end times for a term.
+- **Non-teaching days** — holidays and breaks on which scheduled lessons are not generated.
+- **Weekly schedules with effective dates** — recurring teacher/class/subject slots, valid from specified dates.
+- **Lesson status, kind, and type** — distinguish held, planned, cancelled, replaced/substituted and the relevant lesson classification.
+- **Lesson plans and topic shifting** — planned topics follow the accepted replacement/extra-lesson rules without changing held lessons.
+- **Day exceptions** — date-specific schedule and bell-time overrides.
 
-Full field-level contract (Ukrainian) lives in the app repository: `teachersergiy-wq/school_journal/DATA_CONTRACT.md`.
-That file is the authoritative version after the owner answers.
+The owner also accepted default decisions O-1…O-5 on 2026-11-29:
+1. A database check prevents two subjects of one class occupying the same slot.
+2. The journal grid shows held and planned lessons through today; future lessons are available through a switch.
+3. The no-assessments-for-an-absent-student rule is enforced in the database as well as the application.
+4. Saturday lessons are allowed when the schedule contains entries.
+5. A replaced or substituted lesson may have an optional note.
 
-## Key schema consequences of Q4
-- Removed simple boolean `board_work`.
-- Added `lesson_records.board_refused boolean default false`.
-- Board grade goes into `assessments` with `kind = 'board'`.
-- Mutual exclusion: refused flag and board assessment cannot both be set.
+## Stable journal rules carried forward
 
-## Next
-Owner ACCEPTs the contract → Grok starts T-020 (core schema) on branch `grok/T-020`.
+- The absence marker `н` is lesson-specific and independent of daily attendance.
+- Assessment kinds: `current`, `independent`, `control`, `thematic`, `board`; `current` is the default; grades use the 1–12 scale.
+- Only the teacher chooses which assessment appears in a journal cell, or chooses none.
+- Board assessment and board refusal are mutually exclusive.
+- Journal uniqueness remains `(class_id, subject_id, teacher_id)`.
+- Student data in development and tests must be synthetic only.
+- Access is enforced by Supabase Row-Level Security; the app must not replace database authorization with client-side filtering.
+
+## Database implementation note
+
+Grok owns schema, migrations, RLS, seed data, and SQL views under `supabase/` in the app repository. The reported live T-069 implementation adds `journal_assessment_id`, `journal_value`, `journal_kind` to `v_lesson_window`, `in_journal` to assessment JSON, and authenticated RPCs `set_journal_mark(assessment_id)` and `clear_journal_mark(lesson_id, student_id)`. This implementation state is owner-reported for 2026-11-28 and is not independently re-queried in this Hub update.
