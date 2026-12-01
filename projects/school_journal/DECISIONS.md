@@ -95,6 +95,10 @@
 **Decision:** (1) A student marked absent cannot have assessments for that lesson, and a student with assessments cannot be marked absent; the application enforces this and shows a friendly message. (2) A cancelled lesson behaves like a replaced one: it is not counted in the continuous lesson number and does not consume a planned topic. (3) A lesson the owner teaches for another teacher is recorded in a journal for that class and subject under the owner's name, with its own topic, outside the plan; a "conducted by" field is considered with T-050.
 **Decided by:** owner.
 
+## 2026-11-29 — DATA_CONTRACT v1.2 accepted
+**Decision:** the owner accepted contract v1.2 (terms, bell schedule, non-teaching days, weekly schedule with effective dates, lesson status/kind/type, lesson plan with topic shifting, day exceptions) together with the default decisions O-1…O-5: a database check against two subjects of one class in one slot; the journal grid shows held and planned lessons up to today (future ones on a switch); the rule that an absent student has no assessments is also enforced in the database; Saturday lessons are allowed when the schedule has entries; a replaced or substituted lesson has an optional note.
+**Decided by:** owner.
+
 ## Not decided yet
 - Who merges into `main` after a task is accepted.
 - `WORKFLOW.md` v1 is proposed by Claude and applies unless the owner objects.
