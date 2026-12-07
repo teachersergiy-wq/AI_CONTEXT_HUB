@@ -1,7 +1,7 @@
 # TODO — School Journal
 
 - [x] DATA_CONTRACT ACCEPTED.
-- [x] T-005 Supabase Free project created (`dtpyvyedcptdkdsowmco`, `eu-central-1`).
+- [x] T-005 Supabase Free project created (`jhvlgjjpwtxpxmshdqza`, `eu-west-2`).
 - [x] T-020 merged to `main` (PR #1).
 - [x] Core schema + `save_lesson_record` RPC applied to live Supabase.
 - [x] `v_lesson_window` migration applied (history version `20261101195655`); `security_invoker=true` verified.
