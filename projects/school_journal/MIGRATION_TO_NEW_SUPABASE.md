@@ -92,11 +92,10 @@
 - Actions → Supabase keep-alive → Run workflow.
 - Готово, коли: запуск зелений, у журналі запуску `HTTP status: 200`, без попередження «будильник ще не налаштований».
 
-### [ ] S11 · Claude · Прибрати старий ref
-- Знайти `dtpyvyedcptdkdsowmco` в обох репозиторіях: `school_journal` (README, `docs/`, `.env.example`) і `AI_CONTEXT_HUB` (`projects/school_journal/*`, зокрема PROJECT_CONTEXT, CURRENT_STATE, DECISIONS, TODO, TASKS, WORKFLOW, `tasks/`), замінити на `jhvlgjjpwtxpxmshdqza`.
-- Також оновити в хабі згадки про старий акаунт і організацію Supabase.
-- Оформити окремим PR на кожен репозиторій (потрібен запис у GitHub; інакше видати список файлів власнику).
-- Готово, коли: обидва PR створено і злито.
+### [x] S11 · Claude · Прибрати старий ref
+- `school_journal`: PR #22 злито — ref/регіон замінено в `docs/APPLY_CHECKLIST.md` і `docs/NEXT_STEPS.md`; історичні `docs/RLS_TEST_REPORT.md` і `docs/T-023A_HANDOFF.md` навмисно не змінено; решта файлів чисті.
+- `AI_CONTEXT_HUB`: PR #19 злито — ref/організацію/регіон замінено в `PROJECT_CONTEXT.md`, `CURRENT_STATE.md`, `TODO.md`, `tasks/T-005.md`, `tasks/T-023A.md`; історичні `DECISIONS.md`, `CHANGELOG.md`, `DATABASE_APPLY_REPORT.md` навмисно не змінено.
+- Готово, коли: обидва PR створено і злито. **Виконано.**
 
 ### [ ] S12 · Власник · Сигнал Grok
 - Повідомити Grok: T-070 застосовано й перевірено на новій базі, можна починати T-071.
@@ -116,4 +115,5 @@
 | 06.12.2026 | S9 | Claude | security.sql: спершу FAIL п.11 (anon EXECUTE на 4 функції private через PUBLIC, USAGE немає); in_journal.sql 6/6 PASS (з відкатом); t070_dictionaries.sql ALL PASSED, залишків 0 |
 | 06.12.2026 | S9 | Claude | T-023C (Grok) прийнято, міграція 20261206120000 застосована; security.sql п.13: 9/9 pass; RLS під JWT власника читає дані, сторонній бачить 0. S9 закрито |
 | 07.12.2026 | S10 | власник + Claude | Workflow keepalive.yml використовує vars (не Secrets) `SJ_SUPABASE_URL` і `SJ_SUPABASE_ANON_KEY`. Запуск #12 (ручний) і #13: success, HTTP status: 200, попередження про ненастроєний будильник немає (перевірено GPT у журналах Actions). У логах Supabase нової бази виклики POST /rest/v1/rpc/keepalive зі статусом 200 (перевірено Claude). Вкладку Variables напряму не переглядали. S10 закрито |
+| 07.12.2026 | S11 | Claude | school_journal PR #22 злито (ref/регіон у APPLY_CHECKLIST.md, NEXT_STEPS.md; історичні RLS_TEST_REPORT.md, T-023A_HANDOFF.md не чіпались). AI_CONTEXT_HUB PR #19 злито 22:02 UTC (ref/організація/регіон у PROJECT_CONTEXT.md, CURRENT_STATE.md, TODO.md, tasks/T-005.md, tasks/T-023A.md; історичні DECISIONS.md, CHANGELOG.md, DATABASE_APPLY_REPORT.md не чіпались). S11 закрито |
 Кінець.
