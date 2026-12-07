@@ -15,8 +15,8 @@
 - Branch `grok/T-023-docs` + PR contains RLS test checklist, keep-alive and backup/export docs.
 
 ## Database (VERIFIED)
-- Project: `school_journal` / ref `dtpyvyedcptdkdsowmco`.
-- Organization: `yijbifjfvujcwzeqwzfd` | Free | `eu-central-1` (Frankfurt) | `ACTIVE_HEALTHY` | PostgreSQL 17.11.
+- Project: `school_journal` / ref `jhvlgjjpwtxpxmshdqza`.
+- Organization: `pnpmwnmaxvnsgtlgsema` | Free | `eu-west-2` (London) | `ACTIVE_HEALTHY` | PostgreSQL 17.11.
 - Applied migrations:
   - `20261101190138_core_schema` — history version `20261101194215`.
   - `20261101190500_save_lesson_record_rpc` — history version `20261101194221`.
@@ -37,7 +37,7 @@
 ## Security / Quality — VERIFIED (2026-11-14; updated 2026-11-21)
 - T-007 is DONE. The owner's screenshot showed “Allow new users to sign up”, “Allow manual linking”, and “Allow anonymous sign-ins” disabled; “Confirm email” enabled; and the Save button inactive.
 - In the Data API settings screenshot, the exposed schemas were `graphql_public` and `public`; `private` was not exposed. The owner disabled “Automatically expose new tables”.
-- T-023A was accepted by Claude at pull request #2 head `06dddbb`, merged, and applied by Claude to live project `dtpyvyedcptdkdsowmco` on 2026-11-14 through the Supabase integration. Migration: `20261101232000_security_hardening`; migration history version: `20261114200113`.
+- T-023A was accepted by Claude at pull request #2 head `06dddbb`, merged, and applied by Claude to live project `jhvlgjjpwtxpxmshdqza` on 2026-11-14 through the Supabase integration. Migration: `20261101232000_security_hardening`; migration history version: `20261114200113`.
 - Catalog reads and tests in a rolled-back transaction verified that `anon` has no privileges on any table, view, or the `public` schema.
 - Row-Level Security is enabled on all 11 tables. All 31 policies apply only to `authenticated`.
 - Helper functions are in `private`; old copies in `public` are absent. A role change through the API is rejected by the column privilege, including for the owner.
