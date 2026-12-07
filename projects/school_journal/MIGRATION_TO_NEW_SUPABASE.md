@@ -86,11 +86,11 @@
 - Готово, коли: жодного `FAIL`/помилки; для T-070 — повідомлення `ALL PASSED`. Результати в журнал.
 - Примітка: `execute_sql` повертає лише останній запит і не показує NOTICE, тому тести проганяються одним блоком (in_journal — у транзакції з відкатом). Окрім того, п. 11 у `security.sql` спочатку падав; виправлено міграцією `20261206120000_revoke_private_fn_execute.sql` (Grok, T-023C), застосовано 06.12.2026.
 
-### [ ] S10 · Власник · Секрети GitHub і keepalive
+### [x] S10 · Власник · Змінні GitHub і keepalive
 - Settings → API: скопіювати Project URL та `anon` ключ.
-- GitHub Secrets: оновити `SJ_SUPABASE_URL` і ключ (точні імена перевірити в `.github/workflows/keepalive.yml` та `.env.example`).
-- Actions → keepalive → Run workflow.
-- Готово, коли: запуск зелений.
+- Workflow `.github/workflows/keepalive.yml` бере значення зі **змінних репозиторію** (Variables, не Secrets): `SJ_SUPABASE_URL` і `SJ_SUPABASE_ANON_KEY`.
+- Actions → Supabase keep-alive → Run workflow.
+- Готово, коли: запуск зелений, у журналі запуску `HTTP status: 200`, без попередження «будильник ще не налаштований».
 
 ### [ ] S11 · Claude · Прибрати старий ref
 - Знайти `dtpyvyedcptdkdsowmco` в обох репозиторіях: `school_journal` (README, `docs/`, `.env.example`) і `AI_CONTEXT_HUB` (`projects/school_journal/*`, зокрема PROJECT_CONTEXT, CURRENT_STATE, DECISIONS, TODO, TASKS, WORKFLOW, `tasks/`), замінити на `jhvlgjjpwtxpxmshdqza`.
@@ -115,4 +115,5 @@
 | 06.12.2026 | S8 | Claude | застосовано seed.sql (додатково, потрібен для demo) і seed_demo.sql; classes 1, students 10, subjects 2, behavior_marks 6, journals 1, lessons 5, lesson_records 50, assessments 8, terms 1, bell_slots 7, calendar_days 3 |
 | 06.12.2026 | S9 | Claude | security.sql: спершу FAIL п.11 (anon EXECUTE на 4 функції private через PUBLIC, USAGE немає); in_journal.sql 6/6 PASS (з відкатом); t070_dictionaries.sql ALL PASSED, залишків 0 |
 | 06.12.2026 | S9 | Claude | T-023C (Grok) прийнято, міграція 20261206120000 застосована; security.sql п.13: 9/9 pass; RLS під JWT власника читає дані, сторонній бачить 0. S9 закрито |
+| 07.12.2026 | S10 | власник + Claude | Workflow keepalive.yml використовує vars (не Secrets) `SJ_SUPABASE_URL` і `SJ_SUPABASE_ANON_KEY`. Запуск #12 (ручний) і #13: success, HTTP status: 200, попередження про ненастроєний будильник немає (перевірено GPT у журналах Actions). У логах Supabase нової бази виклики POST /rest/v1/rpc/keepalive зі статусом 200 (перевірено Claude). Вкладку Variables напряму не переглядали. S10 закрито |
 Кінець.
