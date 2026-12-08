@@ -1,5 +1,9 @@
 # Changelog — School Journal
 
+## 2026-12-08 — T-071 reviewed
+- Claude reviewed `grok/T-071` through four rework rounds. Blockers fixed: `btree_gist` moved to schema `extensions`; exclusion test uses a second class; demo data and cleanup made safe (marker only). Owner decisions applied: no subgroups, teacher filter for the owner, slots without a bell shown with empty times.
+- Draft PR opened; nothing applied to the live database; dry-run pending.
+
 ## 2026-11-21 — DATA_CONTRACT v1.1, database verification, demo data, and Pages
 - The owner confirmed DATA_CONTRACT v1.1 on 2026-11-21. The acceptance status update in the app repository is proposed in PR #10.
 - The live database has nine applied migrations: `20261101190138_core_schema`, `20261101190500_save_lesson_record_rpc`, `20261101215100_v_lesson_window`, `20261101220000_handle_new_user`, `20261101232000_security_hardening` (2026-11-14), `20261114220000_board_exclusivity` (2026-11-17), `20261117010000_assessment_kinds_independent_control` (2026-11-17), `20261118000000_revoke_trigger_fn_execute` (2026-11-21), and `20261118000100_keepalive` (2026-11-21).
