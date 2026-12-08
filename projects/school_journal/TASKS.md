@@ -71,7 +71,7 @@ Schedule-model review: ACCEPTED as input to DATA_CONTRACT v1.2. T-070 and later 
 | A | T-064 | Codex | Student-by-lesson dialog | PLANNED (waits for T-069) |
 | A | T-033 | Codex | Edit/delete lessons and export | PLANNED |
 | B | T-070 | Grok | Terms, bells, and calendar | PLANNED |
-| B | T-071 | Grok | Weekly schedule and resolvers | PLANNED |
+| B | T-071 | Grok | Weekly schedule and resolvers | REVIEW (branch `grok/T-071`, head `d27fdb7`; draft PR; Claude static review: no remarks; dry-run pending; not applied) |
 | B | T-072 | Grok | Lesson status/type, generation, and continuous number | PLANNED |
 | B | T-073 | Grok | Lesson plan and topic shifting | PLANNED |
 | B | T-074 | Codex | Home screen with today's schedule | PLANNED |
