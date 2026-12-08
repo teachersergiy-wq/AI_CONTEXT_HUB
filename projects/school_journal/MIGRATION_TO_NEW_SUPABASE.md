@@ -97,8 +97,13 @@
 - `AI_CONTEXT_HUB`: PR #19 злито — ref/організацію/регіон замінено в `PROJECT_CONTEXT.md`, `CURRENT_STATE.md`, `TODO.md`, `tasks/T-005.md`, `tasks/T-023A.md`; історичні `DECISIONS.md`, `CHANGELOG.md`, `DATABASE_APPLY_REPORT.md` навмисно не змінено.
 - Готово, коли: обидва PR створено і злито. **Виконано.**
 
-### [ ] S12 · Власник · Сигнал Grok
+### [x] S12 · Власник · Сигнал Grok
 - Повідомити Grok: T-070 застосовано й перевірено на новій базі, можна починати T-071.
+- **Виконано:** власник дав сигнал; Grok підготував T-071 (гілка `grok/T-071`), міграцію застосовано до нової бази 08.12.2026 (див. журнал). Перенесення завершено.
+
+## Після перенесення (поза кроками S0–S12)
+- T-071 застосовано на новій базі (08.12.2026). Файл міграції злито в `main` school_journal (PR #23, 08.12.2026).
+- Наступні міграції (T-072+) приймає Claude і застосовує після сигналу власника; журнал для них — у `TASKS.md`.
 
 ## Журнал
 | Дата | Крок | Акаунт | Результат |
@@ -116,4 +121,5 @@
 | 06.12.2026 | S9 | Claude | T-023C (Grok) прийнято, міграція 20261206120000 застосована; security.sql п.13: 9/9 pass; RLS під JWT власника читає дані, сторонній бачить 0. S9 закрито |
 | 07.12.2026 | S10 | власник + Claude | Workflow keepalive.yml використовує vars (не Secrets) `SJ_SUPABASE_URL` і `SJ_SUPABASE_ANON_KEY`. Запуск #12 (ручний) і #13: success, HTTP status: 200, попередження про ненастроєний будильник немає (перевірено GPT у журналах Actions). У логах Supabase нової бази виклики POST /rest/v1/rpc/keepalive зі статусом 200 (перевірено Claude). Вкладку Variables напряму не переглядали. S10 закрито |
 | 07.12.2026 | S11 | Claude | school_journal PR #22 злито (ref/регіон у APPLY_CHECKLIST.md, NEXT_STEPS.md; історичні RLS_TEST_REPORT.md, T-023A_HANDOFF.md не чіпались). AI_CONTEXT_HUB PR #19 злито 22:02 UTC (ref/організація/регіон у PROJECT_CONTEXT.md, CURRENT_STATE.md, TODO.md, tasks/T-005.md, tasks/T-023A.md; історичні DECISIONS.md, CHANGELOG.md, DATABASE_APPLY_REPORT.md не чіпались). S11 закрито |
+| 08.12.2026 | S12 / T-071 | власник + Claude | Власник дав вказівку застосувати T-071. Міграцію `20261208090000_schedule_entries.sql` (school_journal PR #23, прийнята Claude після перегляду) застосовано до нової бази під іменем `schedule_entries`: таблиця `schedule_entries`, `btree_gist` у схемі `extensions`, тригери (збіг вчителя, O-1), RLS, функції `get_day_schedule(date, uuid)` і `get_week_schedule(date, uuid)`. Демо-запис: вівторок, слот 3, «[ДЕМО] 101», 2026-09-01…2026-12-24 (1 рядок). `t071_schedule.sql`: виконався без виключень (тимчасових рядків не лишилося); перевірки безпеки: 9 пунктів `security.sql` + 4 додаткові T-071 = 13/13 pass. S12 закрито, перенесення завершено |
 Кінець.
