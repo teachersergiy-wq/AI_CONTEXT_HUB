@@ -13,8 +13,8 @@ Last reviewed by Claude: 2026-12-08 (GitHub states checked against PR history; d
 | [T-003](tasks/T-003.md) | Owner | Locate legacy sources, without real student data | PLANNED |
 | [T-004](tasks/T-004.md) | Owner | Create the repository `school_journal` | DONE (2026-11-01; stays PUBLIC, see DECISIONS) |
 | [T-005](tasks/T-005.md) | Owner + Claude | Create the separate free Supabase project | DONE (2026-11-01; migrated to a new free project 2026-12-06/07, see `MIGRATION_TO_NEW_SUPABASE.md`) |
-| [T-006](tasks/T-006.md) | Claude proposes, Owner decides | Free hosting and keep-alive | IN PROGRESS (OLD DB: Pages workflow and keep-alive applied. NEW DB: `ops.keepalive()` exists and anon can execute it, checked 2026-12-08. Owner steps remain on the new project: repository variables `SJ_SUPABASE_URL` and `SJ_SUPABASE_ANON_KEY` pointing to the new project, expose `ops` in Data API, manual workflow run) |
-| — | Owner + Claude | Site URL and redirect URLs | IN PROGRESS (GitHub Pages is deployed; Owner must set Auth Site URL and Redirect URLs on the NEW project; invitation link previously pointed to localhost) |
+| [T-006](tasks/T-006.md) | Claude proposes, Owner decides | Free hosting and keep-alive | IN PROGRESS (OLD DB: Pages workflow and keep-alive applied. NEW DB: `ops.keepalive()` exists and anon can execute it, checked 2026-12-08. The deployed site now runs in live mode against the NEW DB (checked 2026-12-08), so the repository variables are in place. Owner steps remain: expose `ops` in Data API, manual run of the keep-alive workflow) |
+| — | Owner + Claude | Site URL and redirect URLs | IN PROGRESS (GitHub Pages is deployed; Owner must set Auth Site URL and Redirect URLs on the NEW project; invitation link previously pointed to localhost; confirmed again 2026-12-08: the recovery email on the NEW DB redirected to localhost:3000, so Site URL is still the default) |
 | [T-007](tasks/T-007.md) | Owner | Disable public signup in Supabase Auth | DONE on OLD DB (verified 2026-11-14 from the owner's screenshot: new-user signup, manual linking, and anonymous sign-ins disabled; email confirmation enabled). NEW DB: Auth settings not yet verified; Owner must re-check and send a screenshot |
 | [T-008](tasks/T-008.md) | Owner | Public-repository safeguards: secret scanning, push protection, branch protection on `main` | DONE (VERIFIED 2026-11-08) |
 
@@ -44,7 +44,7 @@ Last reviewed by Claude: 2026-12-08 (GitHub states checked against PR history; d
 | ID | Task | Status |
 |---|---|---|
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
-| T-031 | MVP-1 journal: journals list and lesson dates from Supabase | IN PROGRESS (code merged in PR #8; live sign-in check not yet performed, see T-031L) |
+| T-031 | MVP-1 journal: journals list and lesson dates from Supabase | ACCEPTED (code merged in PR #8; live sign-in on the NEW DB verified 2026-12-08, see T-031L) |
 | T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | ACCEPTED (PR #14 merged 2026-11-28; CI passed, 17 tests; awaits live-database verification on the NEW DB, see T-031L) |
 | T-033 | MVP-1 journal: edit/delete lesson, context menu, assessments, export | PLANNED (no longer blocked: T-032 is merged) |
 | T-034 | MVP-2: attendance submission | DEFERRED |
@@ -65,7 +65,7 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | Stage | ID | Who | Task | Status |
 |---|---|---|---|---|
 | A | T-069 | Grok | Add `assessments.in_journal` | DONE (PR #15 merged 2026-11-28; migration `20261122000000_assessment_in_journal.sql` applied to the NEW DB in package M3, 2026-12-06) |
-| A | T-031L | Owner | Live sign-in check on the NEW DB | PLANNED |
+| A | T-031L | Owner | Live sign-in check on the NEW DB | DONE (owner verified 2026-12-08: sign-in on the NEW DB works, journals list and lesson window open without errors; Auth log shows last sign-in 2026-12-08 10:25 UTC, role owner; the owner set a new password through the SQL Editor because the old one did not carry over) |
 | A | T-060 | Codex | Navigation to journals | DONE (PR #11 merged 2026-11-27) |
 | A | T-062 | Codex | Lesson-to-journal link | DONE (PR #12 merged 2026-11-28) |
 | A | T-063 | Codex | Add a lesson manually | DONE (PR #13 merged 2026-11-28) |
