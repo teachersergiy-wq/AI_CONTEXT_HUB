@@ -71,7 +71,7 @@ Schedule-model review: ACCEPTED as input to DATA_CONTRACT v1.2. T-070 and later 
 | A | T-064 | Codex | Student-by-lesson dialog | PLANNED (waits for T-069) |
 | A | T-033 | Codex | Edit/delete lessons and export | PLANNED |
 | B | T-070 | Grok | Terms, bells, and calendar | PLANNED |
-| B | T-071 | Grok | Weekly schedule and resolvers | PLANNED |
+| B | T-071 | Grok | Weekly schedule and resolvers | DONE (applied to new database 2026-12-08; school_journal PR #23 (`schedule_entries` migration) merged into `main` 2026-12-08; `t071_schedule.sql` executed without exceptions; security checks 13/13 pass; demo schedule record: Tuesday, 3rd lesson; contract: school_journal PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08) |
 | B | T-072 | Grok | Lesson status/type, generation, and continuous number | PLANNED |
 | B | T-073 | Grok | Lesson plan and topic shifting | PLANNED |
 | B | T-074 | Codex | Home screen with today's schedule | PLANNED |
