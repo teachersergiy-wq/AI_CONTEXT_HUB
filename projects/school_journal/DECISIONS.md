@@ -95,6 +95,11 @@
 **Decision:** (1) A student marked absent cannot have assessments for that lesson, and a student with assessments cannot be marked absent; the application enforces this and shows a friendly message. (2) A cancelled lesson behaves like a replaced one: it is not counted in the continuous lesson number and does not consume a planned topic. (3) A lesson the owner teaches for another teacher is recorded in a journal for that class and subject under the owner's name, with its own topic, outside the plan; a "conducted by" field is considered with T-050.
 **Decided by:** owner.
 
+## 2026-12-08 — Weekly schedule rules (T-071)
+**Decision:** (a) No class subgroups: two journals of one class cannot take the same weekday and slot with overlapping validity (O-1 stays as implemented by a check). (b) The owner can see the schedule of all teachers or pick one teacher (for example, the owner); a teacher sees only their own. (c) A schedule entry in a slot without a bell row is still shown, with empty start and end times.
+**Consequence:** `get_day_schedule(p_day, p_teacher_id default null)` and `get_week_schedule(p_week_start, p_teacher_id default null)`; null means everything allowed by RLS; the app never filters by role, it only passes the chosen teacher. `btree_gist` must live in schema `extensions`, not `public`. Recorded in DATA_CONTRACT decisions 17–19.
+**Decided by:** owner.
+
 ## Not decided yet
 - Who merges into `main` after a task is accepted.
 - `WORKFLOW.md` v1 is proposed by Claude and applies unless the owner objects.
