@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-11-23.
+Last reviewed by Claude: 2026-12-08.
 
 ## Phase 0 — Decisions and foundation
 | ID | Who | Task | Status |
@@ -11,7 +11,7 @@ Last reviewed by Claude: 2026-11-23.
 | T-002 | Claude | Create `projects/school_journal/`, update `PROJECTS.md`, mark old projects as merged | DONE (2026-10-31) |
 | [T-003](tasks/T-003.md) | Owner | Locate legacy sources, without real student data | PLANNED |
 | [T-004](tasks/T-004.md) | Owner | Create the repository `school_journal` | DONE (2026-11-01; stays PUBLIC, see DECISIONS) |
-| [T-005](tasks/T-005.md) | Owner + Claude | Create the separate free Supabase project | DONE (2026-11-01) |
+| [T-005](tasks/T-005.md) | Owner + Claude | Create the separate free Supabase project | DONE (2026-11-01; migrated to a new free project 2026-12-06/07, see `MIGRATION_TO_NEW_SUPABASE.md`) |
 | [T-006](tasks/T-006.md) | Claude proposes, Owner decides | Free hosting and keep-alive | IN PROGRESS (Pages workflow and keep-alive migrations applied; Owner steps remain: repository variables, expose `ops` in Data API, manual workflow run, Supabase Auth Site URL and Redirect URLs) |
 | — | Owner + Claude | Site URL and redirect URLs | IN PROGRESS (GitHub Pages is deployed; Owner still must set Supabase Auth Site URL and Redirect URLs; invitation link previously pointed to localhost) |
 | [T-007](tasks/T-007.md) | Owner | Disable public signup in Supabase Auth | DONE (verified 2026-11-14 from the owner's screenshot: new-user signup, manual linking, and anonymous sign-ins disabled; email confirmation enabled; Save inactive) |
@@ -23,7 +23,7 @@ Last reviewed by Claude: 2026-11-23.
 | [T-010](tasks/T-010.md) | Claude + Owner | Open journal questions | DONE in the contract (2026-11-01); UI points (edit/delete, context menu) still open |
 | [T-012](tasks/T-012.md) | Claude | Roles and permissions matrix | PARTIAL (contract section 5; to be simplified for one user in T-014) |
 | [T-013](tasks/T-013.md) | Claude (Grok reviews) | `DATA_CONTRACT.md` v0 | DONE (ACCEPTED 2026-11-01) |
-| [T-014](tasks/T-014.md) | Claude + Owner | Contract v1.1: teacher-ready single user, journal uniqueness, assessment kinds, record decisions | DONE (owner accepted DATA_CONTRACT v1.1 on 2026-11-21) |
+| [T-014](tasks/T-014.md) | Claude + Owner | Contract v1.1: teacher-ready single user, journal uniqueness, assessment kinds, record decisions | DONE (owner accepted DATA_CONTRACT v1.1 on 2026-11-21; since updated to v1.3, see T-081 row) |
 | [T-011](tasks/T-011.md) | Claude + Owner | Attendance and meals details | DEFERRED |
 
 ## Phase 2 — Database (Grok)
@@ -42,9 +42,9 @@ Last reviewed by Claude: 2026-11-23.
 | ID | Task | Status |
 |---|---|---|
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
-| T-031 | MVP-1 journal: journals list and lesson dates from Supabase | IN PROGRESS (code merged in PR #8; live sign-in check not yet performed) |
-| T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | REWORK (PR #14; fixes submitted for Claude re-review) |
-| T-033 | MVP-1 journal: edit/delete lesson, context menu, assessments, export | BLOCKED until T-032 |
+| T-031 | MVP-1 journal: journals list and lesson dates from Supabase | IN PROGRESS (code merged in PR #8; live sign-in check not yet performed, see T-031L) |
+| T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | ACCEPTED (PR #14 merged 2026-11-28; CI passed, 17 tests; awaits live-database verification, see T-031L) |
+| T-033 | MVP-1 journal: edit/delete lesson, context menu, assessments, export | PLANNED (no longer blocked: T-032 is merged) |
 | T-034 | MVP-2: attendance submission | DEFERRED |
 | T-035 | MVP-2: meals and reports | DEFERRED |
 
@@ -61,16 +61,16 @@ Schedule-model review: ACCEPTED as input to DATA_CONTRACT v1.2. T-070 and later 
 
 | Stage | ID | Who | Task | Status |
 |---|---|---|---|---|
-| A | T-069 | Grok | Add `assessments.in_journal` | ACCEPTED (branch `grok/T-069`; pull request not opened; not applied) |
+| A | T-069 | Grok | Add `assessments.in_journal` | DONE (PR #15 merged 2026-11-28; migration `20261122000000_assessment_in_journal.sql` applied to the new database in package M3, 2026-12-06) |
 | A | T-031L | Owner | Live sign-in check | PLANNED |
 | A | T-060 | Codex | Navigation to journals | ACCEPTED (PR #11) |
 | A | T-062 | Codex | Lesson-to-journal link | ACCEPTED (PR #12) |
 | A | T-063 | Codex | Add a lesson manually | ACCEPTED (PR #13) |
-| A | T-032 | Codex | Lesson window save | REWORK (PR #14) |
-| A | T-061 | Codex | Journal grid | PLANNED (waits for T-069) |
-| A | T-064 | Codex | Student-by-lesson dialog | PLANNED (waits for T-069) |
+| A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
+| A | T-061 | Codex | Journal grid | PLANNED (no longer blocked: T-069 is done) |
+| A | T-064 | Codex | Student-by-lesson dialog | PLANNED (no longer blocked: T-069 is done) |
 | A | T-033 | Codex | Edit/delete lessons and export | PLANNED |
-| B | T-070 | Grok | Terms, bells, and calendar | PLANNED |
+| B | T-070 | Grok | Terms, bells, and calendar | DONE (migration `20261201090000_schedule_dictionaries.sql` applied to the new database 2026-12-06) |
 | B | T-071 | Grok | Weekly schedule and resolvers | DONE (applied to new database 2026-12-08; school_journal PR #23 (`schedule_entries` migration) merged into `main` 2026-12-08; `t071_schedule.sql` executed without exceptions; security checks 13/13 pass; demo schedule record: Tuesday, 3rd lesson; contract: school_journal PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08) |
 | B | T-072 | Grok | Lesson status/type, generation, and continuous number | PLANNED |
 | B | T-073 | Grok | Lesson plan and topic shifting | PLANNED |
@@ -81,5 +81,5 @@ Schedule-model review: ACCEPTED as input to DATA_CONTRACT v1.2. T-070 and later 
 | C | T-078 | Grok | Day exceptions | PLANNED |
 | C | T-079 | Codex | Day-exceptions editor | PLANNED |
 | C | T-080 | Codex | Schedule setup screens | PLANNED |
-| C | T-081 | Claude | DATA_CONTRACT v1.2 | PLANNED |
+| C | T-081 | Claude | DATA_CONTRACT v1.2 (Stage C: day exceptions and schedule setup) | PLANNED (interim update to v1.3 merged 2026-12-08, PR #25, recording T-071 as implemented in §4.15 and §§5–6; full Stage C contract still waits on T-078–T-080) |
 
