@@ -21,3 +21,6 @@
 - [x] **T-008:** GitHub secret scanning and push protection enabled; `main` requires PRs and forbids force pushes (VERIFIED 2026-11-08).
 - [ ] T-006 free PWA hosting.
 - [ ] App MVP (ChatGPT) after contract + DB stable and security dependencies accepted.
+- [ ] T-071: Claude dry-run in a rolled-back transaction, then verdict ACCEPTED.
+- [ ] T-071: after merge, apply the migration once, run `seed_demo.sql`, then `t071_schedule.sql` (Claude).
+- [ ] Follow-up: test with a second real teacher profile (get_day_schedule filter and RLS) when one exists (T-050).
