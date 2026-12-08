@@ -65,3 +65,7 @@ Detailed SQL and Advisor findings: [DATABASE_APPLY_REPORT.md](DATABASE_APPLY_REP
 4. Perform T-031 live sign-in verification; real credentials are checked by the owner.
 5. Implement T-032 lesson-window behavior and saving through `save_lesson_record`.
 6. Test two-teacher isolation when T-050 is enabled; define the free backup/export cadence (T-043).
+
+## T-071 weekly schedule (REVIEW, 2026-12-08)
+- Branch `grok/T-071`, head `d27fdb7`, draft PR. NOT applied to the live database. VERIFIED: Claude static review only; dry-run pending.
+- Note: the sections above were last updated 2026-11-21 and do not yet reflect the migration to the new Supabase project (S0–S10) or T-070. A separate sync will follow from Claude.
