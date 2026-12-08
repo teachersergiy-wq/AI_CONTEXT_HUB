@@ -23,7 +23,7 @@ Last reviewed by Claude: 2026-12-08.
 | [T-010](tasks/T-010.md) | Claude + Owner | Open journal questions | DONE in the contract (2026-11-01); UI points (edit/delete, context menu) still open |
 | [T-012](tasks/T-012.md) | Claude | Roles and permissions matrix | PARTIAL (contract section 5; to be simplified for one user in T-014) |
 | [T-013](tasks/T-013.md) | Claude (Grok reviews) | `DATA_CONTRACT.md` v0 | DONE (ACCEPTED 2026-11-01) |
-| [T-014](tasks/T-014.md) | Claude + Owner | Contract v1.1: teacher-ready single user, journal uniqueness, assessment kinds, record decisions | DONE (owner accepted DATA_CONTRACT v1.1 on 2026-11-21; superseded by v1.2 and v1.3, see T-081 row) |
+| [T-014](tasks/T-014.md) | Claude + Owner | Contract v1.1: teacher-ready single user, journal uniqueness, assessment kinds, record decisions | DONE (owner accepted DATA_CONTRACT v1.1 on 2026-11-21; since updated to v1.3, see T-081 row) |
 | [T-011](tasks/T-011.md) | Claude + Owner | Attendance and meals details | DEFERRED |
 
 ## Phase 2 — Database (Grok)
@@ -81,4 +81,5 @@ Schedule-model review: ACCEPTED as input to DATA_CONTRACT v1.2. T-070 and later 
 | C | T-078 | Grok | Day exceptions | PLANNED |
 | C | T-079 | Codex | Day-exceptions editor | PLANNED |
 | C | T-080 | Codex | Schedule setup screens | PLANNED |
-| C | T-081 | Claude | DATA_CONTRACT v1.2 | DONE (superseded by v1.3, school_journal PR #25, merged 2026-12-08) |
+| C | T-081 | Claude | DATA_CONTRACT v1.2 (Stage C: day exceptions and schedule setup) | PLANNED (interim update to v1.3 merged 2026-12-08, PR #25, recording T-071 as implemented in §4.15 and §§5–6; full Stage C contract still waits on T-078–T-080) |
+
