@@ -98,3 +98,10 @@
 ## Not decided yet
 - Who merges into `main` after a task is accepted.
 - `WORKFLOW.md` v1 is proposed by Claude and applies unless the owner objects.
+
+## 2026-12-08 — D4: Absence and assessments
+**Decision:** A student cannot be marked absent ("н") for a lesson while the student has assessments for that lesson. The teacher must delete the assessments first, then mark the student absent. The app shows: "Спочатку видаліть оцінки, потім позначайте учня відсутнім."
+**Enforcement:** in the application (UI) only. The database enforces a different rule: `lesson_records_absent_clears_marks` (an absent student has no homework, notebook, textbook, notes, board refusal, or late minutes). No trigger links assessments to absence.
+**Verified:** observed by the owner on the live site (NEW DB) on 2026-12-08.
+**Follow-up (not scheduled):** add a database trigger if several clients or teachers appear (T-050).
+**Source:** owner confirmation 2026-12-08.
