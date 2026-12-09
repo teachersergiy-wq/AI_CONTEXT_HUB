@@ -4,6 +4,7 @@
 |---|---|---|---|
 | mustang | Mustang | teachersergiy-wq/mustang | active |
 | tutor-schedule | Tutor Schedule | teachersergiy-wq/Rozklad | active |
+| r0zklad | Rozklad development environment | teachersergiy-wq/r0zklad | development |
 | school_journal | School Journal — class journal (priority), attendance and meals | teachersergiy-wq/school_journal (repository to be created by the owner) | active-planning |
 | school-attendance | School Attendance / Meals | merged into school_journal on 2026-10-31 | merged (historical) |
 | school-gradebook | School Gradebook / Class Journal | merged into school_journal on 2026-10-31 | merged (historical) |

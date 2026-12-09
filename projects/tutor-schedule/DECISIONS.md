@@ -56,3 +56,11 @@ Status: active.
 
 ## QA boundary
 Decision: static checks and transactional DB tests can be verified automatically here; live browser/device behavior must be treated as human verification when unavailable.
+
+
+## 2026-12-10 — Нова рольова модель репозиторіїв
+Decision: власник визначив Rozklad як стабільну версію (GitHub Pages з гілки `stable`), а r0zklad — як середовище розробки та експериментів.
+Decision: рішення від 2026-09-26 про ролі репозиторіїв замінено цим рішенням; історичний запис збережено без видалення.
+Decision: старі посилання учнів на r0zklad більше не потрібні.
+Reason: відокремити стабільний застосунок від експериментальної розробки.
+Status: active; рішення від 2026-09-26 щодо ролей репозиторіїв — superseded.
