@@ -1,5 +1,11 @@
 # Changelog — School Journal
 
+## 2026-12-10 — Hub sync after PR #26/#27 and NEW database check
+- School Journal PR #26 (DATA_CONTRACT fixes and owner decisions 17–19) and PR #27 (T-061 journal grid) were merged on 2026-12-09. PR #27 is the T-061 work rebased onto the current `main` with the missing `journal-grid.css`, `main.js` grid screen and tests added; CI passed. The owner confirmed the grid works on the deployed site.
+- PR #17 and PR #24 were closed without merge as superseded (T-090, done by ChatGPT, verified by Claude).
+- Claude re-checked the NEW Supabase project `jhvlgjjpwtxpxmshdqza` read-only: 13 migrations through `schedule_entries`; RLS on all 15 public tables; 41 policies, none for role `public`; `anon` has only `ops.keepalive()`; `authenticated` cannot change `profiles.role`; one confirmed owner account; demo data present. Security Advisor: only the leaked-password warning.
+- Still open: Auth settings of the NEW project (signup off) need an owner screenshot (T-007); Auth `Site URL` / Redirect URLs; exposing `ops` and the manual keep-alive run (T-006); behavioural RLS re-run (T-023B).
+
 ## 2026-11-21 — DATA_CONTRACT v1.1, database verification, demo data, and Pages
 - The owner confirmed DATA_CONTRACT v1.1 on 2026-11-21. The acceptance status update in the app repository is proposed in PR #10.
 - The live database has nine applied migrations: `20261101190138_core_schema`, `20261101190500_save_lesson_record_rpc`, `20261101215100_v_lesson_window`, `20261101220000_handle_new_user`, `20261101232000_security_hardening` (2026-11-14), `20261114220000_board_exclusivity` (2026-11-17), `20261117010000_assessment_kinds_independent_control` (2026-11-17), `20261118000000_revoke_trigger_fn_execute` (2026-11-21), and `20261118000100_keepalive` (2026-11-21).
