@@ -1,10 +1,11 @@
 # Changelog — School Journal
 
-## 2026-12-10 — Hub sync after PR #26/#27 and NEW database check
+## 2026-12-10 — Hub sync after PR #26/#27, NEW database check, T-072 card
 - School Journal PR #26 (DATA_CONTRACT fixes and owner decisions 17–19) and PR #27 (T-061 journal grid) were merged on 2026-12-09. PR #27 is the T-061 work rebased onto the current `main` with the missing `journal-grid.css`, `main.js` grid screen and tests added; CI passed. The owner confirmed the grid works on the deployed site.
 - PR #17 and PR #24 were closed without merge as superseded (T-090, done by ChatGPT, verified by Claude).
 - Claude re-checked the NEW Supabase project `jhvlgjjpwtxpxmshdqza` read-only: 13 migrations through `schedule_entries`; RLS on all 15 public tables; 41 policies, none for role `public`; `anon` has only `ops.keepalive()`; `authenticated` cannot change `profiles.role`; one confirmed owner account; demo data present. Security Advisor: only the leaked-password warning.
-- Still open: Auth settings of the NEW project (signup off) need an owner screenshot (T-007); Auth `Site URL` / Redirect URLs; exposing `ops` and the manual keep-alive run (T-006); behavioural RLS re-run (T-023B).
+- DATA_CONTRACT v1.3 is ACCEPTED by the owner (2026-12-10). Per the contract, signup on the NEW project was found enabled and was disabled on 2026-12-09, and Site URL / Redirect URLs were corrected the same day; the keep-alive workflow runs succeeded on 2026-12-07. The owner repeated on 2026-12-10 that the Auth checks were done; no screenshot is stored, so these are recorded as the owner's statements.
+- Task card `tasks/T-072.md` written for Grok (lesson status/type, `generate_lessons`, continuous number, extended schedule functions and grid view columns). Not started.
 
 ## 2026-11-21 — DATA_CONTRACT v1.1, database verification, demo data, and Pages
 - The owner confirmed DATA_CONTRACT v1.1 on 2026-11-21. The acceptance status update in the app repository is proposed in PR #10.
