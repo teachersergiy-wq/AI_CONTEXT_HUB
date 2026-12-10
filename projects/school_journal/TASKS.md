@@ -46,7 +46,7 @@ Last reviewed by Claude: 2026-12-10 (GitHub states checked against PR history; d
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
 | T-031 | MVP-1 journal: journals list and lesson dates from Supabase | ACCEPTED (code merged in PR #8; live sign-in on the NEW DB verified 2026-12-08, see T-031L) |
 | T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | ACCEPTED (PR #14 merged 2026-11-28; CI passed, 17 tests; awaits live-database verification on the NEW DB, see T-031L) |
-| T-033 | MVP-1 journal: edit/delete lesson, context menu, assessments, export | PLANNED (no longer blocked: T-032 is merged) |
+| [T-033](tasks/T-033.md) | MVP-1 journal: edit/delete lesson, context menu, export | PLANNED (card written 2026-12-10; starts after T-064 is merged, same file `src/main.js`) |
 | T-034 | MVP-2: attendance submission | DEFERRED |
 | T-035 | MVP-2: meals and reports | DEFERRED |
 
@@ -71,8 +71,8 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | A | T-063 | Codex | Add a lesson manually | DONE (PR #13 merged 2026-11-28) |
 | A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
 | A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is temporary, based on `assessments.kind`, and moves to `lessons.work_type` after T-072) |
-| A | T-064 | Codex | Student-by-lesson dialog | PLANNED (no longer blocked: T-069 is done; replaces the temporary grid-cell navigation from T-061; card still to be written) |
-| A | T-033 | Codex | Edit/delete lessons and export | PLANNED |
+| A | [T-064](tasks/T-064.md) | Codex | Student-by-lesson dialog | PLANNED (card written 2026-12-10, ready to start; branch `codex/T-064`; replaces the temporary grid-cell navigation from T-061) |
+| A | [T-033](tasks/T-033.md) | Codex | Edit/delete lessons, context menu and export | PLANNED (card written 2026-12-10; after T-064) |
 | A | T-090 | ChatGPT | Close superseded PRs #17 and #24 with comments | DONE (2026-12-09; verified by Claude: both closed, not merged, one comment each) |
 | B | T-070 | Grok | Terms, bells, and calendar | DONE (PR #18 merged 2026-12-04; migration `20261201090000_schedule_dictionaries.sql` applied to the NEW DB 2026-12-06) |
 | B | T-071 | Grok | Weekly schedule and resolvers | DONE (PR #23 merged 2026-12-08; `schedule_entries` migration applied to the NEW DB 2026-12-08, 1 demo entry present; `t071_schedule.sql` without exceptions and security checks 13/13 pass; re-run by Claude 2026-12-09 per DATA_CONTRACT §9; contract: PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08; owner decisions 17–19 merged via PR #26 on 2026-12-09, PR #24 closed as superseded) |
