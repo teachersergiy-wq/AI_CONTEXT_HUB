@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-12-10 (GitHub states checked against PR history; database states checked read-only on the new project `jhvlgjjpwtxpxmshdqza`).
+Last reviewed by Claude: 2026-12-10 (GitHub states checked against PR history; database states checked on the new project `jhvlgjjpwtxpxmshdqza`).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Phase 0 — Decisions and foundation
@@ -30,12 +30,12 @@ Last reviewed by Claude: 2026-12-10 (GitHub states checked against PR history; d
 ## Phase 2 — Database (Grok)
 | ID | Task | Status |
 |---|---|---|
-| T-020 | Core schema, RPC, view, Auth trigger, starter seed | DONE (OLD DB: live schema with hardening. NEW DB: all migrations re-applied 2026-12-06, 12 migrations through `revoke_private_fn_execute`; 13 with `schedule_entries`, checked 2026-12-10) |
+| T-020 | Core schema, RPC, view, Auth trigger, starter seed | DONE (OLD DB: live schema with hardening. NEW DB: all migrations re-applied 2026-12-06, 12 migrations through `revoke_private_fn_execute`; 14 with `schedule_entries` and `lesson_status_generation`, checked 2026-12-10) |
 | T-021 | Journal schema | DONE (delivered in T-020; hardened after T-023A; board_exclusivity applied; NEW DB: applied 2026-12-06) |
 | [T-023A](tasks/T-023A.md) | **Security hardening migration (P0), keeps teacher policies** | DONE (OLD DB: applied 2026-11-14, history version `20261114200113`. NEW DB: `security_hardening` applied 2026-12-06, history version `20261206112808`) |
 | T-023C | Revoke anon/PUBLIC EXECUTE on `private` functions | DONE (school_journal PR #20 merged 2026-12-06; NEW DB: `revoke_private_fn_execute` applied 2026-12-06; anon has no EXECUTE on `private` functions, checked 2026-12-08) |
-| [T-023B](tasks/T-023B.md) | Row-Level Security verification: owner, anonymous user, non-owner | DONE on OLD DB (Claude verified 2026-11-17 and 2026-11-21). NEW DB: static state re-checked 2026-12-10 (RLS on for all 15 public tables, 41 policies, none for role `public`, anon has no grants except `ops.keepalive()`, `authenticated` cannot update `profiles.role`); `security.sql` 9/9 and the T-069/T-070/T-071 tests were re-run by Claude on 2026-12-09 per DATA_CONTRACT §9; a full behavioural re-run of the owner/anon/no-profile matrix is NOT done. Two-teacher isolation remains untested under T-050 |
-| [T-024](tasks/T-024.md) | Synthetic demo data | DONE (OLD DB: applied 2026-11-17. NEW DB: present, checked 2026-12-10: 1 journal, 5 lessons with `[ДЕМО]` prefix, 50 records, 10 assessments (8 on 2026-12-08), 10 students) |
+| [T-023B](tasks/T-023B.md) | Row-Level Security verification: owner, anonymous user, non-owner | DONE on OLD DB (Claude verified 2026-11-17 and 2026-11-21). NEW DB: static state re-checked 2026-12-10 after T-072 (RLS on for all 15 public tables, `anon` has no grants except `ops.keepalive()`, `authenticated` cannot update `profiles.role`); `security.sql` 9/9 and the T-069/T-070/T-071 tests were re-run by Claude on 2026-12-09 per DATA_CONTRACT §9; a full behavioural re-run of the owner/anon/no-profile matrix is NOT done. Two-teacher isolation remains untested under T-050 |
+| [T-024](tasks/T-024.md) | Synthetic demo data | DONE (OLD DB: applied 2026-11-17. NEW DB: present, checked 2026-12-10: 1 journal, 5 lessons with `[ДЕМО]` prefix (now all `held`), 50 records, 10 assessments (8 on 2026-12-08), 10 students) |
 | T-022 | Attendance and meals schema | DEFERRED (after T-011) |
 | T-025 | Report views | DEFERRED (after T-022) |
 | T-050 | Enable several teachers: custom SMTP, invitations, owner screen to assign journals, two-teacher RLS test, privacy requirements | DEFERRED (when the owner decides) |
@@ -46,7 +46,7 @@ Last reviewed by Claude: 2026-12-10 (GitHub states checked against PR history; d
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
 | T-031 | MVP-1 journal: journals list and lesson dates from Supabase | ACCEPTED (code merged in PR #8; live sign-in on the NEW DB verified 2026-12-08, see T-031L) |
 | T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | ACCEPTED (PR #14 merged 2026-11-28; CI passed, 17 tests; awaits live-database verification on the NEW DB, see T-031L) |
-| T-033 | MVP-1 journal: edit/delete lesson, context menu, assessments, export | PLANNED (no longer blocked: T-032 is merged) |
+| [T-033](tasks/T-033.md) | MVP-1 journal: edit/delete lesson, context menu, export | PLANNED (card written 2026-12-10; starts after T-064 is merged, same file `src/main.js`) |
 | T-034 | MVP-2: attendance submission | DEFERRED |
 | T-035 | MVP-2: meals and reports | DEFERRED |
 
@@ -70,20 +70,21 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | A | T-062 | Codex | Lesson-to-journal link | DONE (PR #12 merged 2026-11-28) |
 | A | T-063 | Codex | Add a lesson manually | DONE (PR #13 merged 2026-11-28) |
 | A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
-| A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is temporary, based on `assessments.kind`, and moves to `lessons.work_type` after T-072) |
-| A | T-064 | Codex | Student-by-lesson dialog | PLANNED (no longer blocked: T-069 is done; replaces the temporary grid-cell navigation from T-061; card still to be written) |
-| A | T-033 | Codex | Edit/delete lessons and export | PLANNED |
+| A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is still temporary, based on `assessments.kind`; `lessons.work_type` now exists, see the T-061b row) |
+| A | T-061b | Codex | Grid highlighting by `lessons.work_type`; UI to set lesson status and work type | PLANNED (unblocked by T-072, applied 2026-12-10; card still to be written) |
+| A | [T-064](tasks/T-064.md) | Codex | Student-by-lesson dialog | PLANNED (card written 2026-12-10, ready to start; branch `codex/T-064`; replaces the temporary grid-cell navigation from T-061) |
+| A | [T-033](tasks/T-033.md) | Codex | Edit/delete lessons, context menu and export | PLANNED (card written 2026-12-10; after T-064) |
 | A | T-090 | ChatGPT | Close superseded PRs #17 and #24 with comments | DONE (2026-12-09; verified by Claude: both closed, not merged, one comment each) |
 | B | T-070 | Grok | Terms, bells, and calendar | DONE (PR #18 merged 2026-12-04; migration `20261201090000_schedule_dictionaries.sql` applied to the NEW DB 2026-12-06) |
 | B | T-071 | Grok | Weekly schedule and resolvers | DONE (PR #23 merged 2026-12-08; `schedule_entries` migration applied to the NEW DB 2026-12-08, 1 demo entry present; `t071_schedule.sql` without exceptions and security checks 13/13 pass; re-run by Claude 2026-12-09 per DATA_CONTRACT §9; contract: PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08; owner decisions 17–19 merged via PR #26 on 2026-12-09, PR #24 closed as superseded) |
-| B | [T-072](tasks/T-072.md) | Grok | Lesson status/type, generation, and continuous number | PLANNED (card written 2026-12-10, ready for Grok; branch `grok/T-072`; not applied until Claude's verdict ACCEPTED and the owner's signal) |
-| B | T-073 | Grok | Lesson plan and topic shifting | PLANNED (after T-072) |
-| B | T-074 | Codex | Home screen with today's schedule | PLANNED |
+| B | [T-072](tasks/T-072.md) | Grok | Lesson status/type, generation, and continuous number | DONE (PR #29 merged 2026-12-10, head `59d5a3e`; Claude verdict ACCEPTED after a dry run of the migration and checks in a rolled-back transaction on the live project; migration `20261210090000_lesson_status_generation` applied by Claude on 2026-12-10, history version `20261210061551`; the five demo lessons are `held`; `generate_lessons` has NOT been called, so no generated lessons exist yet; Grok's own tests (`t072_lessons.sql`) were not run by the executor and were not read line by line by Claude) |
+| B | T-073 | Grok | Lesson plan and topic shifting | PLANNED (unblocked by T-072; card still to be written) |
+| B | T-074 | Codex | Home screen with today's schedule | PLANNED (note: `get_day_schedule` computes the continuous number over the whole term on every call; check speed on a real term) |
 | B | T-075 | Codex | Week view | PLANNED |
 | B | T-076 | Codex | Lesson sequence view | PLANNED |
 | B | T-077 | Codex | Lesson-plan editor | PLANNED |
 | C | T-078 | Grok | Day exceptions | PLANNED |
 | C | T-079 | Codex | Day-exceptions editor | PLANNED |
 | C | T-080 | Codex | Schedule setup screens | PLANNED |
-| C | T-081 | Claude | DATA_CONTRACT: v1.2 then v1.3, Stage C still to come | IN PROGRESS (v1.2 merged 2026-12-04, PR #16; v1.3 merged 2026-12-06, PR #19, ACCEPTED by the owner 2026-12-10; PR #21 aligned it with the migration log; PR #25 recorded T-071 in §4.15 and §§5–6; PR #26 (2026-12-09) corrected the rights matrix and recorded decisions 17–19; full Stage C contract waits on T-078–T-080) |
+| C | T-081 | Claude | DATA_CONTRACT: v1.2 then v1.3, Stage C still to come | IN PROGRESS (v1.2 merged 2026-12-04, PR #16; v1.3 merged 2026-12-06, PR #19, ACCEPTED by the owner 2026-12-10, PR #28; PR #21 aligned it with the migration log; PR #25 recorded T-071 in §4.15 and §§5–6; PR #26 (2026-12-09) corrected the rights matrix and recorded decisions 17–19; the contract's "current database state" section should record T-072; full Stage C contract waits on T-078–T-080) |
 | — | Grok | Trigger "an absent student cannot have assessments" (owner decision O-3, variant a, 2026-12-10) | PLANNED (card still to be written; separate from T-072) |

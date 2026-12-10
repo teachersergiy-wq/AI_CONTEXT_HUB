@@ -1,11 +1,17 @@
 # Changelog — School Journal
 
+## 2026-12-10 (morning) — T-072 accepted and applied; task cards T-064 and T-033
+- Grok delivered T-072 (school_journal PR #29, merged 2026-12-10, head `59d5a3e`). Grok reported only a commit; the tests were not run by the executor.
+- Claude read the migration and ran it together with checks inside one transaction on the live project, then rolled it back (verified afterwards that nothing had changed): the five existing lessons became `held`; `generate_lessons` created 16 lessons and skipped 1 calendar day, a second call created 0; records and held lessons stayed unchanged; the continuous number had no gaps and gave NULL for cancelled and replaced lessons; bell times were found for all lessons; the day and week schedule returned the new fields; `v_lesson_window` returned the new columns; `anon` could not execute any new function or read the view.
+- Verdict ACCEPTED. After the owner's signal Claude applied `20261210090000_lesson_status_generation` to `jhvlgjjpwtxpxmshdqza` (history version `20261210061551`) and re-checked: 14 migrations, 5 lessons `held`, 50 records unchanged, 4 functions executable by `authenticated` only with a pinned `search_path`, RLS on all 15 tables, Security Advisor only the leaked-password warning. `generate_lessons` was not called on the live project.
+- Task cards `tasks/T-064.md` (student-by-lesson dialog) and `tasks/T-033.md` (edit/delete lessons, context menu, CSV export) were written for Codex; T-033 starts after T-064. New open items: T-061b (grid highlighting by `lessons.work_type` and UI to set status and work type), T-073 card, card for the owner's O-3 trigger.
+
 ## 2026-12-10 — Hub sync after PR #26/#27, NEW database check, T-072 card
 - School Journal PR #26 (DATA_CONTRACT fixes and owner decisions 17–19) and PR #27 (T-061 journal grid) were merged on 2026-12-09. PR #27 is the T-061 work rebased onto the current `main` with the missing `journal-grid.css`, `main.js` grid screen and tests added; CI passed. The owner confirmed the grid works on the deployed site.
 - PR #17 and PR #24 were closed without merge as superseded (T-090, done by ChatGPT, verified by Claude).
 - Claude re-checked the NEW Supabase project `jhvlgjjpwtxpxmshdqza` read-only: 13 migrations through `schedule_entries`; RLS on all 15 public tables; 41 policies, none for role `public`; `anon` has only `ops.keepalive()`; `authenticated` cannot change `profiles.role`; one confirmed owner account; demo data present. Security Advisor: only the leaked-password warning.
 - DATA_CONTRACT v1.3 is ACCEPTED by the owner (2026-12-10). Per the contract, signup on the NEW project was found enabled and was disabled on 2026-12-09, and Site URL / Redirect URLs were corrected the same day; the keep-alive workflow runs succeeded on 2026-12-07. The owner repeated on 2026-12-10 that the Auth checks were done; no screenshot is stored, so these are recorded as the owner's statements.
-- Task card `tasks/T-072.md` written for Grok (lesson status/type, `generate_lessons`, continuous number, extended schedule functions and grid view columns). Not started.
+- Task card `tasks/T-072.md` written for Grok (lesson status/type, `generate_lessons`, continuous number, extended schedule functions and grid view columns).
 
 ## 2026-11-21 — DATA_CONTRACT v1.1, database verification, demo data, and Pages
 - The owner confirmed DATA_CONTRACT v1.1 on 2026-11-21. The acceptance status update in the app repository is proposed in PR #10.
