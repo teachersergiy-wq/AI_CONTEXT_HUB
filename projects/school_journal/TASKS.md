@@ -72,19 +72,19 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
 | A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is still temporary, based on `assessments.kind`; `lessons.work_type` now exists, see the T-061b row) |
 | A | T-061b | Codex | Grid highlighting by `lessons.work_type`; UI to set lesson status and work type | PLANNED (unblocked by T-072, applied 2026-12-10; card still to be written) |
-| A | [T-064](tasks/T-064.md) | Codex | Student-by-lesson dialog | PLANNED (card written 2026-12-10, ready to start; branch `codex/T-064`; replaces the temporary grid-cell navigation from T-061) |
-| A | [T-033](tasks/T-033.md) | Codex | Edit/delete lessons, context menu and export | PLANNED (card written 2026-12-10; after T-064) |
+| A | [T-064](tasks/T-064.md) | ChatGPT | Student-by-lesson dialog | IN PROGRESS (card written 2026-12-10 and given to ChatGPT by the owner the same day, branch `chatgpt/T-064`; the card was corrected on 2026-12-10: the absence marker is the Cyrillic «н»; replaces the temporary grid-cell navigation from T-061) |
+| A | [T-033](tasks/T-033.md) | Codex or ChatGPT (same executor as T-064) | Edit/delete lessons, context menu and export | PLANNED (card written 2026-12-10; after T-064) |
 | A | T-090 | ChatGPT | Close superseded PRs #17 and #24 with comments | DONE (2026-12-09; verified by Claude: both closed, not merged, one comment each) |
 | B | T-070 | Grok | Terms, bells, and calendar | DONE (PR #18 merged 2026-12-04; migration `20261201090000_schedule_dictionaries.sql` applied to the NEW DB 2026-12-06) |
 | B | T-071 | Grok | Weekly schedule and resolvers | DONE (PR #23 merged 2026-12-08; `schedule_entries` migration applied to the NEW DB 2026-12-08, 1 demo entry present; `t071_schedule.sql` without exceptions and security checks 13/13 pass; re-run by Claude 2026-12-09 per DATA_CONTRACT §9; contract: PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08; owner decisions 17–19 merged via PR #26 on 2026-12-09, PR #24 closed as superseded) |
 | B | [T-072](tasks/T-072.md) | Grok | Lesson status/type, generation, and continuous number | DONE (PR #29 merged 2026-12-10, head `59d5a3e`; Claude verdict ACCEPTED after a dry run of the migration and checks in a rolled-back transaction on the live project; migration `20261210090000_lesson_status_generation` applied by Claude on 2026-12-10, history version `20261210061551`; the five demo lessons are `held`; `generate_lessons` has NOT been called, so no generated lessons exist yet; Grok's own tests (`t072_lessons.sql`) were not run by the executor and were not read line by line by Claude) |
-| B | T-073 | Grok | Lesson plan and topic shifting | PLANNED (unblocked by T-072; card still to be written) |
+| B | [T-073](tasks/T-073.md) | Grok | Lesson plan and topic shifting | PLANNED (card written 2026-12-10, ready for Grok; branch `grok/T-073`; not applied until Claude's verdict ACCEPTED and the owner's signal) |
 | B | T-074 | Codex | Home screen with today's schedule | PLANNED (note: `get_day_schedule` computes the continuous number over the whole term on every call; check speed on a real term) |
 | B | T-075 | Codex | Week view | PLANNED |
 | B | T-076 | Codex | Lesson sequence view | PLANNED |
-| B | T-077 | Codex | Lesson-plan editor | PLANNED |
+| B | T-077 | Codex | Lesson-plan editor | PLANNED (after T-073) |
 | C | T-078 | Grok | Day exceptions | PLANNED |
 | C | T-079 | Codex | Day-exceptions editor | PLANNED |
 | C | T-080 | Codex | Schedule setup screens | PLANNED |
 | C | T-081 | Claude | DATA_CONTRACT: v1.2 then v1.3, Stage C still to come | IN PROGRESS (v1.2 merged 2026-12-04, PR #16; v1.3 merged 2026-12-06, PR #19, ACCEPTED by the owner 2026-12-10, PR #28; PR #21 aligned it with the migration log; PR #25 recorded T-071 in §4.15 and §§5–6; PR #26 (2026-12-09) corrected the rights matrix and recorded decisions 17–19; the contract's "current database state" section should record T-072; full Stage C contract waits on T-078–T-080) |
-| — | Grok | Trigger "an absent student cannot have assessments" (owner decision O-3, variant a, 2026-12-10) | PLANNED (card still to be written; separate from T-072) |
+| — | [T-091](tasks/T-091.md) | Grok | Trigger "an absent student cannot have assessments" (owner decision O-3, variant a, 2026-12-10) | PLANNED (card written 2026-12-10, ready for Grok; branch `grok/T-091`; Claude checks the live data for violations before applying) |
