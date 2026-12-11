@@ -6,7 +6,7 @@ Last reviewed by Claude: 2026-12-11 (GitHub states checked against PR history, P
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-11) — check here before starting anything
-Already DONE, do **not** redo: T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied).
+Already DONE, do **not** redo: T-064 (PR #30, owner-confirmed on the site), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied).
 
 | Order | ID | Who | Why now |
 |---|---|---|---|
@@ -85,7 +85,7 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
 | A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is still temporary, based on `assessments.kind`; `lessons.work_type` now exists, see the T-061b row) |
 | A | T-061b | Codex | Grid highlighting by `lessons.work_type`; UI to set lesson status and work type | PLANNED, unblocked (T-072 applied 2026-12-10; card still to be written by Claude) |
-| A | [T-064](tasks/T-064.md) | ChatGPT | Student-by-lesson dialog | DONE (PR #30 merged 2026-12-11, branch `chatgpt/T-064`, head `24e6f53`; reviewed by Claude: app code only, uses the existing RPCs `set_journal_mark`/`clear_journal_mark`, tests included, no migration needed; replaces the temporary grid-cell navigation from T-061; a live check of the dialog by the owner is not yet recorded) |
+| A | [T-064](tasks/T-064.md) | ChatGPT | Student-by-lesson dialog | DONE (PR #30 merged 2026-12-11, branch `chatgpt/T-064`, head `24e6f53`; reviewed by Claude: app code only, uses the existing RPCs `set_journal_mark`/`clear_journal_mark`, tests included, no migration needed; replaces the temporary grid-cell navigation from T-061; the owner confirmed on 2026-12-11 that on the deployed site a mark can be set and changed in the journal grid; clearing a mark was not reported; not checked by Claude in a browser) |
 | A | [T-033](tasks/T-033.md) | Codex or ChatGPT (same executor as T-064) | Edit/delete lessons, context menu and export | PLANNED, unblocked (see Phase 3 row) |
 | A | T-090 | ChatGPT | Close superseded PRs #17 and #24 with comments | DONE (2026-12-09; verified by Claude: both closed, not merged, one comment each) |
 | B | T-070 | Grok | Terms, bells, and calendar | DONE (PR #18 merged 2026-12-04; migration `20261201090000_schedule_dictionaries.sql` applied to the NEW DB 2026-12-06) |
