@@ -12,8 +12,8 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 | Order | ID | Why |
 |---|---|---|
-| 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **DONE — PR #35 merged, migration `t092_lesson_numbering` applied to the live database (12.12.2026). Security Advisor: no new warnings (only the pre-existing, unrelated `auth_leaked_password_protection`).** |
-| 2 | [T-094](tasks/T-094.md) | Colleague's name on replaced and substitution lessons, `add_substitution_lesson`, `set_lesson_replaced`, two replacement reports, the automatic "held" rule, **and (D7) the kind change extra ↔ regular; an extra lesson no longer takes a plan topic** (section I). **Can start now — T-092 applied.** |
+| 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **DONE — PR #35 merged, migration `t092_lesson_numbering` applied to the live database (12.12.2026).** |
+| 2 | [T-094](tasks/T-094.md) | Colleague's name on replaced and substitution lessons, `add_substitution_lesson`, `set_lesson_replaced`, two replacement reports, the automatic "held" rule, **and (D7) the kind change extra ↔ regular; an extra lesson no longer takes a plan topic** (section I). **IN PROGRESS — branch `grok/T-094`.** |
 | 3 | [T-078](tasks/T-078.md) | Day overrides, shortened bells, `get_bell_schedule`, `generate_lessons` update and its preview |
 
 **Application queue (ChatGPT or Codex)** — one executor per task; the tasks edit the same screens, so each PR rebases on the previous merge:
@@ -33,8 +33,9 @@ Claude: T-081 (contract text: D5, D6 and D7, plus T-072, T-073, T-091, **T-092**
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
 
 ## Note
-Full historical rows for Phases 0–4 and the Schedule table remain as last reviewed by Claude (2026-12-12). T-092 status update:
+Full historical rows for Phases 0–4 and the Schedule table remain as last reviewed by Claude (2026-12-12).
 
 | ID | Who | Task | Status |
 |---|---|---|---|
-| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5): whole school year; only regular planned/held; `v_lesson_numbers`; columns on `v_lesson_window` | **DONE** — PR #35 merged (squash), migration `t092_lesson_numbering` applied to `jhvlgjjpwtxpxmshdqza` on 12.12.2026 by Claude, owner's signal given. Security Advisor clean (no new warnings). T-094 may start. |
+| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5) | **DONE** — PR #35, applied 12.12.2026 |
+| [T-094](tasks/T-094.md) | Grok | Replacements, reports, auto-held (D6), kind extra↔regular (D7) | **IN PROGRESS** — branch `grok/T-094` (started 2026-12-12) |
