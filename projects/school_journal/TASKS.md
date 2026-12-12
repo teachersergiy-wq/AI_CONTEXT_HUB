@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-12-12 (GitHub states checked against PR history, PRs #29–#32 merged, no open PRs; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 16 migrations, the last one `absent_without_assessments`; cards T-078 and T-061b written 2026-12-12).
+Last reviewed by Claude: 2026-12-12 (GitHub states checked against PR history, PRs #29–#32 merged, PR #33 reviewed and ACCEPTED; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 16 migrations, the last one `absent_without_assessments`; cards T-078 and T-061b written 2026-12-12).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-12) — check here before starting anything
@@ -11,7 +11,7 @@ Already DONE, do **not** redo: T-064 (PR #30, owner-confirmed on the site), T-07
 | Order | ID | Who | Why now |
 |---|---|---|---|
 | 1 | [T-078](tasks/T-078.md) | Grok | Card ready (2026-12-12): day overrides, shortened bells, effective-day schedule functions, `generate_lessons` update |
-| 2 | [T-033](tasks/T-033.md) | ChatGPT | REVIEW — PR #33 open; CI run #103 passed |
+| 2 | [T-033](tasks/T-033.md) | ChatGPT | ACCEPTED by Claude (PR #33, head `6dbba86`); waiting for the owner's smoke test, then merge (squash) |
 | 3 | [T-061b](tasks/T-061b.md) | Codex | PLANNED; wait until T-033 is merged or coordinate rebase |
 | 4 | T-074–T-077 | Codex | Backend ready: T-072 and T-073 live; cards not written yet |
 | — | T-081 | Claude | Record T-072, T-073, T-091 in the contract's "current database state" section |
@@ -60,7 +60,7 @@ Only one executor per task. Before taking a task, the executor sets it to IN PRO
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
 | T-031 | MVP-1 journal: journals list and lesson dates from Supabase | ACCEPTED (code merged in PR #8; live sign-in on the NEW DB verified 2026-12-08, see T-031L) |
 | T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | ACCEPTED (PR #14 merged 2026-11-28; CI passed, 17 tests; awaits live-database verification on the NEW DB, see T-031L) |
-| [T-033](tasks/T-033.md) | MVP-1 journal: edit/delete lesson, context menu, export | REVIEW (PR #33; CI run #103 passed; awaiting Claude review and owner smoke test) |
+| [T-033](tasks/T-033.md) | MVP-1 journal: edit/delete lesson, context menu, export | ACCEPTED by Claude 2026-12-12 (PR #33, head `6dbba86`, CI passed); awaiting the owner's smoke test at 360 px, then squash merge. Non-blocking remarks for follow-up: export order by `student.number` as in the grid, CSV formula-injection guard, modal focus handling, wording of the date-change confirmation |
 | T-034 | MVP-2: attendance submission | DEFERRED |
 | T-035 | MVP-2: meals and reports | DEFERRED |
 
@@ -86,8 +86,8 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
 | A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is still temporary, based on `assessments.kind`; `lessons.work_type` now exists, see the T-061b row) |
 | A | [T-061b](tasks/T-061b.md) | ChatGPT or Codex (owner assigns) | Grid highlighting by `lessons.work_type`; UI to set lesson status and work type | PLANNED, card written 2026-12-12 (T-072 applied 2026-12-10; overlaps with T-033, see the warning in "Next up") |
-| A | [T-064](tasks/T-064.md) | ChatGPT | Student-by-lesson dialog | DONE (PR #30 merged 2026-12-11, branch `chatgpt/T-064`, head `24e6f53`; reviewed by Claude: app code only, uses the existing RPCs `set_journal_mark`/`clear_journal_mark`, tests included, no migration needed; replaces the temporary grid-cell navigation from T-061; the owner confirmed on 2026-12-11 that on the deployed site a mark can be set and changed in the journal grid; clearing a mark was not reported; not checked by Claude in a browser) |
-| A | [T-033](tasks/T-033.md) | ChatGPT | Edit/delete lessons, context menu and export | REVIEW (PR #33; CI run #103 passed) |
+| A | [T-064](tasks/T-064.md) | ChatGPT | Student-by-lesson dialog | DONE (PR #30 merged 2026-12-11, branch `chatgpt/T-064`, head `24e6f53`; reviewed by Claude: app code only, uses the existing RPCs `set_journal_mark`/`clear_journal_mark`, tests included, no migration needed; replaces the temporary grid-cell navigation from T-061; the owner confirmed on 2026-12-11 that on the deployed site a mark is set and changed from the grid; clearing a mark was not reported; not checked by Claude in a browser) |
+| A | [T-033](tasks/T-033.md) | ChatGPT | Edit/delete lessons, context menu and export | ACCEPTED by Claude (PR #33; see Phase 3 row), awaiting the owner's smoke test and merge |
 | A | T-090 | ChatGPT | Close superseded PRs #17 and #24 with comments | DONE (2026-12-09; verified by Claude: both closed, not merged, one comment each) |
 | B | T-070 | Grok | Terms, bells, and calendar | DONE (PR #18 merged 2026-12-04; migration `20261201090000_schedule_dictionaries.sql` applied to the NEW DB 2026-12-06) |
 | B | T-071 | Grok | Weekly schedule and resolvers | DONE (PR #23 merged 2026-12-08; `schedule_entries` migration applied to the NEW DB 2026-12-08, 1 demo entry present; `t071_schedule.sql` without exceptions and security checks 13/13 pass; re-run by Claude 2026-12-09 per DATA_CONTRACT §9; contract: PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08; owner decisions 17–19 merged via PR #26 on 2026-12-09, PR #24 closed as superseded) |
