@@ -29,7 +29,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 Claude: T-081 (contract text: D5, D6 and D7, plus T-072, T-073, T-091) stays open and follows the Grok queue.
 
 **Owner decisions behind the queues:** D5 (two numbers), D6 (replacements, display, reports, held rule), D7 (topic of an extra lesson is typed by hand; an extra lesson can be switched to a planned one and back) — all in `DECISIONS.md`.
-**No open owner questions block T-092, T-094, T-078 or T-061b.** Still to confirm (D6): cancelled lessons are hidden from the list and the grid like replaced ones (affects T-061b and T-093 only; both already follow this reading).
+**No open owner questions block T-092, T-094, T-078 or T-061b.** D6 clarification for T-061b: its task card explicitly requires both cancelled and replaced lessons to be hidden from the grid; PR #34 implements that grid rule.
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
 
 ## Note
