@@ -107,14 +107,29 @@
 **Source:** owner confirmation 2026-12-08.
 **Update 2026-12-10/11:** the owner chose variant (a), a database trigger (contract O-3); done in T-091 (PR #32, applied 2026-12-11).
 
-## 2026-12-12 — D5: Automatic lesson numbering
-**Request (owner):** the lesson number must be set automatically by chronology: the earliest lesson is №1, the next is №2 and so on. Adding a lesson in the past, changing a lesson's date, or deleting a lesson must renumber the rest. Numbering is continuous inside one journal (class + subject), whether lessons fall on the same day or on different days. A replacement lesson or an extra (unplanned) lesson has no number and must stand out in the journal grid. The manual choice of the number in the forms should go.
-**Decisions:**
-1. The visible "lesson number" is the **continuous number** (DATA_CONTRACT 10.3): computed, never typed. It is recalculated by the database from the order of lessons (date, then slot), so every add, delete, or date change renumbers by itself.
-2. Lessons that have **no number**: `kind = 'extra'` (extra, unplanned lesson), `kind = 'substitution'` (a lesson for another teacher), and, as before, `cancelled` and `replaced`. They remain visible and are highlighted in the grid.
-3. The numbering runs **through the whole school year** of the journal and does **not** restart in the second semester. This changes contract 10.3, which counted inside one semester.
-4. The field `lessons.lesson_number` (1–10) is the **slot in the day's schedule** (bell time and the unique key journal + date + slot). It is not the order number. Its labels in the app must say so.
+## 2026-12-12 — D5: Two lesson numbers (revised after the owner's answers)
+**Request (owner):** the lesson number must be automatic and chronological. There are two different numbers, and the project must never mix them up.
+1. **Lesson slot — «номер уроку за розкладом дзвінків», form label «За розкладом»** (DB: `lessons.lesson_number`, 1–10). The lesson's place in the day by the bell schedule, for example «3 урок · 10:30–11:15». Every lesson has one, whatever the date, class, subject or journal. It is set when the lesson is created, by choosing the time; the choice list shows the times of the bell schedule that applies on that date (the main schedule or a shortened one). The control stays in the forms. Unique key stays (journal + date + slot).
+2. **Continuous number — «наскрізний номер», shown «№N»** (computed by the database, never typed). The order number of the lesson through the whole school year (the owner's example: from 1 September to 1 June), separately for each class and subject (journal). Only `planned` and `held` lessons of kind `regular` are numbered. The number is recalculated by itself whenever a lesson is added (also in the past), deleted, or its date changes. It does not restart in the second semester. Subjects have different lessons per week (2, 3, 5 and so on); each journal counts on its own. Owner's example: 3 lessons a week give 48 lessons in the first semester and 57 in the second, so the second semester starts at №49.
+3. **The list of planned lessons.** From the bell schedule, the weekly schedule and the list of planned topics for a class and subject, the app builds a list of planned lessons: continuous number, date, time (the lesson's number in that day by that day's bell schedule), topic, status (planned or held).
+4. Lessons without a continuous number: extra (unplanned) lessons, substitutions (lessons for a colleague), cancelled and replaced lessons.
 **Supersedes:** in contract 10.3 the counting inside a semester, and the counting of `extra` lessons (10.3, 4.6). Everything else in 10.3 stays.
-**Open (owner not yet answered):** (a) whether the manual 1–10 control for the slot is removed (the slot would then be assigned automatically as the next free one on that date) or kept and relabelled; until the owner answers, it is kept and relabelled; (b) whether an `extra` lesson still takes the next planned topic of the plan (contract 10.4, T-073 as applied); until the owner answers, plan logic is not changed.
-**Work:** T-092 (Grok, database), T-093 (app). Contract text is updated with T-081.
+**Resolved by the owner's answers:** the slot control stays, with the label «За розкладом».
+**Still open:** whether an `extra` lesson takes the next planned topic of the plan (contract 10.4, T-073 as applied). Plan logic is not changed until the owner answers.
+**Work:** T-092 (Grok, numbering), T-093 (app), T-076 (app, planned lesson list). Contract text is updated with T-081.
+**Decided by:** owner (2026-12-12), recorded by Claude.
+
+## 2026-12-12 — D6: Replacements, what is displayed, reports, and when a lesson counts as held
+**Decision (owner, 2026-12-12):**
+1. **The list and the grid show only lessons the teacher really conducted:** planned and held regular lessons, extra lessons, and substitutions. Unnumbered ones are shown like ordinary lessons, only highlighted (dashed border, badge «дод.» or «зам.») and without a number. Owner's example of the list:
+   `№23 · дата · Розв'язування вправ` / `— · дата · Повторення вивченого (заміна за Будчик О.М.)` / `№24 · дата · Самостійна робота`.
+2. **I replaced a colleague (substitution).** The lesson appears in my journal of that class and subject, with the name (ПІП) of the colleague I replaced. It is not shown in the colleague's journal. «зам.» is used only for this case.
+3. **A colleague replaced me (replaced).** The lesson is not shown in my list or grid; it stays in the database with a label for the colleague who replaced me (label «замін.» in reports).
+4. **Reports.** A selection of all substitutions I made, and a selection of all lessons where I was replaced, over all classes and subjects, with the colleague's full name.
+5. **Storage.** The colleague's name is a text column `lessons.other_teacher_name` (colleagues have no accounts); it supersedes O-5 (free-text note) for the name. For a substitution it is required; for a replaced lesson it is optional. The free-text `note` stays.
+6. **A lesson counts as held** when its date and time have passed and at least one student has a mark or an assessment. The manual button «Позначити проведеним» stays for lessons conducted without marks.
+7. **The list of planned lessons is built by the system** from the schedules and topics; the screen has a button «Сформувати уроки семестру» with a preview of how many lessons will be created.
+8. **Deferred (backlog T-096):** a soft warning when a teacher has two lessons in the same slot (accepted by the owner, to be solved later).
+**Interpretation to confirm:** cancelled lessons are treated like replaced ones (not conducted, not shown in the list and grid; visible in reports and by a toggle in the lesson sequence screen). If the owner wants them shown, the cards T-093 and T-061b change.
+**Work:** T-094 (Grok), T-095 (app), T-076 (app), T-078 (Grok, extended).
 **Decided by:** owner (2026-12-12), recorded by Claude.
