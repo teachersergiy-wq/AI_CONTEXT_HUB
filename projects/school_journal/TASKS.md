@@ -12,7 +12,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 | Order | ID | Why |
 |---|---|---|
-| 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **IN PROGRESS — branch `grok/T-092`.** |
+| 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **REWORK — branch `grok/T-092`: Claude's dry-run (12.12.2026) found `get_day_schedule`/`get_week_schedule` return no `continuous_number` for a lesson whose slot/weekday do not match an existing `schedule_entries` row for that journal; migration not applied. Details in `tasks/T-092.md`.** |
 | 2 | [T-094](tasks/T-094.md) | Colleague's name on replaced and substitution lessons, `add_substitution_lesson`, `set_lesson_replaced`, two replacement reports, the automatic "held" rule, **and (D7) the kind change extra ↔ regular; an extra lesson no longer takes a plan topic** (section I) |
 | 3 | [T-078](tasks/T-078.md) | Day overrides, shortened bells, `get_bell_schedule`, `generate_lessons` update and its preview |
 
@@ -37,4 +37,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 
 | ID | Who | Task | Status |
 |---|---|---|---|
-| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5): whole school year; only regular planned/held; `v_lesson_numbers`; columns on `v_lesson_window` | **IN PROGRESS** — branch `grok/T-092` (started 2026-12-12) |
+| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5): whole school year; only regular planned/held; `v_lesson_numbers`; columns on `v_lesson_window` | **REWORK** — branch `grok/T-092`: dry-run by Claude (12.12.2026 22:xx) failed on acceptance check #8 (`get_day_schedule`/`get_week_schedule` consistency); not applied, no PR opened yet. |
