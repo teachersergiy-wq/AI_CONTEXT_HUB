@@ -32,9 +32,9 @@ Claude: T-081 (contract text: D5, D6 and D7, plus T-072, T-073, T-091) stays ope
 **No open owner questions block T-092, T-094, T-078 or T-061b.** Still to confirm (D6): cancelled lessons are hidden from the list and the grid like replaced ones (affects T-061b and T-093 only; both already follow this reading).
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
 
-## Phase 2 — Database (Grok) excerpt
-| ID | Task | Status |
-|---|---|---|
-| [T-092](tasks/T-092.md) | Automatic lesson numbering (D5): whole school year, only regular planned/held; `v_lesson_numbers`; `lesson_continuous_number` + `lesson_kind` on `v_lesson_window` | **IN PROGRESS** — branch `grok/T-092` (started 2026-12-12) |
+## Note
+Full historical rows for Phases 0–4 and the Schedule table remain as last reviewed by Claude (2026-12-12). T-092 status update:
 
-(See full board history in git; other rows unchanged from last Claude review.)
+| ID | Who | Task | Status |
+|---|---|---|---|
+| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5): whole school year; only regular planned/held; `v_lesson_numbers`; columns on `v_lesson_window` | **IN PROGRESS** — branch `grok/T-092` (started 2026-12-12) |
