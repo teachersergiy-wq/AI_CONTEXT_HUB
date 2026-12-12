@@ -114,8 +114,7 @@
 3. **The list of planned lessons.** From the bell schedule, the weekly schedule and the list of planned topics for a class and subject, the app builds a list of planned lessons: continuous number, date, time (the lesson's number in that day by that day's bell schedule), topic, status (planned or held).
 4. Lessons without a continuous number: extra (unplanned) lessons, substitutions (lessons for a colleague), cancelled and replaced lessons.
 **Supersedes:** in contract 10.3 the counting inside a semester, and the counting of `extra` lessons (10.3, 4.6). Everything else in 10.3 stays.
-**Resolved by the owner's answers:** the slot control stays, with the label «За розкладом».
-**Still open:** whether an `extra` lesson takes the next planned topic of the plan (contract 10.4, T-073 as applied). Plan logic is not changed until the owner answers.
+**Resolved by the owner's answers:** the slot control stays, with the label «За розкладом». The open question about the topic of an extra lesson is closed by D7.
 **Work:** T-092 (Grok, numbering), T-093 (app), T-076 (app, planned lesson list). Contract text is updated with T-081.
 **Decided by:** owner (2026-12-12), recorded by Claude.
 
@@ -132,4 +131,12 @@
 8. **Deferred (backlog T-096):** a soft warning when a teacher has two lessons in the same slot (accepted by the owner, to be solved later).
 **Interpretation to confirm:** cancelled lessons are treated like replaced ones (not conducted, not shown in the list and grid; visible in reports and by a toggle in the lesson sequence screen). If the owner wants them shown, the cards T-093 and T-061b change.
 **Work:** T-094 (Grok), T-095 (app), T-076 (app), T-078 (Grok, extended).
+**Decided by:** owner (2026-12-12), recorded by Claude.
+
+## 2026-12-12 — D7: Topic of an extra lesson, and making an extra lesson planned
+**Decision (owner, 2026-12-12):**
+1. **The topic of an extra (unplanned) lesson is typed by hand.** It does not take the next topic of the plan, and the plan topics do not shift because of it. This changes the earlier replacement rule (2) of 2026-11-22 for the plan (the topic is no longer taken from the plan).
+2. **Creating or editing a lesson, the teacher can mark an extra lesson as planned** (kind «Звичайний» instead of «Додатковий»). Then the lesson becomes a regular planned lesson: its topic comes from the list of planned topics, as for any planned lesson, and it gets a continuous number «№N». The reverse is also possible: a regular planned lesson can be marked extra; it loses the number, keeps a topic typed by hand, and the plan topics after it move back.
+3. A held lesson keeps the topic it already showed (the rule "held lessons are never changed by shifting" stays); the kind of a held lesson can still be changed, and then only the number changes.
+**Work:** T-093 (form: kind, topic field behaviour), T-094 (Grok checks and tests the kind change, section I).
 **Decided by:** owner (2026-12-12), recorded by Claude.
