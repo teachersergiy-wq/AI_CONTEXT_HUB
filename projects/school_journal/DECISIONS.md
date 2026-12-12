@@ -105,3 +105,16 @@
 **Verified:** observed by the owner on the live site (NEW DB) on 2026-12-08.
 **Follow-up (not scheduled):** add a database trigger if several clients or teachers appear (T-050).
 **Source:** owner confirmation 2026-12-08.
+**Update 2026-12-10/11:** the owner chose variant (a), a database trigger (contract O-3); done in T-091 (PR #32, applied 2026-12-11).
+
+## 2026-12-12 — D5: Automatic lesson numbering
+**Request (owner):** the lesson number must be set automatically by chronology: the earliest lesson is №1, the next is №2 and so on. Adding a lesson in the past, changing a lesson's date, or deleting a lesson must renumber the rest. Numbering is continuous inside one journal (class + subject), whether lessons fall on the same day or on different days. A replacement lesson or an extra (unplanned) lesson has no number and must stand out in the journal grid. The manual choice of the number in the forms should go.
+**Decisions:**
+1. The visible "lesson number" is the **continuous number** (DATA_CONTRACT 10.3): computed, never typed. It is recalculated by the database from the order of lessons (date, then slot), so every add, delete, or date change renumbers by itself.
+2. Lessons that have **no number**: `kind = 'extra'` (extra, unplanned lesson), `kind = 'substitution'` (a lesson for another teacher), and, as before, `cancelled` and `replaced`. They remain visible and are highlighted in the grid.
+3. The numbering runs **through the whole school year** of the journal and does **not** restart in the second semester. This changes contract 10.3, which counted inside one semester.
+4. The field `lessons.lesson_number` (1–10) is the **slot in the day's schedule** (bell time and the unique key journal + date + slot). It is not the order number. Its labels in the app must say so.
+**Supersedes:** in contract 10.3 the counting inside a semester, and the counting of `extra` lessons (10.3, 4.6). Everything else in 10.3 stays.
+**Open (owner not yet answered):** (a) whether the manual 1–10 control for the slot is removed (the slot would then be assigned automatically as the next free one on that date) or kept and relabelled; until the owner answers, it is kept and relabelled; (b) whether an `extra` lesson still takes the next planned topic of the plan (contract 10.4, T-073 as applied); until the owner answers, plan logic is not changed.
+**Work:** T-092 (Grok, database), T-093 (app). Contract text is updated with T-081.
+**Decided by:** owner (2026-12-12), recorded by Claude.
