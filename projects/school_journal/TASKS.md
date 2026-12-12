@@ -2,20 +2,21 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-12-11 (GitHub states checked against PR history, PRs #29–#32 merged; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 16 migrations, the last one `absent_without_assessments`).
+Last reviewed by Claude: 2026-12-12 (GitHub states checked against PR history, PRs #29–#32 merged, no open PRs; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 16 migrations, the last one `absent_without_assessments`; cards T-078 and T-061b written 2026-12-12).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
-## Next up (as of 2026-12-11) — check here before starting anything
+## Next up (as of 2026-12-12) — check here before starting anything
 Already DONE, do **not** redo: T-064 (PR #30, owner-confirmed on the site), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied).
 
 | Order | ID | Who | Why now |
 |---|---|---|---|
-| 1 | T-061b | Codex | Unblocked by T-072; card still to be written by Claude |
-| 2 | T-033 | Codex or ChatGPT | Unblocked: T-064 merged 2026-12-11 (same file `src/main.js`) |
-| 3 | T-074–T-077 | Codex | Backend ready: T-072 and T-073 live (`get_day_schedule`, `effective_topic`, `save_lesson_plan`) |
-| 4 | T-078 | Grok | Next database step (day exceptions) |
+| 1 | [T-078](tasks/T-078.md) | Grok | Card ready (2026-12-12): day overrides, shortened bells, effective-day schedule functions, `generate_lessons` update |
+| 2 | [T-033](tasks/T-033.md) | ChatGPT or Codex | Card ready; unblocked (T-064 merged) |
+| 3 | [T-061b](tasks/T-061b.md) | ChatGPT or Codex (the other one than T-033) | Card ready (2026-12-12); grid highlighting by `lessons.work_type`, lesson status and type UI |
+| 4 | T-074–T-077 | Codex | Backend ready: T-072 and T-073 live; cards not written yet |
 | — | T-081 | Claude | Record T-072, T-073, T-091 in the contract's "current database state" section |
 
+**Overlap warning:** T-033 and T-061b both change `src/main.js` and `src/data/`. Different executors may work in parallel, but the second PR to merge must rebase. Each executor must stay inside its own card.
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
 
 ## Phase 0 — Decisions and foundation
@@ -59,7 +60,7 @@ Only one executor per task. Before taking a task, the executor sets it to IN PRO
 | [T-030](tasks/T-030.md) | PWA skeleton on mock data | DONE (PR #3 merged 2026-11-15; CI passed) |
 | T-031 | MVP-1 journal: journals list and lesson dates from Supabase | ACCEPTED (code merged in PR #8; live sign-in on the NEW DB verified 2026-12-08, see T-031L) |
 | T-032 | MVP-1 journal: lesson window with the characteristics, `н`, save through RPC | ACCEPTED (PR #14 merged 2026-11-28; CI passed, 17 tests; awaits live-database verification on the NEW DB, see T-031L) |
-| [T-033](tasks/T-033.md) | MVP-1 journal: edit/delete lesson, context menu, export | PLANNED, unblocked (card written 2026-12-10; T-064 merged 2026-12-11, so `src/main.js` is free) |
+| [T-033](tasks/T-033.md) | MVP-1 journal: edit/delete lesson, context menu, export | PLANNED, unblocked (card written 2026-12-10; T-064 merged 2026-12-11, so `src/main.js` is free; overlaps with T-061b, see the warning in "Next up") |
 | T-034 | MVP-2: attendance submission | DEFERRED |
 | T-035 | MVP-2: meals and reports | DEFERRED |
 
@@ -84,19 +85,19 @@ PR numbers below are in `school_journal` unless written as `hub#N`.
 | A | T-063 | Codex | Add a lesson manually | DONE (PR #13 merged 2026-11-28) |
 | A | T-032 | Codex | Lesson window save | ACCEPTED (PR #14; see Phase 3 row above) |
 | A | T-061 | Codex | Journal grid | DONE (PR #17 closed 2026-12-09 as superseded; the work was rebased onto the current `main` by Claude and merged as PR #27 on 2026-12-09, CI passed; the owner confirmed on 2026-12-09 that the button and the grid work; grid highlighting is still temporary, based on `assessments.kind`; `lessons.work_type` now exists, see the T-061b row) |
-| A | T-061b | Codex | Grid highlighting by `lessons.work_type`; UI to set lesson status and work type | PLANNED, unblocked (T-072 applied 2026-12-10; card still to be written by Claude) |
+| A | [T-061b](tasks/T-061b.md) | ChatGPT or Codex (owner assigns) | Grid highlighting by `lessons.work_type`; UI to set lesson status and work type | PLANNED, card written 2026-12-12 (T-072 applied 2026-12-10; overlaps with T-033, see the warning in "Next up") |
 | A | [T-064](tasks/T-064.md) | ChatGPT | Student-by-lesson dialog | DONE (PR #30 merged 2026-12-11, branch `chatgpt/T-064`, head `24e6f53`; reviewed by Claude: app code only, uses the existing RPCs `set_journal_mark`/`clear_journal_mark`, tests included, no migration needed; replaces the temporary grid-cell navigation from T-061; the owner confirmed on 2026-12-11 that on the deployed site a mark can be set and changed in the journal grid; clearing a mark was not reported; not checked by Claude in a browser) |
-| A | [T-033](tasks/T-033.md) | Codex or ChatGPT (same executor as T-064) | Edit/delete lessons, context menu and export | PLANNED, unblocked (see Phase 3 row) |
+| A | [T-033](tasks/T-033.md) | ChatGPT or Codex | Edit/delete lessons, context menu and export | PLANNED, unblocked (see Phase 3 row) |
 | A | T-090 | ChatGPT | Close superseded PRs #17 and #24 with comments | DONE (2026-12-09; verified by Claude: both closed, not merged, one comment each) |
 | B | T-070 | Grok | Terms, bells, and calendar | DONE (PR #18 merged 2026-12-04; migration `20261201090000_schedule_dictionaries.sql` applied to the NEW DB 2026-12-06) |
 | B | T-071 | Grok | Weekly schedule and resolvers | DONE (PR #23 merged 2026-12-08; `schedule_entries` migration applied to the NEW DB 2026-12-08, 1 demo entry present; `t071_schedule.sql` without exceptions and security checks 13/13 pass; re-run by Claude 2026-12-09 per DATA_CONTRACT §9; contract: PR #25 (DATA_CONTRACT v1.3) merged 2026-12-08; owner decisions 17–19 merged via PR #26 on 2026-12-09, PR #24 closed as superseded) |
 | B | [T-072](tasks/T-072.md) | Grok | Lesson status/type, generation, and continuous number | DONE (PR #29 merged 2026-12-10, head `59d5a3e`; Claude verdict ACCEPTED after a dry run of the migration and checks in a rolled-back transaction on the live project; migration `20261210090000_lesson_status_generation` applied by Claude on 2026-12-10, history version `20261210061551`; the five demo lessons are `held`; `generate_lessons` has NOT been called, so no generated lessons exist yet; Grok's own tests (`t072_lessons.sql`) were not run by the executor and were not read line by line by Claude) |
 | B | [T-073](tasks/T-073.md) | Grok | Lesson plan and topic shifting | DONE (PR #31 merged 2026-12-11, branch `grok/T-073`, head `3aa49e5`; Claude verdict ACCEPTED after a dry run in a rolled-back transaction; migration `lesson_plan` applied by Claude on 2026-12-11, history version `20261211104820`; adds `lesson_plan_items` (RLS on, 0 rows), `effective_topic`, `save_lesson_plan`) |
-| B | T-074 | Codex | Home screen with today's schedule | PLANNED, backend ready (note: `get_day_schedule` computes the continuous number over the whole term on every call; check speed on a real term) |
-| B | T-075 | Codex | Week view | PLANNED, backend ready |
-| B | T-076 | Codex | Lesson sequence view | PLANNED, backend ready |
-| B | T-077 | Codex | Lesson-plan editor | PLANNED, unblocked (T-073 applied 2026-12-11) |
-| C | T-078 | Grok | Day exceptions | PLANNED (next database task) |
+| B | T-074 | Codex | Home screen with today's schedule | PLANNED, backend ready (note: `get_day_schedule` computes the continuous number over the whole term on every call; check speed on a real term; card not written yet) |
+| B | T-075 | Codex | Week view | PLANNED, backend ready (card not written yet) |
+| B | T-076 | Codex | Lesson sequence view | PLANNED, backend ready (card not written yet) |
+| B | T-077 | Codex | Lesson-plan editor | PLANNED, unblocked (T-073 applied 2026-12-11; card not written yet) |
+| C | [T-078](tasks/T-078.md) | Grok | Day exceptions: `day_overrides`, bell exceptions, effective-day schedule functions, `generate_lessons` update, `copy_standard_day` | PLANNED, card written 2026-12-12, ready to start (next database task) |
 | C | T-079 | Codex | Day-exceptions editor | PLANNED (after T-078) |
 | C | T-080 | Codex | Schedule setup screens | PLANNED |
 | C | T-081 | Claude | DATA_CONTRACT: v1.2 then v1.3, Stage C still to come | IN PROGRESS (v1.2 merged 2026-12-04, PR #16; v1.3 merged 2026-12-06, PR #19, ACCEPTED by the owner 2026-12-10, PR #28; PR #21 aligned it with the migration log; PR #25 recorded T-071 in §4.15 and §§5–6; PR #26 (2026-12-09) corrected the rights matrix and recorded decisions 17–19; the contract's "current database state" section should record T-072, T-073 and T-091; full Stage C contract waits on T-078–T-080) |
