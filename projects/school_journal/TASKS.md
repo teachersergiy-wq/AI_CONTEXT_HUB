@@ -20,7 +20,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 | Order | ID | Starts when |
 |---|---|---|
-| 1 | [T-061b](tasks/T-061b.md) | **IN PROGRESS — branch `chatgpt/T-061b` (started 2026-12-12):** grid highlighting by `lessons.work_type`, lesson status and type UI («Урок замінено» only for regular lessons) |
+| 1 | [T-061b](tasks/T-061b.md) | **REVIEW — PR #34, branch `chatgpt/T-061b`:** grid highlighting by `lessons.work_type`, lesson status and type UI («Урок замінено» only for regular lessons) |
 | 2 | [T-093](tasks/T-093.md) | T-092 and T-094 applied, T-061b merged: №N, lesson kind (Звичайний / Додатковий / Заміна), topic field per kind (D7), colleague name, unnumbered lessons, «За розкладом» with bell times |
 | 3 | [T-095](tasks/T-095.md) | T-094 applied, T-093 merged: «Мене замінили», «Додати заміну», the «Заміни» reports |
 | 4 | [T-076](tasks/T-076.md) | T-092, T-094, T-078 applied, T-093 merged: planned lesson list and «Сформувати уроки семестру» |
