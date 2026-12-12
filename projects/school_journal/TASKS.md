@@ -12,7 +12,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 | Order | ID | Why |
 |---|---|---|
-| 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **ACCEPTED — branch `grok/T-092`: Claude's dry-run (migration + `t092_numbering.sql`, rolled back) passes in full, incl. the 48/49/105 acceptance example. Awaiting owner's signal to apply to the live database; PR into `main` pending.** |
+| 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **ACCEPTED — PR #35 (branch `grok/T-092`), open, Claude's verdict comment posted. Awaiting owner's signal to merge/apply to the live database; Security Advisor check happens right after applying.** |
 | 2 | [T-094](tasks/T-094.md) | Colleague's name on replaced and substitution lessons, `add_substitution_lesson`, `set_lesson_replaced`, two replacement reports, the automatic "held" rule, **and (D7) the kind change extra ↔ regular; an extra lesson no longer takes a plan topic** (section I) |
 | 3 | [T-078](tasks/T-078.md) | Day overrides, shortened bells, `get_bell_schedule`, `generate_lessons` update and its preview |
 
@@ -37,4 +37,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 
 | ID | Who | Task | Status |
 |---|---|---|---|
-| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5): whole school year; only regular planned/held; `v_lesson_numbers`; columns on `v_lesson_window` | **ACCEPTED** — branch `grok/T-092`: dry-run passed in full (12.12.2026, after Grok's test fix in `33e5fc6`). Not yet applied to the live database — waiting for the owner's signal. PR into `main` pending. |
+| [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5): whole school year; only regular planned/held; `v_lesson_numbers`; columns on `v_lesson_window` | **ACCEPTED** — PR #35 (branch `grok/T-092`), open, not merged. Claude's dry-run passed in full (12.12.2026, after Grok's test fix `33e5fc6`); verdict posted as a PR comment. Waiting for the owner's signal to merge and apply to the live database. |
