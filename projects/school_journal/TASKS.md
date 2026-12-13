@@ -31,7 +31,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 Claude: T-081 (contract text: D5, D6 and D7, plus T-072, T-073, T-091, T-092) stays open and follows the Grok queue.
 
 **Open small items (not blocking):**
-- T-061b: `saveLessonMutation` disables controls before focus is captured, so focus can be lost in browsers that drop focus from a disabled element — call `captureLessonFocus` before `saveOnceWithRefresh` (can go into T-093).
+- T-061c: **IN PROGRESS** — branch `chatgpt/T-061c`; capture focus before `saveOnceWithRefresh` disables lesson-management controls, then restore focus after saving.
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
 - Owner: smoke test of T-061b at 360 px and with the keyboard, using fictional demo data.
 - Claude: re-run the SQL tests of T-092 after its application (part of the T-094 dry-run regression).
@@ -48,3 +48,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5) | **DONE** — PR #35, applied 12.12.2026 |
 | [T-061b](tasks/T-061b.md) | ChatGPT | Grid highlighting by `work_type`, lesson status and type UI | **DONE** — PR #34, merged 13.12.2026 |
 | [T-094](tasks/T-094.md) | Grok | Replacements, reports, auto-held (D6), kind extra↔regular (D7) | **REWORK** — PR #36, branch `grok/T-094`, verdict 13.12.2026 (B1–B5) |
+
+| [T-061c](tasks/T-061c.md) | ChatGPT | Preserve focus during lesson-management save | **IN PROGRESS** — branch `chatgpt/T-061c` |
