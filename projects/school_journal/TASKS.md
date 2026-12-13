@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-12-13 (GitHub states checked: PRs #29–#35 and #37 merged; #34 (T-061b) merged 2026-12-13 00:05 Europe/Kyiv after Claude's verdict ACCEPTED at head `01294340`; #37 (T-061c) merged 2026-12-13 after owner authorization and Claude ACCEPTED; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 20 migrations, the last one `held_rule` (T-094); cards T-078, T-061b, T-092, T-093, T-094, T-095, T-076 written or revised 2026-12-12 and cross-checked against owner decisions D5, D6 and D7 in `DECISIONS.md`; **T-093 revised again 2026-12-13 to align its topic-field rule with D8 — read it before starting**).
+Last updated: 2026-12-13 (T-093 PR #38 merged by owner authorization after Claude verdict ACCEPTED at exact head `aa1015c1`; squash merge `251aa92c`; #34 (T-061b) merged 2026-12-13 00:05 Europe/Kyiv after Claude's verdict ACCEPTED at head `01294340`; #37 (T-061c) merged 2026-12-13 after owner authorization and Claude ACCEPTED; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 20 migrations, the last one `held_rule` (T-094); cards T-078, T-061b, T-092, T-093, T-094, T-095, T-076 written or revised 2026-12-12 and cross-checked against owner decisions D5, D6 and D7 in `DECISIONS.md`; **T-093 revised again 2026-12-13 to align its topic-field rule with D8 — read it before starting**).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-13) — check here before starting anything
@@ -23,8 +23,8 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 | Order | ID | Starts when |
 |---|---|---|
 | 1 | [T-061b](tasks/T-061b.md) | **DONE — PR #34 merged 2026-12-13** (REWORK, fixes, ACCEPTED at head `01294340`, CI run #124 green). Owner smoke test on a phone (360 px) is still to be done. |
-| 2 | [T-093](tasks/T-093.md) | **REVIEW — ChatGPT, PR #38** (`chatgpt/T-093`, head `aa1015c1`); CI PASS (63/63 tests, static checks/build/subpath). Claude review pending; browser/mobile smoke test NOT RUN. |
-| 3 | [T-095](tasks/T-095.md) | T-094 applied, T-093 merged: «Мене замінили», «Додати заміну», the «Заміни» reports |
+| 2 | [T-093](tasks/T-093.md) | **DONE — PR #38 squash-merged 2026-12-13**; Claude ACCEPTED at head `aa1015c1`; CI PASS (63/63 tests, static checks/build/subpath). Browser/mobile smoke test NOT RUN. |
+| 3 | [T-095](tasks/T-095.md) | **UNBLOCKED — may start now** (T-094 applied, T-093 merged): «Мене замінили», «Додати заміну», the «Заміни» reports |
 | 4 | [T-076](tasks/T-076.md) | T-092 (done), T-094, T-078 applied, T-093 merged: planned lesson list and «Сформувати уроки семестру» |
 | 5 | T-074, T-075, T-077 | cards not written yet (T-077 plan editor is needed for topics to appear in the planned list) |
 
@@ -48,3 +48,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-094](tasks/T-094.md) | Grok | Replacements, reports, auto-held (D6), kind extra↔regular (D7) | **DONE** — PR #36, applied 13.12.2026 |
 
 | [T-061c](tasks/T-061c.md) | ChatGPT | Preserve focus during lesson-management save | **DONE** — PR #37, Claude ACCEPTED, squash-merged 13.12.2026 (`5c404582`) |
+| [T-093](tasks/T-093.md) | ChatGPT | Continuous lesson numbering, lesson kinds and unnumbered lessons | **DONE** — PR #38, Claude ACCEPTED, squash-merged 13.12.2026 (`251aa92c`) |
