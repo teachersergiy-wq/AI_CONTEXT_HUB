@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-13 (T-093 PR #38 merged by owner authorization after Claude verdict ACCEPTED at exact head `aa1015c1`; squash merge `251aa92c`; #34 (T-061b) merged 2026-12-13 00:05 Europe/Kyiv after Claude's verdict ACCEPTED at head `01294340`; #37 (T-061c) merged 2026-12-13 after owner authorization and Claude ACCEPTED; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 20 migrations, the last one `held_rule` (T-094); cards T-078, T-061b, T-092, T-093, T-094, T-095, T-076 written or revised 2026-12-12 and cross-checked against owner decisions D5, D6 and D7 in `DECISIONS.md`; **T-093 revised again 2026-12-13 to align its topic-field rule with D8 — read it before starting**).
+Last updated: 2026-12-14 (T-095 PR #39 opened for Claude review at head `4699237a`; CI PASS: 70/70 tests, static checks, build and Pages subpath; browser/mobile 360 px NOT RUN. T-093 PR #38 merged by owner authorization after Claude verdict ACCEPTED at exact head `aa1015c1`; squash merge `251aa92c`; #34 (T-061b) merged 2026-12-13 00:05 Europe/Kyiv after Claude's verdict ACCEPTED at head `01294340`; #37 (T-061c) merged 2026-12-13 after owner authorization and Claude ACCEPTED; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 20 migrations, the last one `held_rule` (T-094); cards T-078, T-061b, T-092, T-093, T-094, T-095, T-076 written or revised 2026-12-12 and cross-checked against owner decisions D5, D6 and D7 in `DECISIONS.md`; **T-093 revised again 2026-12-13 to align its topic-field rule with D8 — read it before starting**).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-13) — check here before starting anything
@@ -24,7 +24,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 |---|---|---|
 | 1 | [T-061b](tasks/T-061b.md) | **DONE — PR #34 merged 2026-12-13** (REWORK, fixes, ACCEPTED at head `01294340`, CI run #124 green). Owner smoke test on a phone (360 px) is still to be done. |
 | 2 | [T-093](tasks/T-093.md) | **DONE — PR #38 squash-merged 2026-12-13**; Claude ACCEPTED at head `aa1015c1`; CI PASS (63/63 tests, static checks/build/subpath). Browser/mobile smoke test NOT RUN. |
-| 3 | [T-095](tasks/T-095.md) | **IN PROGRESS — ChatGPT, `chatgpt/T-095`** (T-094 applied, T-093 and T-061b merged): «Мене замінили», «Додати заміну», the «Заміни» reports |
+| 3 | [T-095](tasks/T-095.md) | **REVIEW — ChatGPT, PR #39** (`chatgpt/T-095`, head `4699237a`); CI PASS (70/70 tests, static checks/build/subpath). Claude review pending; browser/mobile 360 px NOT RUN. |
 | 4 | [T-076](tasks/T-076.md) | T-092 (done), T-094, T-078 applied, T-093 merged: planned lesson list and «Сформувати уроки семестру» |
 | 5 | T-074, T-075, T-077 | cards not written yet (T-077 plan editor is needed for topics to appear in the planned list) |
 
@@ -35,7 +35,7 @@ Claude: T-081 (contract text: D5, D6 and D7, plus T-072, T-073, T-091, T-092) st
 - Owner: smoke test of T-061b at 360 px and with the keyboard, using fictional demo data.
 
 **Owner decisions behind the queues:** D5 (two numbers), D6 (replacements, display, reports, held rule), D7 (topic of an extra lesson is typed by hand; an extra lesson can be switched to a planned one and back), D8 (the typed topic of a regular planned lesson wins over the plan topic) — all in `DECISIONS.md`.
-**T-095 is now IN PROGRESS on `chatgpt/T-095`; T-094 is applied and T-093/T-061b are merged. No database changes are in scope.** D6 clarification for T-061b: its task card explicitly requires both cancelled and replaced lessons to be hidden from the grid; PR #34 implements that grid rule.
+**T-095 is in REVIEW on PR #39; T-094 is applied and T-093/T-061b are merged. CI is green (70/70 tests, static checks/build/subpath); browser/mobile smoke test NOT RUN. No database changes are in scope.** D6 clarification for T-061b: its task card explicitly requires both cancelled and replaced lessons to be hidden from the grid; PR #34 implements that grid rule.
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
 
 ## Note
