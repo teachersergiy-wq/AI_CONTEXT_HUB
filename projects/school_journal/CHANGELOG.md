@@ -1,5 +1,9 @@
 # Changelog — School Journal
 
+## 2026-12-13 — T-094 applied to the live database
+- On the owner's signal Claude applied `20261213010000`, `20261213010050`, `20261213010100` from `724ff91` in one transaction (checksums verified; history rows written with the file versions; the temporary `http` extension removed).
+- Checked after: 20 migrations; 9 lessons, 40 records, 12 assessments, lesson data unchanged; SELECT-only on the two views; no `anon` EXECUTE; Security Advisor only the leaked-password warning.
+
 ## 2026-12-13 — T-094 accepted and merged (not applied)
 - Grok delivered rounds 2–5 of PR #36. Claude ran rolled-back dry runs on the live project; no lasting change (17 migrations, 9 lessons).
 - On the owner's instruction Claude uploaded the full `t094_replacements.sql` (the branch copy was truncated) and fixed one handoff paragraph. Final run at `25dbd1e`: three migrations apply; `t094`, `t073`, `t092`, `t091` PASS; CI green. Verdict ACCEPTED; squash-merged as `724ff91`.
