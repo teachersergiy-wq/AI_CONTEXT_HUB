@@ -23,7 +23,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 | Order | ID | Starts when |
 |---|---|---|
 | 1 | [T-061b](tasks/T-061b.md) | **DONE — PR #34 merged 2026-12-13** (REWORK, fixes, ACCEPTED at head `01294340`, CI run #124 green). Owner smoke test on a phone (360 px) is still to be done. |
-| 2 | [T-093](tasks/T-093.md) | **REVIEW — ChatGPT, PR #38** (`chatgpt/T-093`, head `42643511`); implementation submitted for Claude review. CI pending; local/browser checks NOT RUN. |
+| 2 | [T-093](tasks/T-093.md) | **REVIEW — ChatGPT, PR #38** (`chatgpt/T-093`, head `f2d3e4c8`); CI PASS (62/62 tests, check/build/subpath). Claude review pending; browser/mobile smoke test NOT RUN. |
 | 3 | [T-095](tasks/T-095.md) | T-094 applied, T-093 merged: «Мене замінили», «Додати заміну», the «Заміни» reports |
 | 4 | [T-076](tasks/T-076.md) | T-092 (done), T-094, T-078 applied, T-093 merged: planned lesson list and «Сформувати уроки семестру» |
 | 5 | T-074, T-075, T-077 | cards not written yet (T-077 plan editor is needed for topics to appear in the planned list) |
