@@ -2,11 +2,11 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last reviewed by Claude: 2026-12-13 (GitHub states checked: PRs #29–#35 merged, #34 (T-061b) merged 2026-12-13 00:05 Europe/Kyiv after Claude's verdict ACCEPTED at head `01294340`; the only open PR is #36 (T-094, verdict REWORK); database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 17 migrations, the last one `t092_lesson_numbering`; cards T-078, T-061b, T-092, T-093, T-094, T-095, T-076 written or revised 2026-12-12 and cross-checked against owner decisions D5, D6 and D7 in `DECISIONS.md`).
+Last reviewed by Claude: 2026-12-13 (GitHub states checked: PRs #29–#35 and #37 merged; #34 (T-061b) merged 2026-12-13 00:05 Europe/Kyiv after Claude's verdict ACCEPTED at head `01294340`; #37 (T-061c) merged 2026-12-13 after owner authorization and Claude ACCEPTED; database migration history checked on the new project `jhvlgjjpwtxpxmshdqza`: 17 migrations, the last one `t092_lesson_numbering`; cards T-078, T-061b, T-092, T-093, T-094, T-095, T-076 written or revised 2026-12-12 and cross-checked against owner decisions D5, D6 and D7 in `DECISIONS.md`).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-13) — check here before starting anything
-Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, migration `t092_lesson_numbering` applied), **T-061b (PR #34, merged 2026-12-13).**
+Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, migration `t092_lesson_numbering` applied), **T-061b (PR #34) and T-061c (PR #37, both merged 2026-12-13).**
 
 **Database queue (Grok), strictly in this order** (all three change the same views and functions; each is accepted and applied before the next starts, and each rebases on the previous migration):
 
@@ -31,7 +31,6 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 Claude: T-081 (contract text: D5, D6 and D7, plus T-072, T-073, T-091, T-092) stays open and follows the Grok queue.
 
 **Open small items (not blocking):**
-- T-061c: **REWORK** — PR #37, branch `chatgpt/T-061c`; Claude's REWORK (13.12.2026), both findings fixed in the same PR; awaiting CI and repeat review.
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
 - Owner: smoke test of T-061b at 360 px and with the keyboard, using fictional demo data.
 - Claude: re-run the SQL tests of T-092 after its application (part of the T-094 dry-run regression).
@@ -49,4 +48,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-061b](tasks/T-061b.md) | ChatGPT | Grid highlighting by `work_type`, lesson status and type UI | **DONE** — PR #34, merged 13.12.2026 |
 | [T-094](tasks/T-094.md) | Grok | Replacements, reports, auto-held (D6), kind extra↔regular (D7) | **REWORK** — PR #36, branch `grok/T-094`, verdict 13.12.2026 (B1–B5) |
 
-| [T-061c](tasks/T-061c.md) | ChatGPT | Preserve focus during lesson-management save | **REWORK** — PR #37, branch `chatgpt/T-061c`; fixes pushed, CI/re-review pending |
+| [T-061c](tasks/T-061c.md) | ChatGPT | Preserve focus during lesson-management save | **DONE** — PR #37, Claude ACCEPTED, squash-merged 13.12.2026 (`5c404582`) |
