@@ -1,5 +1,10 @@
 # Changelog — School Journal
 
+## 2026-12-13 — T-094 accepted and merged (not applied)
+- Grok delivered rounds 2–5 of PR #36. Claude ran rolled-back dry runs on the live project; no lasting change (17 migrations, 9 lessons).
+- On the owner's instruction Claude uploaded the full `t094_replacements.sql` (the branch copy was truncated) and fixed one handoff paragraph. Final run at `25dbd1e`: three migrations apply; `t094`, `t073`, `t092`, `t091` PASS; CI green. Verdict ACCEPTED; squash-merged as `724ff91`.
+- Migrations are not applied to the live database; the owner's signal is required.
+
 ## 2026-12-13 — T-061b merged; T-094 (PR #36) verdict REWORK; hub resynced
 - ChatGPT delivered T-061b (school_journal PR #34). Claude's first verdict (head `4e9f1eda`) was REWORK: unsaved student fields were lost and the status note/confirmation carried over to another lesson. ChatGPT fixed both and added tests (CI run #124 green, head `01294340`); Claude's second verdict was ACCEPTED (code and CI read, not run in a browser). The owner merged the PR at 00:05 Europe/Kyiv. Open small items: focus loss in `saveLessonMutation`, owner decision on CSV export of cancelled/replaced/future lessons, owner smoke test at 360 px.
 - Grok delivered T-094 as PR #36 (`grok/T-094`, 3 migrations + `t094_replacements.sql` + handoff; VERIFIED: NOT RUN). Claude read the three migrations and checked the live database read-only (no SQL changes). Verdict REWORK with blockers: B1 missing `grant execute` on `private.try_hold_lesson` for `authenticated` (would break `sync_held_lessons` and mark saving); B2 `private.school_now()` shifts time by the UTC offset; B3 excess rights of `authenticated` on `v_lesson_numbers` and `v_lesson_window` not removed; B4 extra → regular does not take a plan topic (D7 §I.1); B5 `enforce_lesson_kind_rules` silently nulls the colleague's name and rejects updates of extra lessons with an empty topic. The dry-run (three migrations + t094 tests + regression t092/t073/t091 in a rolled-back transaction) follows after the fixes. Nothing was applied to the live database.

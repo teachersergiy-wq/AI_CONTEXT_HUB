@@ -7,7 +7,7 @@
 - `teachersergiy-wq/school_journal` — PUBLIC. `main` requires pull requests and forbids force pushes (T-008). Start commit messages with an agent tag such as `[claude]`, `[codex]`, `[grok]`.
 - GitHub Pages is deployed via Actions at `https://teachersergiy-wq.github.io/school_journal/` and runs in live mode against the NEW database (owner-verified sign-in, 2026-12-08).
 - Merged 2026-12-09: PR #26 (DATA_CONTRACT fixes and owner decisions 17–19), PR #27 (T-061 journal grid), PR #28 (v1.3 ACCEPTED). Merged 2026-12-10: PR #29 (T-072). Merged 2026-12-11: PR #30 (T-064, ChatGPT, head `24e6f53`), PR #32 (T-091, Grok, head `f9295d7`), PR #31 (T-073, Grok, head `3aa49e5`). Merged 2026-12-12: PR #33 (T-033), PR #35 (T-092, Grok). Merged 2026-12-13 00:05: PR #34 (T-061b, ChatGPT, head `01294340`, CI run #124 green, Claude verdict ACCEPTED after one REWORK round).
-- Open: PR #36 (T-094, Grok, branch `grok/T-094`) — Claude's verdict REWORK on 2026-12-13, not applied.
+- Merged 2026-12-13: PR #36 (T-094, squash `724ff91`), Claude's verdict ACCEPTED. Its three migrations are NOT applied to the live database (waiting for the owner's signal).
 - PR #17 and PR #24 were closed without merge on 2026-12-09 (task T-090).
 - The owner confirmed on 2026-12-09 that the "Відкрити таблицю журналу" button appears and the grid works. Not checked by Claude in a browser.
 - T-064 (PR #30) is app code only: the student-by-lesson dialog opened from the grid, setting the journal mark through the existing RPCs `set_journal_mark` / `clear_journal_mark`; tests included; no migration needed. The owner confirmed on 2026-12-11 that on the deployed site a mark can be set and changed in the journal grid. Clearing a mark was not reported. Not checked by Claude in a browser.
@@ -45,7 +45,7 @@
 - The app does not yet show lesson numbers, kinds or colleague names, the lesson plan, or the T-091 trigger error in a friendly way.
 
 ## Next
-1. Grok: fix T-094 (PR #36) per the REWORK verdict (B1–B5; for B4 first describe 2–3 options to Claude), rebase on `main`, use later migration timestamps. Then T-078 (card written).
-2. Claude: dry-run of the fixed T-094 migrations + `t094_replacements.sql` + regression (t092, t073, t091) in a rolled-back transaction; verdict; apply only after the owner's signal. Then T-081 (contract text) and the behavioural RLS re-run (T-023B).
+1. Claude: after the owner's signal apply the T-094 migrations `20261213010000` → `10050` → `10100`, check SELECT-only rights on `v_lesson_numbers` and `v_lesson_window`, update the Hub. Then Grok: T-078.
+2. Claude: then T-081 (contract text) and the behavioural RLS re-run (T-023B).
 3. ChatGPT / Codex: T-093 after T-094 is applied; then T-095, T-076; cards for T-074, T-075, T-077 are not written yet.
 4. Owner: smoke test of T-061b at 360 px; decide the CSV export of cancelled/replaced/future lessons; decide the free backup/export cadence (T-043).
