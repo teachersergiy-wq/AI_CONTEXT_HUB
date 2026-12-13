@@ -140,3 +140,14 @@
 3. A held lesson keeps the topic it already showed (the rule "held lessons are never changed by shifting" stays); the kind of a held lesson can still be changed, and then only the number changes.
 **Work:** T-093 (form: kind, topic field behaviour), T-094 (Grok checks and tests the kind change, section I).
 **Decided by:** owner (2026-12-12), recorded by Claude.
+**Refined by D8 (2026-12-13):** the typed text of a regular planned lesson wins over the plan topic, also after extra → regular (this replaces "its topic comes from the list" in point 2).
+
+## 2026-12-13 — D8: The topic text of a regular planned lesson is the teacher's (variant 1)
+**Owner's statement (2026-12-13):** for regular planned lessons the number of topics equals the number of planned lessons and they form pairs. Topics can be edited (text changed, removed, added), their order can change, and topics can be split or merged, depending on the pupils' progress. Plan topics are the default value; what is finally written is decided by the teacher.
+**Decision (owner chose variant 1 of 3, 2026-12-13):**
+1. Every regular planned lesson takes its pair from the plan by position (it occupies one plan item), also when the teacher typed its own topic.
+2. The topic shown for a regular planned lesson is the teacher's typed text when it is not empty; the plan topic is shown only when the text is empty (the plan topic is a default).
+3. After an extra → regular switch the typed text is shown as well. This refines D7 §I.2 (the plan topic no longer hides the typed text).
+4. Extra lessons still do not occupy plan items (D7 §I.1). Held lessons keep the topic they showed; `mark_lesson_held` and `try_hold_lesson` must never overwrite a typed topic with the plan topic (they fill it in only when the text is empty).
+**Consequence:** it replaces the T-073 behaviour where a typed topic on a regular lesson did not occupy a plan item; the T-073 tests and the planned lesson list (T-076) are aligned with this. T-094 (blocker B4) is reworked accordingly; T-093 shows the plan topic as a placeholder or default in the topic field.
+**Decided by:** owner (2026-12-13), recorded by Claude.
