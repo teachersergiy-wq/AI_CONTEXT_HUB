@@ -13,10 +13,10 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 | Order | ID | Why |
 |---|---|---|
 | 1 | [T-092](tasks/T-092.md) | Automatic continuous numbering (whole school year, only regular planned/held lessons), `lesson_kind` and the number in the grid view. **DONE — PR #35 merged, migration `t092_lesson_numbering` applied to the live database (12.12.2026).** |
-| 2 | [T-094](tasks/T-094.md) | Colleague's name on replaced and substitution lessons, `add_substitution_lesson`, `set_lesson_replaced`, two replacement reports, the automatic "held" rule, **and (D7) the kind change extra ↔ regular; an extra lesson no longer takes a plan topic** (section I). **REWORK (tests only) — PR #36, branch `grok/T-094`, round 4 dry-run 2026-12-13. Migrations pass. Not applied.** |
+| 2 | [T-094](tasks/T-094.md) | Colleague's name on replaced and substitution lessons, `add_substitution_lesson`, `set_lesson_replaced`, two replacement reports, the automatic "held" rule, **and (D7) the kind change extra ↔ regular; an extra lesson no longer takes a plan topic** (section I). **REWORK (one truncated test file) — PR #36, branch `grok/T-094`, round 5 dry-run 2026-12-13. Migrations pass. Not applied.** |
 | 3 | [T-078](tasks/T-078.md) | Day overrides, shortened bells, `get_bell_schedule`, `generate_lessons` update and its preview |
 
-**T-094 REWORK, short form** (round 4, head `a2ce077`; details in the [PR #36 comment](https://github.com/teachersergiy-wq/school_journal/pull/36#issuecomment-7670515030)): dry-run with rollback — three migrations apply, `t094` and `t091` PASS; no migration changes needed. Open: (1) `t073_plan.sql` fails — fixture not isolated under D8 (with the journal's lessons deleted before the first `save_lesson_plan` it passes); (2) `t092_numbering.sql` lost the 32/80 count checks and ACC cleanup — restore the `main` version and change only the substitution insert (that variant passes); (3) restore or justify the `t073` checks removed in round 3 (`anon` on `get_journal_sequence`, no-profile, day-schedule `effective_topic`, `generate_lessons`). Minor: handoff wrongly says held → replaced keeps `plan_item_id`; add an assert in `t094`. Earlier blockers B1–B5 are superseded by this verdict.
+**T-094 REWORK, short form** (round 5, head `c547128`): migrations, `t073`, `t092`, `t091` PASS; `t094` PASS only as assembled for the dry-run (`2f041f6` + the `must free plan_item` assert). Blocker: `t094_replacements.sql` on the branch is truncated; upload the full file. Handoff still needs the held → replaced correction. Not blocking: `t073` no longer checks day-schedule `effective_topic` or `generate_lessons`.
 
 **Application queue (ChatGPT or Codex)** — one executor per task; the tasks edit the same screens, so each PR rebases on the previous merge:
 
@@ -46,6 +46,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 |---|---|---|---|
 | [T-092](tasks/T-092.md) | Grok | Automatic lesson numbering (D5) | **DONE** — PR #35, applied 12.12.2026 |
 | [T-061b](tasks/T-061b.md) | ChatGPT | Grid highlighting by `work_type`, lesson status and type UI | **DONE** — PR #34, merged 13.12.2026 |
-| [T-094](tasks/T-094.md) | Grok | Replacements, reports, auto-held (D6), kind extra↔regular (D7) | **REWORK** (tests only) — PR #36, branch `grok/T-094`, round 4 dry-run 13.12.2026 |
+| [T-094](tasks/T-094.md) | Grok | Replacements, reports, auto-held (D6), kind extra↔regular (D7) | **REWORK** (truncated `t094` test) — PR #36, branch `grok/T-094`, round 5 dry-run 13.12.2026 |
 
 | [T-061c](tasks/T-061c.md) | ChatGPT | Preserve focus during lesson-management save | **DONE** — PR #37, Claude ACCEPTED, squash-merged 13.12.2026 (`5c404582`) |
