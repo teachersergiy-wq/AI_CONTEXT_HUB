@@ -1,7 +1,14 @@
 # Current State — School Journal
 
 **Status:** the class-journal MVP-1 runs against the NEW Supabase project `jhvlgjjpwtxpxmshdqza`. Schema, security hardening, demo data, schedule dictionaries (T-070), the weekly schedule (T-071), lesson status/generation (T-072), the lesson plan (T-073), the "absent student has no assessments" triggers (T-091) automatic lesson numbering (T-092), and replacements, reports and the automatic held rule (T-094) are applied. The journal grid (T-061), the student-by-lesson dialog (T-064), edit/delete lessons and export (T-033) and the grid highlighting and lesson status/type UI (T-061b) are merged. DATA_CONTRACT v1.3 is ACCEPTED (2026-12-10).
-**Last updated:** 2026-12-13 (Europe/Kyiv)
+**Last updated:** 2026-12-14 (Europe/Kyiv)
+
+## T-078 applied (2026-12-14, verified by Claude)
+- Day overrides, shortened bells, `get_bell_schedule`, `copy_standard_day`, `generate_lessons` + `generate_lessons_preview` are applied to the live database on the owner's signal: migrations `t078_p1`…`t078_p5` (history `20261214095651`–`20261214095756`), from branch `grok/T-078` head `eaf62c0` (PR #41, not merged yet). Verdict ACCEPTED (REWORK 6).
+- New column `lessons.status_from_override` (technical; to be added to DATA_CONTRACT in T-081).
+- Verified after applying: 13 function bodies match the repository files; 20 public tables, 57 policies, RLS on all; `anon` has no table access and no EXECUTE in `public`/`private`; the 20 existing lessons and their statuses unchanged; Security Advisor shows only the leaked-password warning; `get_week_schedule`, `get_bell_schedule` and the preview run on live (rolled back).
+- `generate_lessons` has still not been run on live. NOT TESTED: two-teacher isolation (T-050).
+- Before applying: T-078 tests and 8 of 9 regression scripts passed on a throwaway local Postgres 16 with Supabase stubs. `t072_lessons.sql` fails with and without T-078 (outdated test).
 
 ## Repository
 - `teachersergiy-wq/school_journal` — PUBLIC. `main` requires pull requests and forbids force pushes (T-008). Start commit messages with an agent tag such as `[claude]`, `[codex]`, `[grok]`.
@@ -44,7 +51,7 @@
 - The app does not yet show lesson numbers, kinds or colleague names, the lesson plan, or the T-091 trigger error in a friendly way.
 
 ## Next
-1. Grok: T-078 (card written).
+1. Owner/Claude: merge PR #41 (T-078, already applied). Follow-ups: `get_journal_sequence` still uses term bells on exception days; fix the outdated `t072_lessons.sql`. T-076 part 2 is unblocked.
 2. Claude: then T-081 (contract text) and the behavioural RLS re-run (T-023B).
 3. ChatGPT / Codex: T-093 (ready to start); then T-095, T-076; cards for T-074, T-075, T-077 are not written yet.
 4. Owner: smoke test of T-061b at 360 px; decide the CSV export of cancelled/replaced/future lessons; decide the free backup/export cadence (T-043).
