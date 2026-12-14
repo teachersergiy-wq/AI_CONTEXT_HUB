@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-14 (T-078 ACCEPTED and applied to live, PR #41 to be merged). Previous: 2026-12-14 (Grok started T-078 on branch `grok/T-078`; T-095 PR #39 merged; T-094 applied; cards cross-checked against D5–D8).
+Last updated: 2026-12-14 (T-076 parts 1+2 implemented in PR #40; CI PASS 79/79; Claude review and owner 360 px smoke test pending). T-078 ACCEPTED and applied to live; PR #41 merge pending. Previous: 2026-12-14 (Grok started T-078 on branch `grok/T-078`; T-095 PR #39 merged; T-094 applied; cards cross-checked against D5–D8).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-14) — check here before starting anything
@@ -23,7 +23,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 | 1 | [T-061b](tasks/T-061b.md) | **DONE** — PR #34 |
 | 2 | [T-093](tasks/T-093.md) | **DONE** — PR #38 |
 | 3 | [T-095](tasks/T-095.md) | **DONE** — PR #39 |
-| 4 | [T-076](tasks/T-076.md) | **IN PROGRESS — ChatGPT, PR #40**. Part 1 implementation; CI PASS (76/76 tests, static checks, build, Pages subpath). Claude review and owner 360 px smoke test pending. Part 2 waits for T-078 applied. |
+| 4 | [T-076](tasks/T-076.md) | **IN PROGRESS — ChatGPT, PR #40**. Parts 1 and 2 implemented; T-078 ACCEPTED and applied. CI PASS (79/79 tests, static checks, build, Pages subpath). Claude review and owner 360 px smoke test pending. |
 | 5 | T-074, T-075, T-077 | cards not written yet |
 
 Claude: T-081 stays open and follows the Grok queue.
