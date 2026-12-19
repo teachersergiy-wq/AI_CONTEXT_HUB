@@ -2,19 +2,19 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-19 (T-078 squash-merged, PR #41, commit `354dac20`; Grok queue T-092→T-094→T-078 fully DONE; T-081 card written, PLANNED, next for Claude). Previous: 2026-12-14 (T-076 parts 1+2 squash-merged, PR #40, commit `64f31de6`, deployed to prod for owner's live smoke test; owner explicitly asked to merge now rather than wait for the smoke test, with revert-if-needed as the safety net).
+Last updated: 2026-12-19 (T-081 PR #42 open, CI green, mergeable clean, Claude ACCEPTED — awaiting owner's merge signal). Previous: 2026-12-19 (T-078 squash-merged, PR #41, commit `354dac20`; Grok queue T-092→T-094→T-078 fully DONE).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 ## Next up (as of 2026-12-19) — check here before starting anything
 Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged).
 
-**Database queue (Grok):** empty. T-092 → T-094 → T-078, strictly in that order, are all **DONE**. No new Grok card yet.
+**Database queue (Grok):** empty. T-092 → T-094 → T-078, strictly in that order, are all **DONE**. No new Grok card yet — waiting on T-081 to confirm exactly what's live before scoping the next one.
 
 **Claude queue:**
 
 | Order | ID | Status |
 |---|---|---|
-| 1 | [T-081](tasks/T-081.md) | PLANNED (card written 19.12.2026) — update `DATA_CONTRACT.md` to v1.4 to match T-072…T-078 and decisions D5–D8. |
+| 1 | [T-081](tasks/T-081.md) | **ACCEPTED, awaiting merge** — PR #42 (`claude/T-081`, CI green, `mergeable_state: clean`, diff only `DATA_CONTRACT.md`). Claude's verdict: ACCEPTED — every change verified against the live database (columns, function signatures, grants, RLS), not just against task cards. |
 
 **Application queue (ChatGPT or Codex):**
 
@@ -30,6 +30,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
 - Owner: browser/mobile smoke test of T-095 at 360 px with fictional demo data.
 - Owner: browser/mobile/keyboard smoke test of T-076 now on prod (live Supabase — confirming generation on prod creates real lesson rows, not a sandbox); revert commit `64f31de6` if a problem turns up.
+- Owner: merge signal for PR #42 (T-081).
 
 **Owner decisions:** D5–D8 in `DECISIONS.md`. No open owner questions block T-081.
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
@@ -47,4 +48,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-093](tasks/T-093.md) | ChatGPT | Continuous lesson numbering, lesson kinds and unnumbered lessons | **DONE** — PR #38 |
 | [T-095](tasks/T-095.md) | ChatGPT | Replacement flows and «Заміни» reports | **DONE** — PR #39 |
 | [T-076](tasks/T-076.md) | ChatGPT | Planned lesson list, term filter, semester generation (preview/confirm/apply) | **DONE** — PR #40 squash-merged `64f31de6`, 14.12.2026 |
-| [T-081](tasks/T-081.md) | Claude | Update `DATA_CONTRACT.md` to v1.4 (T-072…T-078, D5–D8) | PLANNED — card written 19.12.2026 |
+| [T-081](tasks/T-081.md) | Claude | Update `DATA_CONTRACT.md` to v1.4 (T-072…T-078, D5–D8) | **ACCEPTED, awaiting merge** — PR #42, CI green, mergeable clean |
