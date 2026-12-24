@@ -1,5 +1,12 @@
 # TODO — School Journal
 
+## Open after 2026-12-24
+- [ ] Show lessons outside the weekly schedule on "Today" and in the week view, marked as outside the schedule (includes extra and substitution lessons without a matching entry). Task card not written.
+- [ ] Owner: browser check of the week view (T-075) on a computer and at 360 px.
+- [ ] Extend the demo term and schedule entry (they end on 2026-12-24).
+
+## Earlier list (parts are outdated; check CURRENT_STATE and TASKS)
+
 - [x] DATA_CONTRACT ACCEPTED.
 - [x] T-005 Supabase Free project created (`jhvlgjjpwtxpxmshdqza`, `eu-west-2`).
 - [x] T-020 merged to `main` (PR #1).

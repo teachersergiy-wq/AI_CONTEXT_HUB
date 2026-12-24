@@ -2,11 +2,11 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-23 (T-043 **DONE** — weekly backup workflow confirmed working after fixing the connection string; root cause: Direct connection resolves IPv6-only, GitHub runners have no IPv6, fixed by switching the `SJ_BACKUP_DB_URL` secret to a Session pooler URI).
+Last updated: 2026-12-24 (T-074 merged as PR #44; T-075 reviewed by Claude and merged as PR #45, squash `5c42399`, on the owner's instruction). See `HANDOFF_2026-12-24.md`.
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
-## Next up (as of 2026-12-23) — check here before starting anything
-Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`, workflow confirmed green with artifact 23.12.2026).
+## Next up (as of 2026-12-24) — check here before starting anything
+Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`, workflow confirmed green with artifact 23.12.2026), T-074 (PR #44, merged), T-075 (PR #45, merged `5c42399`).
 
 **Database queue (Grok):** empty.
 
@@ -20,17 +20,19 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 | 2 | [T-093](tasks/T-093.md) | **DONE** — PR #38 |
 | 3 | [T-095](tasks/T-095.md) | **DONE** — PR #39 |
 | 4 | [T-076](tasks/T-076.md) | **DONE** — PR #40 |
-| 5 | [T-074](tasks/T-074.md) | PLANNED — card written 19.12.2026, backend ready (`get_day_schedule`, v1.4) |
-| 6 | [T-075](tasks/T-075.md) | PLANNED — card written 19.12.2026, depends on T-074 |
+| 5 | [T-074](tasks/T-074.md) | **DONE** — PR #44 |
+| 6 | [T-075](tasks/T-075.md) | **DONE** — PR #45; manual browser check pending |
 | 7 | T-077 | card not written yet (lesson-plan editor, bulk/paste input) |
 
 **Open small items (not blocking):**
+- Lessons outside the weekly schedule are not shown on "Today" or in the week view (see `TODO.md`; task card not written yet).
+- Owner: browser check of T-075 on a computer and at 360 px.
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
 - Owner: browser/mobile smoke test of T-095 at 360 px with fictional demo data.
 - Owner: browser/mobile/keyboard smoke test of T-076 now on prod; revert commit `64f31de6` if a problem turns up.
 - Minor, not blocking: `backup.yml`'s `actions/upload-artifact@v4` emits a Node.js 20 deprecation warning (GitHub forces it onto Node 24 automatically) — no action needed unless GitHub later makes this a hard failure.
 
-**Owner decisions:** D5–D8 in `DECISIONS.md`. No open owner questions.
+**Owner decisions:** D5–D8 in `DECISIONS.md`.
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
 
 ## Note
@@ -47,6 +49,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-095](tasks/T-095.md) | ChatGPT | Replacement flows | **DONE** — PR #39 |
 | [T-076](tasks/T-076.md) | ChatGPT | Planned lesson list / generation | **DONE** — PR #40 |
 | [T-081](tasks/T-081.md) | Claude | DATA_CONTRACT v1.4 | **DONE** — PR #42 squash `58a9a86`, 19.12.2026 |
-| [T-074](tasks/T-074.md) | ChatGPT/Codex | Home screen | PLANNED |
-| [T-075](tasks/T-075.md) | ChatGPT/Codex | Week view | PLANNED |
+| [T-074](tasks/T-074.md) | ChatGPT/Codex | Home screen | **DONE** — PR #44 |
+| [T-075](tasks/T-075.md) | ChatGPT | Week view | **DONE** — PR #45 squash `5c42399`, 24.12.2026 |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`, 20.12.2026; weekly run confirmed green 23.12.2026, artifact `school-journal-public-backup` (20.8 KB) |
