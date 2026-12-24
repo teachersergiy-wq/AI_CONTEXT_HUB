@@ -8,10 +8,19 @@ Applies to Owner, Claude, Grok and ChatGPT unless the owner objects.
 | Owner | Decisions, acceptance of each phase | |
 | Claude | Requirements, task cards, `DATA_CONTRACT.md`, review, Hub updates | Does not write the main app code or schema |
 | Grok | Database: schema, migrations, RLS, seed data, SQL views for reports (`supabase/` in the app repo) | Does not change app code |
-| ChatGPT | Application code (everything outside `supabase/`) | Does not change the schema |
+| ChatGPT / Codex | Application code (everything outside `supabase/`) | Does not change the schema |
 
 ## Source of truth
 The GitHub repositories are the source of truth, not any AI chat. Before starting, read in `AI_CONTEXT_HUB`: `projects/school_journal/PROJECT_CONTEXT.md`, `CURRENT_STATE.md`, `DECISIONS.md`, `TODO.md`, `TASKS.md`, and your task card in `tasks/`.
+
+## Where things live (no copies between repositories)
+| What | Where |
+|---|---|
+| Data contract | `school_journal/DATA_CONTRACT.md` (the Hub holds only a link) |
+| Code changes | `school_journal/CHANGELOG.md` |
+| Technical reports and new task handoffs | `school_journal/docs/` and the PR description |
+| Project state, decisions, open items, tasks | `AI_CONTEXT_HUB/projects/school_journal/` |
+| Project events (decisions, organisation, database incidents) | Hub `CHANGELOG.md` |
 
 ## Tasks
 - Each task has a card `projects/school_journal/tasks/T-xxx.md`; the board is `TASKS.md`.
@@ -43,4 +52,4 @@ Claude's verdict: **ACCEPTED**, or **REWORK** with a numbered list of remarks. T
 Only synthetic data about students in the repository, in pull requests and in AI chats. Never paste real class lists, names or grades.
 
 ## Limit
-Claude sees only what is in the repositories or what the owner passes on. It reviews results, not what happens inside other AIs' chats. Claude's GitHub integration is currently read-only, so Claude reviews by reading branches and pull requests, and others commit.
+Claude sees only what is in the repositories or what the owner passes on. It reviews results, not what happens inside other AIs' chats. Claude merges or writes to GitHub only on the owner's instruction or for Hub updates.
