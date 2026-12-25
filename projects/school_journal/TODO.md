@@ -6,9 +6,9 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 
 ## Owner
 - [ ] Decide whether CSV export should include cancelled, replaced and future lessons.
-- [ ] New dates for the demo term and schedule entry (they ended on 2026-12-24).
-- [ ] D10: choose what comes after T-098 (schedule and bell setup, or desktop journal).
+- [ ] Second semester start date confirmed: 2027-01-11 (owner, 2026-12-25). Still needed: the end date of the second semester, before the `terms` row, bell schedule and non-working days for it can be entered.
 - Browser checks: closed by the owner's decision on 2026-12-25; defects will be handled if found.
+- D10 work order (desktop foundation → schedule/bell setup → desktop journal → desktop topics → phone polish): confirmed by the owner 2026-12-25. See `UI_REQUIREMENTS.md`.
 
 ## Quality
 - [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.
