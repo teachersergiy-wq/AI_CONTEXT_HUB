@@ -2,20 +2,20 @@
 
 Open items only. Task statuses are in `TASKS.md`; the earlier list is in git history.
 
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 
 ## Application
-- [ ] Show lessons outside the weekly schedule on "Today" and in the week view, marked as outside the schedule. Task card not written.
 - [ ] T-077: lesson-plan editor. Task card not written.
 
 ## Owner
-- [ ] Browser checks at 360 px: T-061b, T-095, T-076, T-075 (T-075 also on a computer).
+- [ ] Browser checks at 360 px: T-061b, T-095, T-076, T-075, T-097 (T-075 and T-097 also on a computer).
 - [ ] Decide whether CSV export should include cancelled, replaced and future lessons.
-- [ ] New dates for the demo term and schedule entry (they end on 2026-12-24).
+- [ ] New dates for the demo term and schedule entry (they ended on 2026-12-24).
 
 ## Quality
-- [ ] T-023B: behavioural Row-Level Security re-run.
-- [ ] Run `t072_lessons.sql` and `t094_replacements.sql` (`t072_lessons.sql` was reported outdated).
+- [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.
+- [ ] Run `t072_lessons.sql`, `t094_replacements.sql` and `t097_outside_schedule.sql` in rolled-back transactions.
+- [ ] Move `docs/DATA_CONTRACT_T-097.md` into `DATA_CONTRACT.md` in the next contract version.
 - [ ] Review Supabase Performance Advisor findings (not rechecked on the new database).
 
 ## Deferred
