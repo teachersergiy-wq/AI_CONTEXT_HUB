@@ -18,7 +18,7 @@ All of these must be convenient:
 
 Not decided by the owner: hiding any existing function on the phone. Until decided, nothing is removed from the mobile mode.
 
-## Work plan (PLANNED, proposed by Claude; task cards not created yet)
+## Work plan (confirmed by the owner, 2026-12-25; task cards are created as each stage starts)
 | Stage | Content | Note |
 |---|---|---|
 | 1 | T-098: desktop foundation (top navigation, wide layout, today and week) | card exists |
