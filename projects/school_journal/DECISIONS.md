@@ -151,3 +151,12 @@
 4. Extra lessons still do not occupy plan items (D7 §I.1). Held lessons keep the topic they showed; `mark_lesson_held` and `try_hold_lesson` must never overwrite a typed topic with the plan topic (they fill it in only when the text is empty).
 **Consequence:** it replaces the T-073 behaviour where a typed topic on a regular lesson did not occupy a plan item; the T-073 tests and the planned lesson list (T-076) are aligned with this. T-094 (blocker B4) is reworked accordingly; T-093 shows the plan topic as a placeholder or default in the topic field.
 **Decided by:** owner (2026-12-13), recorded by Claude.
+
+## 2026-12-25 — D9: Two interface modes — mobile and desktop
+**Decision (owner, 2026-12-25):** the application gets two display modes by window width.
+1. **Mobile** (unchanged): the current layout, bottom navigation, content capped around 760px. Applies below the desktop breakpoint, including the owner's own phone (a 720×1650 px, ~268 ppi Android device, HD+ class — its CSS viewport is a narrow width typical of that device class, so it stays in mobile mode under this breakpoint regardless of exact value chosen).
+2. **Desktop breakpoint:** `min-width: 1024px`. The 768–1024px range (tablets) stays in mobile layout; there is no separate third mode for now.
+3. **Desktop navigation:** a top menu replaces the bottom navigation bar on desktop. Destinations stay the same.
+4. **Priority:** immediate — the next task for ChatGPT/Codex, ahead of other non-blocking open items.
+**Work:** T-098, redefined from "wider week view" to the general desktop-interface foundation (top nav, wide layout, starting with today/week screens); later tasks extend it to the journal grid, lesson window, replacement reports and the plan editor.
+**Decided by:** owner (2026-12-25), recorded by Claude.
