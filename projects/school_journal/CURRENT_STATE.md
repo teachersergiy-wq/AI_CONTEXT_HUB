@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-25 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Merged up to T-097 (PR #49, squash `ba80393`); no open pull requests. The data contract is `DATA_CONTRACT.md` v1.4 plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Merged up to T-077 (PR #50, squash `a2e03ad`). The data contract is `DATA_CONTRACT.md` v1.4 plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 ## Repository and hosting
 - `teachersergiy-wq/school_journal` — public; `main` requires pull requests. Commit messages start with an agent tag.
@@ -26,6 +26,6 @@
 - Behavioural Row-Level Security re-run (T-023B).
 - SQL test files `t072_lessons.sql` (updated, PR #48), `t094_replacements.sql` and the whole `t097_outside_schedule.sql` (the T-097 migration was checked with Claude's own rolled-back checks).
 - Two-teacher isolation (T-050).
-- Browser checks: T-061b, T-095, T-076, T-075, T-097; clearing a mark in the grid (T-064).
+- Browser checks: T-061b, T-095, T-076, T-075, T-097, T-077; clearing a mark in the grid (T-064).
 - `generate_lessons` has not been run on the live database (as of 2026-12-14; not rechecked).
-- Pages deployment after PR #49.
+- Pages deployment after PR #50.
