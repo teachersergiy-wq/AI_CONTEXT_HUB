@@ -2,10 +2,10 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-24 (T-074 merged as PR #44; T-075 reviewed by Claude and merged as PR #45, squash `5c42399`, on the owner's instruction; T-097 card added and T-023B re-run assigned). See `HANDOFF_2026-12-24.md`.
+Last updated: 2026-12-25 (T-097 contract addendum merged as PR #46, squash `f89d604`; the database part can start). See `HANDOFF_2026-12-24.md`.
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
-## Next up (as of 2026-12-24) — check here before starting anything
+## Next up (as of 2026-12-25) — check here before starting anything
 Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`, workflow confirmed green with artifact 23.12.2026), T-074 (PR #44, merged), T-075 (PR #45, merged `5c42399`).
 
 **Database queue (Grok):**
@@ -13,11 +13,11 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 | Order | ID | Starts when |
 |---|---|---|
 | 1 | [T-023B](tasks/T-023B.md) re-run on NEW DB | now (see below) |
-| 2 | [T-097](tasks/T-097.md) database part | contract updated by Claude |
+| 2 | [T-097](tasks/T-097.md) database part | now — contract: `docs/DATA_CONTRACT_T-097.md` in `school_journal`; apply only after Claude's review |
 
 T-023B re-run: check RLS for owner, anon and a user without a profile after T-072 to T-094 and T-078; run `t072_lessons.sql` (reported outdated) and `t094_replacements.sql`. Tests only in rolled-back transactions, no schema changes; test fixes and the report in `docs/` through a pull request.
 
-**Claude queue:** T-097 contract update.
+**Claude queue:** empty (review of the T-097 pull requests when opened).
 
 **Application queue (ChatGPT or Codex):**
 
@@ -59,5 +59,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-081](tasks/T-081.md) | Claude | DATA_CONTRACT v1.4 | **DONE** — PR #42 squash `58a9a86`, 19.12.2026 |
 | [T-074](tasks/T-074.md) | ChatGPT/Codex | Home screen | **DONE** — PR #44 |
 | [T-075](tasks/T-075.md) | ChatGPT | Week view | **DONE** — PR #45 squash `5c42399`, 24.12.2026 |
-| [T-097](tasks/T-097.md) | Claude, Grok, ChatGPT/Codex | Lessons outside the schedule | PLANNED |
+| [T-097](tasks/T-097.md) | Claude, Grok, ChatGPT/Codex | Lessons outside the schedule | IN PROGRESS (contract done, PR #46) |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`, 20.12.2026; weekly run confirmed green 23.12.2026, artifact `school-journal-public-backup` (20.8 KB) |
