@@ -22,10 +22,11 @@
 ## Auth (owner's statement, 2026-12-09; not verified by Claude)
 - New-user signup, manual linking and anonymous sign-ins are off; email confirmation is on; Site URL and Redirect URLs point to the Pages address.
 
+## Browser checks
+- The owner decided on 2026-12-25 to treat them as done and to return to any defect found. Claude has not seen the screens.
+
 ## Not verified
 - Behavioural Row-Level Security re-run (T-023B).
-- SQL test files `t072_lessons.sql` (updated, PR #48), `t094_replacements.sql` and the whole `t097_outside_schedule.sql` (the T-097 migration was checked with Claude's own rolled-back checks).
+- SQL test files `t072_lessons.sql` (updated, PR #48), `t094_replacements.sql` and the whole `t097_outside_schedule.sql`.
 - Two-teacher isolation (T-050).
-- Browser checks: T-061b, T-095, T-076, T-075, T-097, T-077; clearing a mark in the grid (T-064).
 - `generate_lessons` has not been run on the live database (as of 2026-12-14; not rechecked).
-- Pages deployment after PR #50.
