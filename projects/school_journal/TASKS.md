@@ -30,7 +30,7 @@ T-023B re-run: check RLS for owner, anon and a user without a profile after T-07
 | 5 | [T-074](tasks/T-074.md) | **DONE** — PR #44 |
 | 6 | [T-075](tasks/T-075.md) | **DONE** — PR #45; manual browser check pending |
 | 7 | T-077 | card not written yet (lesson-plan editor, bulk/paste input) |
-| 8 | [T-097](tasks/T-097.md) application part | **IN PROGRESS** — `chatgpt/T-097`; may start before migration |
+| 8 | [T-097](tasks/T-097.md) application part | **IN PROGRESS** — PR #49 open; `chatgpt/T-097`; not merged |
 
 **Open small items (not blocking):**
 - Lessons outside the weekly schedule are not shown on "Today" or in the week view (see T-097).
@@ -59,5 +59,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-081](tasks/T-081.md) | Claude | DATA_CONTRACT v1.4 | **DONE** — PR #42 squash `58a9a86`, 19.12.2026 |
 | [T-074](tasks/T-074.md) | ChatGPT/Codex | Home screen | **DONE** — PR #44 |
 | [T-075](tasks/T-075.md) | ChatGPT | Week view | **DONE** — PR #45 squash `5c42399`, 24.12.2026 |
-| [T-097](tasks/T-097.md) | Claude, Grok, ChatGPT/Codex | Lessons outside the schedule | IN PROGRESS — application: ChatGPT, `chatgpt/T-097`; contract done, database pending |
+| [T-097](tasks/T-097.md) | Claude, Grok, ChatGPT/Codex | Lessons outside the schedule | IN PROGRESS — application: ChatGPT, PR #49 open (not merged); contract done, database pending |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`, 20.12.2026; weekly run confirmed green 23.12.2026, artifact `school-journal-public-backup` (20.8 KB) |
