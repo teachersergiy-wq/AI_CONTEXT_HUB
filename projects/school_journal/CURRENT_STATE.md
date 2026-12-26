@@ -1,11 +1,13 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-26 15:40 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-26 16:30 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-098/T-099 (PR #51) and T-100 (PR #53, squash `b3ea527`, merged 2026-12-26 on the owner's signal "зливай"); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-101…T-103 are planned (D11 order): T-101 semesters/non-working days/bells, T-102 weekly grid (part 1 Grok: `set_weekly_schedule`), T-103 setup wizard.
+- T-101 (semesters/non-working days/bells) IN PROGRESS on `codex/T-101`.
+- T-102 part 1 (`set_weekly_schedule`, Grok) — Claude ACCEPTED, [PR #54](https://github.com/teachersergiy-wq/school_journal/pull/54), head `7e609de`; not merged and not applied — awaiting the owner's "зливай №54", then a separate "застосовуй" for the live database. Part 2 (app grid) blocked until applied.
+- T-103 (setup wizard) PLANNED.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered — T-101/T-102 should take priority.
 - Owner still needs to browser-test T-100 (classes/students/journals screens) at 360px and ≥1024px; whether a deactivated student disappears from the lesson window and journal grid is not verified.
 - Next coordinator: start with `HANDOFF_CLAUDE.md`.
@@ -21,7 +23,7 @@
 
 ## Database (checked by Claude, 2026-12-25)
 - Project `school_jurnal_supabase`, ref `jhvlgjjpwtxpxmshdqza`, Free, `eu-west-2`. The old project `dtpyvyedcptdkdsowmco` is lost (`MIGRATION_TO_NEW_SUPABASE.md`).
-- 26 migrations; the last is `20261225090000_t097_lessons_outside_schedule` (history version `20261225071020`).
+- 26 migrations; the last applied is `20261225090000_t097_lessons_outside_schedule` (history version `20261225071020`). PR #54 adds `20261226090000_t102_set_weekly_schedule` — written, reviewed, **not yet applied**.
 - `get_day_schedule` and `get_week_schedule` return every lesson of the date; for 2026-12-24 both return 4 lessons. `anon` cannot execute them.
 - No unique constraint on `students` (nor on `classes` with an empty letter); found during T-100 review, 2026-12-26 — not blocking for single-user access, noted in `TASKS.md` open items.
 
@@ -40,3 +42,4 @@
 - SQL test files `t072_lessons.sql` (updated, PR #48), `t094_replacements.sql` and the whole `t097_outside_schedule.sql`.
 - Two-teacher isolation (T-050).
 - Whether a deactivated student disappears from the lesson window and the journal grid (outside the T-100 diff).
+- `supabase/tests/t102_set_weekly_schedule.sql` not yet run on the live database (migration not applied).
