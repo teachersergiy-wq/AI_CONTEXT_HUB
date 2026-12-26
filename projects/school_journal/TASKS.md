@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-25 (D9/D10: T-098 is PLANNED, priority 1). See `HANDOFF_2026-12-25.md`.
+Last updated: 2026-12-26 (T-099 added — five-day week view, priority 2). See `HANDOFF_2026-12-25.md`.
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -14,11 +14,12 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Claude queue:** T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
 - Database hygiene (for Grok, later): `authenticated` also holds TRUNCATE, TRIGGER and REFERENCES on `lesson_plan_items`; check other tables.
+- No way in the app yet to delete a lesson once it is cancelled or replaced (see `TODO.md`).
 - Minor, not blocking: `backup.yml`'s `actions/upload-artifact@v4` emits a Node.js 20 deprecation warning — no action needed unless GitHub makes it a hard failure.
 
 **Owner decisions:** D5–D9 in `DECISIONS.md`, D10 in `UI_REQUIREMENTS.md`.
@@ -43,4 +44,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-097](tasks/T-097.md) | Claude, Grok, ChatGPT/Codex | Lessons outside the schedule | **DONE** — PR #46, #47 (applied), #49 |
 | [T-077](tasks/T-077.md) | ChatGPT | Lesson-plan editor, bulk paste | **DONE** — PR #50 squash `a2e03ad` |
 | [T-098](tasks/T-098.md) | ChatGPT / Codex | Desktop interface (≥1024px, top navigation) | PLANNED — priority 1 (D9) |
+| [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | PLANNED — priority 2 |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
