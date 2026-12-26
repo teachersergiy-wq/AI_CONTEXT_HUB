@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-26 16:30 (T-102 part 1 ACCEPTED, PR #54; awaits owner's "зливай №54" then "застосовуй"). See `HANDOFF_CLAUDE.md`.
+Last updated: 2026-12-26 16:45 (T-101 PR #55, CI green). See `HANDOFF_CLAUDE.md`.
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -14,9 +14,9 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Claude queue:** after T-102 part 1 is merged and applied: T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** T-100 (classes, students, journals, import; priority 1) — **DONE**, PR #53 merged. [T-101](tasks/T-101.md) (semesters, days off, bells) — IN PROGRESS, branch `codex/T-101`. [T-102](tasks/T-102.md) part 1 (weekly grid DB function, Grok) — ACCEPTED, PR #54, awaiting merge+apply; part 2 (app) PLANNED, blocked until part 1 is applied. [T-103](tasks/T-103.md) (wizard) PLANNED. Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** T-100 (classes, students, journals, import; priority 1) — **DONE**, PR #53 merged. [T-101](tasks/T-101.md) (semesters, days off, bells) — REVIEW, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55), CI green. [T-102](tasks/T-102.md) part 1 (weekly grid DB function, Grok) — ACCEPTED, PR #54, awaiting merge+apply; part 2 (app) PLANNED, blocked until part 1 is applied. [T-103](tasks/T-103.md) (wizard) PLANNED. Contract section 13 merged (PR #52, `40feeea`).
 
-**Application queue (ChatGPT or Codex):** T-101 in progress (`codex/T-101`). T-102 part 2 next, once part 1 is applied. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** T-101 — REVIEW, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55), CI green. T-102 part 2 next, once T-102 part 1 is applied. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
