@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-26 15:20 (T-098/T-099 merged; T-100 awaits re-review). See `HANDOFF_CLAUDE.md`.
+Last updated: 2026-12-26 15:30 (T-100 ACCEPTED, PR #53, round 3; awaits owner's "зливай №53"). See `HANDOFF_CLAUDE.md`.
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -12,16 +12,17 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Database queue (Grok):** T-102 part 1 (`set_weekly_schedule`).
 
-**Claude queue:** re-review of T-100 (PR #53). Then T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
+**Claude queue:** T-100 (PR #53) ACCEPTED, awaiting the owner's "зливай №53". After that: T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** [T-100](tasks/T-100.md) (classes, students, journals, import; priority 1) → [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). T-100 REVIEW — [PR #53](https://github.com/teachersergiy-wq/school_journal/pull/53), review round 2 fixes pushed, CI green; T-101–T-103 remain PLANNED. Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** [T-100](tasks/T-100.md) (classes, students, journals, import; priority 1) → [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). T-100 ACCEPTED — [PR #53](https://github.com/teachersergiy-wq/school_journal/pull/53), head `7337413`, round 3 review posted; awaiting "зливай №53". T-101–T-103 remain PLANNED. Contract section 13 merged (PR #52, `40feeea`).
 
-**Application queue (ChatGPT or Codex):** T-100 rework if the re-review asks for it. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** available after T-100 merges: T-101. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
 - Database hygiene (for Grok, later): `authenticated` also holds TRUNCATE, TRIGGER and REFERENCES on `lesson_plan_items`; check other tables.
 - No way in the app yet to delete a lesson once it is cancelled or replaced (see `TODO.md`).
+- No unique constraint on students (nor on classes with an empty letter) in the database; found during T-100 review, not blocking (single-user access for now).
 - Minor, not blocking: `backup.yml`'s `actions/upload-artifact@v4` emits a Node.js 20 deprecation warning — no action needed unless GitHub makes it a hard failure.
 
 **Owner decisions:** D5–D9 in `DECISIONS.md`, D10 in `UI_REQUIREMENTS.md`.
@@ -47,5 +48,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-077](tasks/T-077.md) | ChatGPT | Lesson-plan editor, bulk paste | **DONE** — PR #50 squash `a2e03ad` |
 | [T-098](tasks/T-098.md) | ChatGPT / Codex | Desktop interface (≥1024px, top navigation) | **DONE** — PR #51 |
 | [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | **DONE** — inside PR #51 |
-| [T-100](tasks/T-100.md) | ChatGPT / Codex | Classes, students, journals, import | REVIEW — PR #53; Claude re-review pending |
+| [T-100](tasks/T-100.md) | ChatGPT / Codex | Classes, students, journals, import | **ACCEPTED** — PR #53, head `7337413`; awaiting "зливай №53" |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
