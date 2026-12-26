@@ -2,15 +2,17 @@
 
 Open items only. Task statuses are in `TASKS.md`; the earlier list is in git history.
 
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 
 ## Owner
 - [ ] Decide whether CSV export should include cancelled, replaced and future lessons.
 - Second semester: `terms` row created (2027-01-11 – 2027-05-28), bell schedule corrected and copied to it — 1) 8:30–9:15 2) 9:25–10:10 3) 10:30–11:15 4) 11:35–12:20 5) 12:30–13:15 6) 13:25–14:10 7) 14:20–15:05 (owner, 2026-12-25; same for the whole year, first semester's slots 3–7 were wrong and have been corrected to match).
-- [ ] The weekly schedule (`schedule_entries`) is only valid through 2026-12-24 (`valid_to`) — nothing is set up for the second semester yet. Needs an owner decision: does the Tuesday/slot-3 Algebra lesson continue unchanged into the second semester (just extend `valid_to`), or does the weekly schedule change? Without this, `generate_lessons` will create zero regular lessons for the second semester.
+- First semester's weekly schedule (`schedule_entries`) replaced with the owner's real pattern (2026-12-26): Monday slot 2, Tuesday slot 4, Friday slot 1, for 2026-09-01–2026-12-24. The owner had only added three individual lessons by hand for the first week, which does not define a recurring pattern — there is no screen yet for editing `schedule_entries` (see stage 2 of `UI_REQUIREMENTS.md`); Claude entered it directly. Owner still needs to run "Сформувати уроки семестру" for semester I to fill in the rest of the weeks.
+- [ ] Second semester's weekly schedule will be different from the first (owner, 2026-12-26) — not yet specified. Needed before `generate_lessons` can create any regular lessons for the second semester.
 - [ ] Non-working days (`calendar_days`) for the second semester (holidays, spring break) not yet given.
 - Browser checks: closed by the owner's decision on 2026-12-25; defects will be handled if found.
 - D10 work order (desktop foundation → schedule/bell setup → desktop journal → desktop topics → phone polish): confirmed by the owner 2026-12-25. See `UI_REQUIREMENTS.md`.
+- 2026-12-26: 5 leftover trial lessons in status cancelled/replaced (04.12, 07.12, 12.12, 13.12×2) deleted directly in the database at the owner's request — there is no delete action anywhere in the app for a lesson once it is cancelled or replaced (see the Quality item below).
 
 ## Quality
 - [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.
@@ -18,7 +20,8 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - [ ] Move `docs/DATA_CONTRACT_T-097.md` into `DATA_CONTRACT.md` in the next contract version.
 - [ ] Review Supabase Performance Advisor findings (not rechecked on the new database).
 - [ ] Remove TRUNCATE, TRIGGER and REFERENCES from `authenticated` where not needed (Grok).
-- [ ] Investigate reported week-view bug (lessons for one day appearing spread across the following days) — code review (schedule.js, main.js, CSS) found no cause; owner asked to retest after a hard refresh / incognito before filing as a real bug.
+- [ ] Investigate reported week-view bug (lessons for one day appearing spread across the following days) — code review (schedule.js, main.js, CSS) found no cause; owner asked to retest after a hard refresh / incognito before filing as a real bug. A second same-day-two-lessons case exists to retest against: 2026-12-13, slots 1 and 4.
+- [ ] No way in the app to delete a lesson once its status is cancelled or replaced: `getLessons` (the list used by the lesson-dates screen and its delete action) filters to `planned`/`held` only, and the planned-lessons screen that does show inactive lessons has no delete button. Needs a task card once T-098 clears.
 
 ## Deferred
 - [ ] T-050: several teachers, including the two-teacher isolation test.
