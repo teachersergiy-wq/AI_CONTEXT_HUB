@@ -14,7 +14,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Claude queue:** T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** [T-100](tasks/T-100.md) (classes, students, journals, import; priority 1) → [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). All PLANNED; contract section 13 merged (PR #52, `40feeea`), T-100 is ready to start.
+**Setup forms (D11, 2026-12-26):** [T-100](tasks/T-100.md) (classes, students, journals, import; priority 1) → [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). T-100 IN PROGRESS — `codex/T-100`; T-101–T-103 remain PLANNED. Contract section 13 merged (PR #52, `40feeea`).
 
 **Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, REWORK — PR #51, week grid bug, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
 
@@ -47,4 +47,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-077](tasks/T-077.md) | ChatGPT | Lesson-plan editor, bulk paste | **DONE** — PR #50 squash `a2e03ad` |
 | [T-098](tasks/T-098.md) | ChatGPT / Codex | Desktop interface (≥1024px, top navigation) | REVIEW — PR #51; CI green; owner check pending |
 | [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | PLANNED — priority 2 |
+| [T-100](tasks/T-100.md) | ChatGPT / Codex | Classes, students, journals, import | IN PROGRESS — `codex/T-100` |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
