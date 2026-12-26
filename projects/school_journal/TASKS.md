@@ -10,9 +10,11 @@ Last updated: 2026-12-26 (T-099 added — five-day week view, priority 2). See `
 ## Next up — check here before starting anything
 Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`), T-074 (PR #44), T-075 (PR #45, merged `5c42399`), T-097 (PR #46, #47 applied, #49 merged `ba80393`), T-077 (PR #50, merged `a2e03ad`).
 
-**Database queue (Grok):** empty.
+**Database queue (Grok):** T-102 part 1 (`set_weekly_schedule`).
 
 **Claude queue:** T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
+
+**Setup forms (D11, 2026-12-26):** [T-100](tasks/T-100.md) (classes, students, journals, import; priority 1) → [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). All PLANNED; the contract (section 13) must be merged first.
 
 **Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, REVIEW — PR #51; CI green; owner check pending, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
 

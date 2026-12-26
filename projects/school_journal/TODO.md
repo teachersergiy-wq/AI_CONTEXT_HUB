@@ -14,6 +14,9 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - D10 work order (desktop foundation → schedule/bell setup → desktop journal → desktop topics → phone polish): confirmed by the owner 2026-12-25. See `UI_REQUIREMENTS.md`.
 - 2026-12-26: 5 leftover trial lessons in status cancelled/replaced (04.12, 07.12, 12.12, 13.12×2) deleted directly in the database at the owner's request — there is no delete action anywhere in the app for a lesson once it is cancelled or replaced (see the Quality item below).
 
+- [ ] Merge the contract PR (section 13), then assign T-100 (D11).
+- [ ] Semester II starts 2027-01-11: its weekly schedule and non-working days must be in before then; if T-102 is not ready, Claude can enter them directly at the owner's request.
+
 ## Quality
 - [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.
 - [ ] Run `t072_lessons.sql`, `t094_replacements.sql` and `t097_outside_schedule.sql` in rolled-back transactions.

@@ -160,3 +160,8 @@
 4. **Priority:** immediate — the next task for ChatGPT/Codex, ahead of other non-blocking open items.
 **Work:** T-098, redefined from "wider week view" to the general desktop-interface foundation (top nav, wide layout, starting with today/week screens); later tasks extend it to the journal grid, lesson window, replacement reports and the plan editor.
 **Decided by:** owner (2026-12-25), recorded by Claude.
+
+## 2026-12-26 — D11: Setup forms and usability work order
+**Decision (owner, 2026-12-26):** the usability proposals of Claude and Codex are accepted as directions, in this order: (1) contract update; (2) T-100 classes, students, journals, import; (3) T-101 semesters, non-working days, bells; (4) T-102 weekly grid, changes from a date, readiness check; (5) T-103 setup wizard; (6) daily work: next lesson, quick lesson filling, preview of replacement or cancellation effects; (7) semester and student summaries.
+**Consequence:** this replaces the order of stages 2–5 in `UI_REQUIREMENTS.md` where they differ. Cards for items 6–7 are written later. Changing bell times "from a date" (outside single-day exceptions) would need a schema change and is not in T-100…T-103.
+**Decided by:** owner (2026-12-26), recorded by Claude.

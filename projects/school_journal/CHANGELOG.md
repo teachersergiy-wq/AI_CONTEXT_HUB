@@ -1,5 +1,8 @@
 # Changelog — School Journal
 
+## 2026-12-26 — D11: setup forms
+- Owner approved the work order; cards T-100…T-103 added; contract section 13 proposed in the app repository.
+
 ## 2026-12-13 — T-094 applied to the live database
 - On the owner's signal Claude applied `20261213010000`, `20261213010050`, `20261213010100` from `724ff91` in one transaction (checksums verified; history rows written with the file versions; the temporary `http` extension removed).
 - Checked after: 20 migrations; 9 lessons, 40 records, 12 assessments, lesson data unchanged; SELECT-only on the two views; no `anon` EXECUTE; Security Advisor only the leaked-password warning.
