@@ -1,17 +1,17 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-26 15:30 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-26 15:40 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-077 (PR #50) and T-098 with T-099 (PR #51, merged 2026-12-26 on the owner's signal); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-098/T-099 (PR #51) and T-100 (PR #53, squash `b3ea527`, merged 2026-12-26 on the owner's signal "зливай"); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-100 (PR #53, `codex/T-100`, head `7337413`): Claude review round 3 — ACCEPTED (local `node --test` 125/125, `node scripts/check.mjs` pass, CI green, `mergeable_state: clean`); not merged, awaiting the owner's "зливай №53".
-- T-101…T-103 are planned.
-- Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered.
+- T-101…T-103 are planned (D11 order): T-101 semesters/non-working days/bells, T-102 weekly grid (part 1 Grok: `set_weekly_schedule`), T-103 setup wizard.
+- Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered — T-101/T-102 should take priority.
+- Owner still needs to browser-test T-100 (classes/students/journals screens) at 360px and ≥1024px; whether a deactivated student disappears from the lesson window and journal grid is not verified.
 - Next coordinator: start with `HANDOFF_CLAUDE.md`.
 
 ## Setup data and app coverage (checked by Claude, 2026-12-26)
-- `main` has no forms for terms, non-working days, classes, students, journals, bells or the weekly schedule (tables, grants and RLS exist). Lesson generation and the topic editor work. T-100 (not yet merged) adds the classes/students/journals forms.
+- `main` now has forms for classes, students (add/rename/deactivate, paste/CSV import) and journals/subjects (T-100, merged); still no forms for terms, non-working days, bells or the weekly schedule (tables, grants and RLS exist). Lesson generation and the topic editor work.
 - Live data: 2 terms; 11 non-working days (semester I); class 8А (10 students); 1 journal (algebra); bells for both terms; weekly schedule for semester I only; 48 lessons; 105 plan topics in semester I.
 
 ## Repository and hosting
@@ -33,7 +33,7 @@
 - New-user signup, manual linking and anonymous sign-ins are off; email confirmation is on; Site URL and Redirect URLs point to the Pages address.
 
 ## Browser checks
-- The owner decided on 2026-12-25 to treat earlier ones as done and to return to any defect found. PR #51 was merged on the owner's signal; no feedback on the screens yet. T-100 (PR #53) still needs an owner smoke test at 360px/≥1024px.
+- The owner decided on 2026-12-25 to treat earlier ones as done and to return to any defect found. PR #51 and PR #53 (T-100) were merged on the owner's signal; no feedback on either set of screens yet.
 
 ## Not verified
 - Behavioural Row-Level Security re-run (T-023B).
