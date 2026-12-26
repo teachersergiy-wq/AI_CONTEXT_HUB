@@ -17,6 +17,8 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - [ ] Assign T-100 to ChatGPT or Codex (contract section 13 merged, PR #52, squash `40feeea`).
 - [ ] Semester II starts 2027-01-11: its weekly schedule and non-working days must be in before then; if T-102 is not ready, Claude can enter them directly at the owner's request.
 
+- [ ] Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
+
 ## Quality
 - [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.
 - [ ] Run `t072_lessons.sql`, `t094_replacements.sql` and `t097_outside_schedule.sql` in rolled-back transactions.

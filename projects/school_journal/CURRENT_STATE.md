@@ -1,8 +1,17 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-25 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-26 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Merged up to T-077 (PR #50, squash `a2e03ad`). The data contract is `DATA_CONTRACT.md` v1.4 plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-077 (PR #50, `a2e03ad`); contract section 13 merged (PR #52, `40feeea`). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+
+**Open now:**
+- T-098 (PR #51, draft): REWORK — week grid and D12 empty slots.
+- T-100 is ready to start; T-101…T-103 and T-099 are planned.
+- Known defect in `main`: the CSP blocks the inline styles that place lessons in the week grid, so lessons show on the wrong days on wide screens.
+
+## Setup data and app coverage (checked by Claude, 2026-12-26)
+- The app has no forms for terms, non-working days, classes, students, journals, bells or the weekly schedule (tables, grants and RLS exist). Lesson generation and the topic editor work.
+- Live data: 2 terms; 11 non-working days (semester I); class 8А (10 students); 1 journal (algebra); bells for both terms; weekly schedule for semester I only; 48 lessons; 105 plan topics in semester I.
 
 ## Repository and hosting
 - `teachersergiy-wq/school_journal` — public; `main` requires pull requests. Commit messages start with an agent tag.
@@ -13,7 +22,6 @@
 - Project `school_jurnal_supabase`, ref `jhvlgjjpwtxpxmshdqza`, Free, `eu-west-2`. The old project `dtpyvyedcptdkdsowmco` is lost (`MIGRATION_TO_NEW_SUPABASE.md`).
 - 26 migrations; the last is `20261225090000_t097_lessons_outside_schedule` (history version `20261225071020`).
 - `get_day_schedule` and `get_week_schedule` return every lesson of the date; for 2026-12-24 both return 4 lessons. `anon` cannot execute them.
-- Demo term ends on 2026-12-24.
 
 ## Database (checked 2026-12-24, not rechecked)
 - 20 public tables, all with Row-Level Security; all policies target `authenticated`; `anon` has no table privileges in `public`.
@@ -29,4 +37,3 @@
 - Behavioural Row-Level Security re-run (T-023B).
 - SQL test files `t072_lessons.sql` (updated, PR #48), `t094_replacements.sql` and the whole `t097_outside_schedule.sql`.
 - Two-teacher isolation (T-050).
-- `generate_lessons` has not been run on the live database (as of 2026-12-14; not rechecked).

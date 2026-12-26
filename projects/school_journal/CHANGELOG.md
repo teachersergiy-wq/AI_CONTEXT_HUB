@@ -2,6 +2,10 @@
 
 ## 2026-12-26 — D11: setup forms
 - Owner approved the work order; cards T-100…T-103 added; contract section 13 proposed in the app repository.
+- Owner's setup vision checked against code, contract and live database (`UI_REQUIREMENTS.md`); Claude and Codex proposals merged (`PROPOSALS.md`).
+- Contract section 13 merged (school_journal PR #52, `40feeea`).
+- T-098 (PR #51) reviewed: REWORK. Week-view bug cause found (CSP blocks inline grid styles).
+- D12: empty lesson slots are shown as «вікно»; added to the T-098 rework.
 
 ## 2026-12-13 — T-094 applied to the live database
 - On the owner's signal Claude applied `20261213010000`, `20261213010050`, `20261213010100` from `724ff91` in one transaction (checksums verified; history rows written with the file versions; the temporary `http` extension removed).

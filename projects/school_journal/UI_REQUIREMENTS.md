@@ -26,3 +26,17 @@ Not decided by the owner: hiding any existing function on the phone. Until decid
 | 3 | PC: journal grid and lesson editing | |
 | 4 | PC: topics (lesson-plan editor, bulk paste) on a wide screen | builds on T-077 |
 | 5 | Phone: review lesson entry and journal grid (few taps, large controls) | |
+
+## Semester setup — owner's vision (2026-12-26)
+At the start of a semester the teacher enters, in separate forms:
+1. semester dates, weekends and holidays;
+2. school classes and their student lists;
+3. class journals (several subjects per class);
+4. the bell schedule, constant for the school year, editable for single days;
+5. the weekly schedule: 5 days × 7 lessons. Current load: mathematics grades 5 and 6 (5 per week each); algebra 7, 8, 9 (3 each); geometry 8, 9, 11 (2 each); algebra 11 (1) — 26 per week, 9 journals;
+6. planned lessons with date and start time are created from the weekly schedule to the end of the semester;
+7. the list of planned topics binds to the planned lessons.
+
+Result: for any day the teacher sees how many lessons, in which classes, on which topics.
+
+Coverage on 2026-12-26: 6 and 7 work, the day view works; 1–5 have no forms (cards T-100…T-102). Week view: D12.
