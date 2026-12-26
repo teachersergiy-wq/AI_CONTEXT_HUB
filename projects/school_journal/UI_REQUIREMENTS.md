@@ -40,3 +40,12 @@ At the start of a semester the teacher enters, in separate forms:
 Result: for any day the teacher sees how many lessons, in which classes, on which topics.
 
 Coverage on 2026-12-26: 6 and 7 work, the day view works; 1–5 have no forms (cards T-100…T-102). Week view: D12.
+
+## PC journal grid (D13, 2026-12-27)
+Cards T-104 (compact grid) and T-105 (summary columns).
+
+| Place | Columns |
+|---|---|
+| Right after each control work | «Зошит», «Повед.», «Д/З», «сер.», «Тема» |
+| End of semester I | «Пропуски», «сер.», «І семестр» |
+| End of semester II | «Пропуски», «сер.», «ІІ семестр», «сер.», «Рік» |

@@ -170,3 +170,8 @@
 **Decision (owner, 2026-12-26):** when a day has no lesson in a slot (for example the 1st), the schedule shows an empty slot there. All lessons with the same number stand on one level across the week.
 **How it is applied (Claude):** week grid — rows 1–7 (more only if a later slot is used), every free cell is a marked «вікно»; single-day views (phone week day and «Сьогодні») — free slots from 1 up to the day's last lesson. A day with no lessons at all keeps its current message.
 **Decided by:** owner (2026-12-26), recorded by Claude.
+
+## 2026-12-27 — D13: PC journal grid and summary columns
+**Decision (owner, 2026-12-26/27):** on the PC the journal looks like the owner's spreadsheet: tightly packed rows, very narrow date columns, continuous lesson number at the bottom, no slot number or times; clicking a date opens the lesson, clicking a cell opens the student's record. Right after each control work come the columns «Зошит», «Повед.», «Д/З», «Тема» (no separate end-of-topic mark). There is an attendance column (missed lessons) and «І семестр», «ІІ семестр», «Рік». Thematic, semester and year grades are set by the teacher; the column before shows a calculated average. Algorithms come later.
+**Work:** T-104 (app), T-105 (contract, database, app).
+**Decided by:** owner, recorded by Claude.

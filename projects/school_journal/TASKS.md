@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-26 23:58 (T-102 part 2 round 2 head b69fda3, CI green).
+Last updated: 2026-12-27 01:30 (T-102 merged; cards T-104, T-105 added).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -12,11 +12,13 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Database queue (Grok):** empty.
 
-**Claude queue:** 1) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`); 2) review T-102 part 2.
+**Claude queue:** 1) contract section for T-105; 2) review T-103; 3) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) part 1 **DONE**; part 2 (app) IN PROGRESS (`codex/T-102`). [T-103](tasks/T-103.md) (wizard) **IN PROGRESS** (`codex/T-103`). Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **IN PROGRESS** (`codex/T-103`). Contract section 13 merged (PR #52, `40feeea`).
 
-**Application queue (ChatGPT or Codex):** T-103 setup wizard after T-102 review. Later stages: `UI_REQUIREMENTS.md`.
+**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid PLANNED; [T-105](tasks/T-105.md) summary columns PLANNED.
+
+**Application queue (ChatGPT or Codex):** T-103 (in progress), then T-104, then T-105 app part. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
