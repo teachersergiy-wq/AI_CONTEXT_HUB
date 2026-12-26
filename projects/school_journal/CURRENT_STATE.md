@@ -1,12 +1,12 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-26 20:00 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-26 22:35 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-100 (PR #53, `b3ea527`) and T-102 part 1 (PR #54, `0d9ce79`); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-101 (semesters/non-working days/bells): [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55), head `f00ac71`, not merged. REVIEW: Claude's last verdict was REWORK on `290c437`; the newer fixes are not yet reviewed.
-- T-102 part 1 DONE (merged and applied). Part 2 (app grid) PLANNED, unblocked.
+- T-101 (semesters/non-working days/bells): [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55), head `fe8b491`, not merged. **REWORK** (Claude, 2026-12-26): a new school year cannot be created; editing the year moves an existing term. See `tasks/T-101.md`.
+- T-102 part 1 DONE (merged and applied). Part 2 (app grid) PLANNED, unblocked; the owner is waiting for it.
 - T-103 (setup wizard) PLANNED.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered.
 - Owner still needs to browser-test T-100 screens at 360px and ≥1024px; whether a deactivated student disappears from the lesson window and journal grid is not verified.
@@ -14,7 +14,7 @@
 
 ## Setup data and app coverage (checked by Claude, 2026-12-26)
 - `main` has forms for classes, students (add/rename/deactivate, paste/CSV import) and journals/subjects (T-100); no forms yet for terms, non-working days, bells (in PR #55) or the weekly schedule. Lesson generation and the topic editor work.
-- Live data: 2 terms; 11 non-working days (semester I); class 8А (10 students); 1 journal (algebra); bells for both terms; 3 weekly schedule rows (semester I only); 48 lessons; 105 plan topics in semester I.
+- Live data (counts read 2026-12-26 22:31): 6 classes, 81 active students, 4 subjects, 9 journals, 909 plan topics (all 9 journals have topics), 2 terms, 11 non-working days, 14 bell slots, 3 weekly schedule rows, 48 lessons. Earlier the same day: the weekly rows and non-working days covered semester I only.
 
 ## Repository and hosting
 - `teachersergiy-wq/school_journal` — public; `main` requires pull requests. Commit messages start with an agent tag.

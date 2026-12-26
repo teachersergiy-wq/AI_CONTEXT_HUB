@@ -14,10 +14,10 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - D10 work order (desktop foundation → schedule/bell setup → desktop journal → desktop topics → phone polish): confirmed by the owner 2026-12-25. See `UI_REQUIREMENTS.md`.
 - 2026-12-26: 5 leftover trial lessons in status cancelled/replaced (04.12, 07.12, 12.12, 13.12×2) deleted directly in the database at the owner's request — there is no delete action anywhere in the app for a lesson once it is cancelled or replaced (see the Quality item below).
 
-- [ ] Assign T-100 to ChatGPT or Codex (contract section 13 merged, PR #52, squash `40feeea`).
+- [ ] Pass the T-101 fixes (`tasks/T-101.md`, «Next for Codex») to Codex; then assign T-102 part 2 (the weekly schedule screen).
 - [ ] Semester II starts 2027-01-11: its weekly schedule and non-working days must be in before then; if T-102 is not ready, Claude can enter them directly at the owner's request.
 
-- [ ] Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
+- [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
 
 ## Quality
 - [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.

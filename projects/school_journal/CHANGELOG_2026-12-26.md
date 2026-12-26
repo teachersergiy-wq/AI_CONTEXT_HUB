@@ -11,3 +11,7 @@ Supplement to `CHANGELOG.md`.
 - PR #55: REWORK at the first review (preview term ignored, drafts lost after errors, and smaller items).
 - REWORK again at `290c437` (term form sent empty data; year change restored old bell times; tests only searched source strings).
 - Codex pushed further fixes (head `f00ac71`, reports 136/136 tests); not yet reviewed by Claude.
+
+## Later the same evening
+- T-101: REWORK at `f00ac71` (year switch could write old bells to the new year), fixed by Codex (`fe8b491`); REWORK again at `fe8b491` (no way to create a new school year).
+- Owner reports classes with students, journals and topic lists entered; waits for the weekly schedule screen.

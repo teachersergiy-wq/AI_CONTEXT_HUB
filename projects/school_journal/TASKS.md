@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-26 20:34 (T-101 rework round 3, PR #55 CI green). See `HANDOFF_CLAUDE.md`.
+Last updated: 2026-12-26 22:35 (T-101 REWORK at `fe8b491`). See `HANDOFF_CLAUDE.md`.
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -12,9 +12,9 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Database queue (Grok):** empty.
 
-**Claude queue:** 1) re-review PR #55 (T-101, head `f00ac71`); 2) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
+**Claude queue:** 1) re-review PR #55 (T-101) after Codex fixes; 2) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — REVIEW, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) part 1 **DONE**; part 2 (app) PLANNED, unblocked. [T-103](tasks/T-103.md) (wizard) PLANNED. Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — REWORK, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) part 1 **DONE**; part 2 (app) PLANNED, unblocked. [T-103](tasks/T-103.md) (wizard) PLANNED. Contract section 13 merged (PR #52, `40feeea`).
 
 **Application queue (ChatGPT or Codex):** T-101 (review fixes if any), then T-102 part 2. Later stages: `UI_REQUIREMENTS.md`.
 
@@ -50,6 +50,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-098](tasks/T-098.md) | ChatGPT / Codex | Desktop interface (≥1024px, top navigation) | **DONE** — PR #51 |
 | [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | **DONE** — inside PR #51 |
 | [T-100](tasks/T-100.md) | ChatGPT / Codex | Classes, students, journals, import | **DONE** — PR #53 squash `b3ea527` |
-| [T-101](tasks/T-101.md) | ChatGPT / Codex | Semesters, non-working days, bells | **REVIEW** — PR #55, head `f00ac71` |
+| [T-101](tasks/T-101.md) | ChatGPT / Codex | Semesters, non-working days, bells | **REWORK** — PR #55, head `fe8b491` |
 | [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 PLANNED |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
