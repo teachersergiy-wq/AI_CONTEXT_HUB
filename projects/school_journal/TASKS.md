@@ -16,7 +16,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Setup forms (D11, 2026-12-26):** [T-100](tasks/T-100.md) (classes, students, journals, import; priority 1) → [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). All PLANNED; contract section 13 merged (PR #52, `40feeea`), T-100 is ready to start.
 
-**Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, REVIEW — PR #51; CI green; owner check pending, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, REWORK — PR #51, week grid bug, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).

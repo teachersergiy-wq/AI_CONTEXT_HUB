@@ -23,7 +23,7 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - [ ] Move `docs/DATA_CONTRACT_T-097.md` into `DATA_CONTRACT.md` in the next contract version.
 - [ ] Review Supabase Performance Advisor findings (not rechecked on the new database).
 - [ ] Remove TRUNCATE, TRIGGER and REFERENCES from `authenticated` where not needed (Grok).
-- [ ] Investigate reported week-view bug (lessons for one day appearing spread across the following days) — code review (schedule.js, main.js, CSS) found no cause; owner asked to retest after a hard refresh / incognito before filing as a real bug. A second same-day-two-lessons case exists to retest against: 2026-12-13, slots 1 and 4.
+- [ ] Week-view bug (lessons spread across days): cause found 2026-12-26 — CSP blocks inline grid styles; fix is in T-098 rework.
 - [ ] No way in the app to delete a lesson once its status is cancelled or replaced: `getLessons` (the list used by the lesson-dates screen and its delete action) filters to `planned`/`held` only, and the planned-lessons screen that does show inactive lessons has no delete button. Needs a task card once T-098 clears.
 
 ## Deferred
