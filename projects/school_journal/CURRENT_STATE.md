@@ -1,11 +1,11 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-26 22:35 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-26 22:40 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-100 (PR #53, `b3ea527`) and T-102 part 1 (PR #54, `0d9ce79`); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-101 (semesters/non-working days/bells): [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55), head `fe8b491`, not merged. **REWORK** (Claude, 2026-12-26): a new school year cannot be created; editing the year moves an existing term. See `tasks/T-101.md`.
+- T-101 (semesters/non-working days/bells): [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55), head `bab3b04`, **ACCEPTED**, not merged; waiting for the owner's «зливай №55».
 - T-102 part 1 DONE (merged and applied). Part 2 (app grid) PLANNED, unblocked; the owner is waiting for it.
 - T-103 (setup wizard) PLANNED.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered.
