@@ -5,9 +5,10 @@
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-077 (PR #50, `a2e03ad`); contract section 13 merged (PR #52, `40feeea`). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-098 (PR #51, draft): REWORK — week grid and D12 empty slots.
-- T-100 is ready to start; T-101…T-103 and T-099 are planned.
-- Known defect in `main`: the CSP blocks the inline styles that place lessons in the week grid, so lessons show on the wrong days on wide screens.
+- T-098 (PR #51, head `910a124`): REWORK round 2, items 1–5 (item 5 = former T-099, weekend variant A).
+- T-100 is ready to start; T-101…T-103 are planned.
+- Known defect in `main`: the CSP blocks the inline styles that place lessons in the week grid, so lessons show on the wrong days on wide screens (fixed in PR #51, not merged).
+- Next coordinator: start with `HANDOFF_CLAUDE.md`.
 
 ## Setup data and app coverage (checked by Claude, 2026-12-26)
 - The app has no forms for terms, non-working days, classes, students, journals, bells or the weekly schedule (tables, grants and RLS exist). Lesson generation and the topic editor work.

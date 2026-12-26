@@ -6,6 +6,8 @@
 - Contract section 13 merged (school_journal PR #52, `40feeea`).
 - T-098 (PR #51) reviewed: REWORK. Week-view bug cause found (CSP blocks inline grid styles).
 - D12: empty lesson slots are shown as «вікно»; added to the T-098 rework.
+- T-098 round 2: REWORK. Owner confirmed weekend variant A; T-099 merged into T-098.
+- `HANDOFF_CLAUDE.md` rewritten for continuation from another account.
 
 ## 2026-12-13 — T-094 applied to the live database
 - On the owner's signal Claude applied `20261213010000`, `20261213010050`, `20261213010100` from `724ff91` in one transaction (checksums verified; history rows written with the file versions; the temporary `http` extension removed).
