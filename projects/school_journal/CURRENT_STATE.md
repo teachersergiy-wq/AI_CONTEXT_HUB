@@ -1,13 +1,13 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-27 01:35 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-27 02:05 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-102 (PR #56, `28fa59c`), including T-100 and T-101; contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
 - T-101 (semesters/non-working days/bells) DONE: PR #55 merged (`d331789`). 141/141 tests run locally on `main`; Pages deploy and the screen on the live app not checked by Claude.
 - T-102 (weekly schedule) DONE: PR #54 (applied) and PR #56 merged. The screen on the live app and a `set_weekly_schedule` call through the Data API are not verified.
-- T-103 (setup wizard) IN PROGRESS (`codex/T-103`).
+- T-103 (setup wizard): PR #57 ACCEPTED at `3a392c0`, not merged.
 - PC journal grid (D13): T-104 (compact grid) and T-105 (summary columns) PLANNED.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days were not entered at the last check (2026-12-26 22:31). Both can now be entered in the app.
 - Owner still needs to browser-test T-100 screens at 360px and ≥1024px; whether a deactivated student disappears from the lesson window and journal grid is not verified.
