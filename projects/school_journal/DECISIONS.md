@@ -176,3 +176,4 @@
 **Work:** T-104 (app), T-105 (contract, database, app).
 **Decided by:** owner, recorded by Claude.
 **Addition (owner, 2026-12-27):** «Зошит», «Повед.», «Д/З», «сер.» are collapsed by default, only «Тема» is shown; clicking the «Тема» header expands them, clicking again collapses (also from the keyboard).
+**Addition 2 (owner, 2026-12-27):** «Зошит», «Повед.», «Д/З»: pre-filled by an algorithm from the lesson records of the topic (from the previous control work to this one); the teacher sets the final value by hand and it replaces the default.

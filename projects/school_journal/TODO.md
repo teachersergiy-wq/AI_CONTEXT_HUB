@@ -15,7 +15,7 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - 2026-12-26: 5 leftover trial lessons in status cancelled/replaced (04.12, 07.12, 12.12, 13.12×2) deleted directly in the database at the owner's request — there is no delete action anywhere in the app for a lesson once it is cancelled or replaced (see the Quality item below).
 
 - [ ] Check the weekly schedule screen (T-102) in the live app.
-- [ ] Confirm that «Зошит», «Повед.», «Д/З» are entered by the teacher (T-105); give the average-score algorithms later.
+- [ ] Give the algorithms for T-105: defaults of «Зошит», «Повед.», «Д/З» and the «сер.» columns.
 - [ ] Semester II starts 2027-01-11: enter its weekly schedule and non-working days in the app before then.
 
 - [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
