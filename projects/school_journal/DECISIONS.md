@@ -165,3 +165,8 @@
 **Decision (owner, 2026-12-26):** the usability proposals of Claude and Codex are accepted as directions, in this order: (1) contract update; (2) T-100 classes, students, journals, import; (3) T-101 semesters, non-working days, bells; (4) T-102 weekly grid, changes from a date, readiness check; (5) T-103 setup wizard; (6) daily work: next lesson, quick lesson filling, preview of replacement or cancellation effects; (7) semester and student summaries.
 **Consequence:** this replaces the order of stages 2–5 in `UI_REQUIREMENTS.md` where they differ. Cards for items 6–7 are written later. Changing bell times "from a date" (outside single-day exceptions) would need a schema change and is not in T-100…T-103.
 **Decided by:** owner (2026-12-26), recorded by Claude.
+
+## 2026-12-26 — D12: Empty lesson slots are shown as «вікно»
+**Decision (owner, 2026-12-26):** when a day has no lesson in a slot (for example the 1st), the schedule shows an empty slot there. All lessons with the same number stand on one level across the week.
+**How it is applied (Claude):** week grid — rows 1–7 (more only if a later slot is used), every free cell is a marked «вікно»; single-day views (phone week day and «Сьогодні») — free slots from 1 up to the day's last lesson. A day with no lessons at all keeps its current message.
+**Decided by:** owner (2026-12-26), recorded by Claude.
