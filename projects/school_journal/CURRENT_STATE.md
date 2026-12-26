@@ -1,12 +1,11 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-26 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-26 15:20 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-077 (PR #50) and T-098 with T-099 (PR #51, merged 2026-12-26 on the owner's signal); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-098 / T-099: merged (PR #51); the week-grid CSP defect is fixed with it.
-- T-100 (PR #53, `codex/T-100`): REWORK, not merged. (1) `classSetup()` in `src/main.js` uses `selected` before its declaration, so the «Класи й учні» screen throws when a school year exists. (2) `getSchoolYears()` takes the year from each term's start date, so semester II (January 2027) adds a false 2027–2028 year; a term starting before August belongs to the previous year. Add tests for both and update the branch from `main`. The owner said «зливай №53» by mistake (he meant #51).
+- T-100 (PR #53, `codex/T-100`, head `7337413`): review round 2 fixes pushed, CI green, mergeable; Claude re-review pending; not merged.
 - T-101…T-103 are planned.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered.
 - Next coordinator: start with `HANDOFF_CLAUDE.md`.
@@ -33,7 +32,7 @@
 - New-user signup, manual linking and anonymous sign-ins are off; email confirmation is on; Site URL and Redirect URLs point to the Pages address.
 
 ## Browser checks
-- The owner decided on 2026-12-25 to treat them as done and to return to any defect found. Claude has not seen the screens.
+- The owner decided on 2026-12-25 to treat earlier ones as done and to return to any defect found. PR #51 was merged on the owner's signal; no feedback on the screens yet.
 
 ## Not verified
 - Behavioural Row-Level Security re-run (T-023B).
