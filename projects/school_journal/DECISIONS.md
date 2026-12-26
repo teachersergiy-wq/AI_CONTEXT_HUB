@@ -175,3 +175,4 @@
 **Decision (owner, 2026-12-26/27):** on the PC the journal looks like the owner's spreadsheet: tightly packed rows, very narrow date columns, continuous lesson number at the bottom, no slot number or times; clicking a date opens the lesson, clicking a cell opens the student's record. Right after each control work come the columns «Зошит», «Повед.», «Д/З», «Тема» (no separate end-of-topic mark). There is an attendance column (missed lessons) and «І семестр», «ІІ семестр», «Рік». Thematic, semester and year grades are set by the teacher; the column before shows a calculated average. Algorithms come later.
 **Work:** T-104 (app), T-105 (contract, database, app).
 **Decided by:** owner, recorded by Claude.
+**Addition (owner, 2026-12-27):** «Зошит», «Повед.», «Д/З», «сер.» are collapsed by default, only «Тема» is shown; clicking the «Тема» header expands them, clicking again collapses (also from the keyboard).
