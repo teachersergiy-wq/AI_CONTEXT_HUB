@@ -14,7 +14,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Claude queue:** 1) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`); 2) review T-102 part 2.
 
-**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) part 1 **DONE**; part 2 (app) IN PROGRESS (`codex/T-102`). [T-103](tasks/T-103.md) (wizard) PLANNED. Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) part 1 **DONE**; part 2 (app) IN PROGRESS (`codex/T-102`). [T-103](tasks/T-103.md) (wizard) **IN PROGRESS** (`codex/T-103`). Contract section 13 merged (PR #52, `40feeea`).
 
 **Application queue (ChatGPT or Codex):** T-103 setup wizard after T-102 review. Later stages: `UI_REQUIREMENTS.md`.
 
@@ -51,5 +51,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | **DONE** — inside PR #51 |
 | [T-100](tasks/T-100.md) | ChatGPT / Codex | Classes, students, journals, import | **DONE** — PR #53 squash `b3ea527` |
 | [T-101](tasks/T-101.md) | ChatGPT / Codex | Semesters, non-working days, bells | **DONE** — PR #55 squash `d331789` |
-| [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 **REVIEW** — PR #56, round 2 addressed, head `b69fda3` |
+| [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 **DONE** — PR #56 merged |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
