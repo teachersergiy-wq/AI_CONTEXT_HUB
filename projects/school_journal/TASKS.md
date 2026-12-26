@@ -14,7 +14,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Claude queue:** T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** T-100 (classes, students, journals, import; priority 1) — **DONE**, PR #53 merged. Next: [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). T-101–T-103 remain PLANNED. Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** T-100 (classes, students, journals, import; priority 1) — **DONE**, PR #53 merged. Next: [T-101](tasks/T-101.md) (semesters, days off, bells) → [T-102](tasks/T-102.md) (weekly grid; part 1 is for Grok) → [T-103](tasks/T-103.md) (wizard). T-101 IN PROGRESS — `codex/T-101`; T-102 and T-103 remain PLANNED. Contract section 13 merged (PR #52, `40feeea`).
 
 **Application queue (ChatGPT or Codex):** T-101 is next (semesters, non-working days, bells; D11 order). Later stages: `UI_REQUIREMENTS.md`.
 
