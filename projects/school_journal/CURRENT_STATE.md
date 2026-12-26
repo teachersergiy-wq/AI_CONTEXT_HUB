@@ -2,16 +2,17 @@
 
 **Last updated:** 2026-12-26 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-077 (PR #50, `a2e03ad`); contract section 13 merged (PR #52, `40feeea`). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-077 (PR #50) and T-098 with T-099 (PR #51, merged 2026-12-26 on the owner's signal); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-098 (PR #51, head `910a124`): REWORK round 2, items 1–5 (item 5 = former T-099, weekend variant A).
-- T-100 is ready to start; T-101…T-103 are planned.
-- Known defect in `main`: the CSP blocks the inline styles that place lessons in the week grid, so lessons show on the wrong days on wide screens (fixed in PR #51, not merged).
+- T-098 / T-099: merged (PR #51); the week-grid CSP defect is fixed with it.
+- T-100 (PR #53, `codex/T-100`): REWORK, not merged. (1) `classSetup()` in `src/main.js` uses `selected` before its declaration, so the «Класи й учні» screen throws when a school year exists. (2) `getSchoolYears()` takes the year from each term's start date, so semester II (January 2027) adds a false 2027–2028 year; a term starting before August belongs to the previous year. Add tests for both and update the branch from `main`. The owner said «зливай №53» by mistake (he meant #51).
+- T-101…T-103 are planned.
+- Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days are not entered.
 - Next coordinator: start with `HANDOFF_CLAUDE.md`.
 
 ## Setup data and app coverage (checked by Claude, 2026-12-26)
-- The app has no forms for terms, non-working days, classes, students, journals, bells or the weekly schedule (tables, grants and RLS exist). Lesson generation and the topic editor work.
+- `main` has no forms for terms, non-working days, classes, students, journals, bells or the weekly schedule (tables, grants and RLS exist). Lesson generation and the topic editor work.
 - Live data: 2 terms; 11 non-working days (semester I); class 8А (10 students); 1 journal (algebra); bells for both terms; weekly schedule for semester I only; 48 lessons; 105 plan topics in semester I.
 
 ## Repository and hosting
