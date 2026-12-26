@@ -14,7 +14,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Claude queue:** T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-098](tasks/T-098.md) (desktop interface foundation, IN PROGRESS — `chatgpt/T-098`, priority 1), [T-099](tasks/T-099.md) (five-day week view — hide empty Saturday/Sunday, priority 2, independent of T-098). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
@@ -43,6 +43,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-075](tasks/T-075.md) | ChatGPT | Week view | **DONE** — PR #45 squash `5c42399` |
 | [T-097](tasks/T-097.md) | Claude, Grok, ChatGPT/Codex | Lessons outside the schedule | **DONE** — PR #46, #47 (applied), #49 |
 | [T-077](tasks/T-077.md) | ChatGPT | Lesson-plan editor, bulk paste | **DONE** — PR #50 squash `a2e03ad` |
-| [T-098](tasks/T-098.md) | ChatGPT / Codex | Desktop interface (≥1024px, top navigation) | PLANNED — priority 1 (D9) |
+| [T-098](tasks/T-098.md) | ChatGPT / Codex | Desktop interface (≥1024px, top navigation) | IN PROGRESS — `chatgpt/T-098` |
 | [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | PLANNED — priority 2 |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
