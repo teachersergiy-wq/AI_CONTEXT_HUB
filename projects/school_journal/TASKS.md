@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-26 23:35 (T-102 part 2 rework head ad5fc43, CI green).
+Last updated: 2026-12-26 23:58 (T-102 part 2 round 2 head b69fda3, CI green).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -51,5 +51,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-099](tasks/T-099.md) | ChatGPT / Codex | Five-day week view (hide empty weekend columns) | **DONE** — inside PR #51 |
 | [T-100](tasks/T-100.md) | ChatGPT / Codex | Classes, students, journals, import | **DONE** — PR #53 squash `b3ea527` |
 | [T-101](tasks/T-101.md) | ChatGPT / Codex | Semesters, non-working days, bells | **DONE** — PR #55 squash `d331789` |
-| [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 **REVIEW** — PR #56, rework addressed, head `ad5fc43` |
+| [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 **REVIEW** — PR #56, round 2 addressed, head `b69fda3` |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
