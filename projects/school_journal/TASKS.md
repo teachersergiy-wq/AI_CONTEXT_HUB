@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 02:00 (T-103 merged, `cd00a65`).
+Last updated: 2026-12-27 02:35 (T-104 merged, `6de4909`).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -12,16 +12,16 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Database queue (Grok):** empty.
 
-**Claude queue:** 1) contract section for T-105; 2) review T-104; 3) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
+**Claude queue:** 1) contract section for T-105; 2) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
-**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **REVIEW** — [PR #57](https://github.com/teachersergiy-wq/school_journal/pull/57), head `3a392c0`, CI green. Contract section 13 merged (PR #52, `40feeea`).
+**Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **DONE** — [PR #57](https://github.com/teachersergiy-wq/school_journal/pull/57), `cd00a65`. Contract section 13 merged (PR #52, `40feeea`).
 
-**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **REVIEW** (PR #58); [T-105](tasks/T-105.md) summary columns PLANNED.
+**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-105](tasks/T-105.md) summary columns PLANNED.
 
-**Application queue (ChatGPT or Codex):** T-104 REVIEW (PR #58; based on `cd00a65`; includes the small T-103 fixes), then T-105 app part. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
-- Owner decision needed: CSV export still includes cancelled, replaced and future lessons (T-033 behaviour).
+- Owner decision needed: CSV export excludes cancelled and replaced lessons but includes future ones (empty columns; on the PC the default range is the semester).
 - Database hygiene (for Grok, later): `authenticated` also holds TRUNCATE, TRIGGER and REFERENCES on `lesson_plan_items`; check other tables.
 - No way in the app yet to delete a lesson once it is cancelled or replaced (see `TODO.md`).
 - No unique constraint on students (nor on classes with an empty letter) in the database; found during T-100 review, not blocking (single-user access for now).
