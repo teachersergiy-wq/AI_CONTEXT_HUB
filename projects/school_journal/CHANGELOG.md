@@ -1,5 +1,9 @@
 # Changelog — School Journal
 
+## 2026-12-28 — D16 and record sync
+- Hub records aligned with the repository state after the Codex audit (Hub PR #34).
+- D16 recorded; cards T-113 and T-114 added.
+
 ## 2026-12-26 — D11: setup forms
 - Owner approved the work order; cards T-100…T-103 added; contract section 13 proposed in the app repository.
 - Owner's setup vision checked against code, contract and live database (`UI_REQUIREMENTS.md`); Claude and Codex proposals merged (`PROPOSALS.md`).
