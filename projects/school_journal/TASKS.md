@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 (owner answered all T-105 questions; contract PR #62 waits for «зливай №62»; T-111 in progress).
+Last updated: 2026-12-27 (T-105 contract merged; T-112 document sync).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -10,15 +10,15 @@ Last updated: 2026-12-27 (owner answered all T-105 questions; contract PR #62 wa
 ## Next up — check here before starting anything
 Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`), T-074 (PR #44), T-075 (PR #45, merged `5c42399`), T-097 (PR #46, #47 applied, #49 merged `ba80393`), T-077 (PR #50, merged `a2e03ad`), T-098 and T-099 (PR #51, merged 2026-12-26), T-100 (PR #53, merged squash `b3ea527`), T-102 part 1 (PR #54, merged `0d9ce79`, applied), T-106 (PR #59, merged `514fc65`), T-107 (PR #60, merged squash `26acd09`), T-108 (PR #61, merged squash `4ceddb7`), T-110 (PR #64, merged squash `894d385`).
 
-**Database queue (Grok):** empty ([T-109](tasks/T-109.md) done, PR #63, applied). T-105 migration starts after PR #62 is merged; scope in `docs/DATA_CONTRACT_T-105.md`.
+**Database queue (Grok):** T-105 migration; scope in `docs/DATA_CONTRACT_T-105.md`. [T-109](tasks/T-109.md) done, PR #63, applied.
 
-**Claude queue:** 1) T-105 contract — PR #62 ready, waiting for «зливай №62»; 2) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
+**Claude queue:** 1) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
 **Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **DONE** — [PR #57](https://github.com/teachersergiy-wq/school_journal/pull/57), `cd00a65`. Contract section 13 merged (PR #52, `40feeea`).
 
-**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **DONE** (PR #60, `26acd09`); [T-105](tasks/T-105.md) summary columns — contract **[PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62)**, owner's questions answered; database and app parts after the merge.
+**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **DONE** (PR #60, `26acd09`); [T-105](tasks/T-105.md) summary columns — contract **[PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62) merged 2026-12-27**; database part next, then app.
 
-**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) in progress. [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part later, after the database part is ready. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — [PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65) open. [T-112](tasks/T-112.md) document sync — REVIEW, [PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66) and Hub PR. [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part later, after the database part is ready. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner: check T-110 on the live app (week cards on the phone, bottom «Тиждень», setup badge, theme cycle).
@@ -62,7 +62,8 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **DONE** — PR #59, merged `514fc65` |
 | [T-107](tasks/T-107.md) | ChatGPT / Codex | Work type from the lesson plan | **DONE** — PR #60, squash `26acd09` |
 | [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | **DONE** — PR #61, squash `4ceddb7` |
-| [T-105](tasks/T-105.md) | Claude (contract), Grok (database), ChatGPT/Codex (app) | Summary columns: topic, semester, year, attendance | Contract ready — [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62), waits for «зливай №62» |
+| [T-105](tasks/T-105.md) | Claude (contract), Grok (database), ChatGPT/Codex (app) | Summary columns: topic, semester, year, attendance | Contract **DONE** — [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62) merged 2026-12-27; Grok migration next |
 | [T-109](tasks/T-109.md) | Grok | Work type from the plan in day/week schedule | **DONE** — PR #63, squash `913625d`, applied |
 | [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **DONE** — PR #64, squash `894d385` |
-| [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | **IN PROGRESS** — `codex/T-111` |
+| [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | **REVIEW** — PR #65 open |
+| [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **REVIEW** — app PR #66, `codex/T-112` |
