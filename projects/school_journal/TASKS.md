@@ -18,7 +18,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **DONE** (PR #60, `26acd09`); [T-105](tasks/T-105.md) summary columns — contract **[PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62) merged 2026-12-27**; database part next, then app.
 
-**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — [PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65) open. [T-112](tasks/T-112.md) document sync — REVIEW, [PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66) and Hub PR. [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part later, after the database part is ready. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — [PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65) open. [T-112](tasks/T-112.md) document sync — ACCEPTED (Claude review; owner accepted v1.5), [PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66) and Hub PR. [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part later, after the database part is ready. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner: check T-110 on the live app (week cards on the phone, bottom «Тиждень», setup badge, theme cycle).
@@ -66,4 +66,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-109](tasks/T-109.md) | Grok | Work type from the plan in day/week schedule | **DONE** — PR #63, squash `913625d`, applied |
 | [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **DONE** — PR #64, squash `894d385` |
 | [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | **REVIEW** — PR #65 open |
-| [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **REVIEW** — app PR #66, `codex/T-112` |
+| [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **ACCEPTED** — app PR #66 and Hub PR #32 pending merge |
