@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 11:02 (T-105 contract PR #62 fixed to match the updated card — no more H denominator, everything divides by N).
+Last updated: 2026-12-27 15:57 (T-105 contract PR #62: found a conflict between `DECISIONS.md` D13 Addition 2 and the T-105 card about manual override of «Зошит»/«Повед.»/«Д/З» — flagged as a 5th open question).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -21,7 +21,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 **Application queue (ChatGPT or Codex):** empty. [T-108](tasks/T-108.md) settings gear and theme switch — **DONE** (PR #61, `4ceddb7`). T-105 app part later, after its contract (PR #62) is accepted and the database part is ready. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
-- **Owner decision needed for T-105 (blocks Grok's migration), contract PR #62, section 14.6 — 4 questions:** (1) «Пропуски» per semester or cumulative per year? (2) N = 0 (fully missed topic): all computed cells blank — confirm. (3) Is the formula editor (14.4, `grade_formulas`) needed now, or are the fixed formulas (14.3) enough for the first pass? (4) First topic boundary: first lesson of the journal, or first lesson of that semester?
+- **Owner decision needed for T-105 (blocks Grok's migration), contract PR #62, section 14.6 — 5 questions:** (1) «Пропуски» per semester or cumulative per year? (2) N = 0 (fully missed topic): all computed cells blank — confirm. (3) Is the formula editor (14.4, `grade_formulas`) needed now, or are the fixed formulas (14.3) enough for the first pass? (4) First topic boundary: first lesson of the journal, or first lesson of that semester? (5) **Conflict found by Claude:** `DECISIONS.md` D13 «Addition 2» says «Зошит», «Повед.», «Д/З» also get a manual value that replaces the calculated one (like «Тема»); the T-105 card's confirmed formulas only mention a manual override for «Тема» and the make-up grade. Does a manual override for these three really belong in this card, and if so on what scale?
 - Owner: approve the T-108 palettes (dark, colour) and check the header and themes at 360px/≥1024px, sign-out and sign-in in the live app.
 - Owner decision needed: CSV export excludes cancelled and replaced lessons but includes future ones (empty columns; on the PC the default range is the semester).
 - Database hygiene (for Grok, later): `authenticated` also holds TRUNCATE, TRIGGER and REFERENCES on `lesson_plan_items`; check other tables.
@@ -63,4 +63,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **DONE** — PR #59, merged `514fc65` |
 | [T-107](tasks/T-107.md) | ChatGPT / Codex | Work type from the lesson plan | **DONE** — PR #60, squash `26acd09` |
 | [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | **DONE** — PR #61, squash `4ceddb7` |
-| [T-105](tasks/T-105.md) | Claude (contract), Grok (database), ChatGPT/Codex (app) | Summary columns: topic, semester, year, attendance | Contract **PROPOSED** — [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62), waiting for owner (14.6) |
+| [T-105](tasks/T-105.md) | Claude (contract), Grok (database), ChatGPT/Codex (app) | Summary columns: topic, semester, year, attendance | Contract **PROPOSED** — [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62), waiting for owner (14.6, 5 questions) |
