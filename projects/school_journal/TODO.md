@@ -20,7 +20,10 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 
 - [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
 
+- [ ] Decide: remove the database account address from the current version of `MIGRATION_TO_NEW_SUPABASE.md` (public repository; git history would keep it). Offered by Claude 2026-12-26, not answered.
+
 ## Quality
+- [ ] Minor from the T-101 review, not rechecked: the preview term picker disappears after the first preview; the shortened-day form may keep old times after a year or bell change; on wide screens the date field touches the «Назва» label.
 - [ ] T-023B: behavioural Row-Level Security re-run, including `rls_checks.sql`.
 - [ ] Run `t072_lessons.sql`, `t094_replacements.sql` and `t097_outside_schedule.sql` in rolled-back transactions.
 - [ ] Move `docs/DATA_CONTRACT_T-097.md` into `DATA_CONTRACT.md` in the next contract version.
