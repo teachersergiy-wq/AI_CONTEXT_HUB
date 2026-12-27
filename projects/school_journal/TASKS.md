@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 18:16 (T-110 started on `codex/T-110`). Previous: 2026-12-27 15:57 (T-105 contract PR #62: found a conflict between `DECISIONS.md` D13 Addition 2 and the T-105 card about manual override of «Зошит»/«Повед.»/«Д/З» — flagged as a 5th open question).
+Last updated: 2026-12-27 (T-110 PR #64 opened; CI green). Previous: 2026-12-27 15:57 (T-105 contract PR #62: found a conflict between `DECISIONS.md` D13 Addition 2 and the T-105 card about manual override of «Зошит»/«Повед.»/«Д/З» — flagged as a 5th open question).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -65,5 +65,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | **DONE** — PR #61, squash `4ceddb7` |
 | [T-105](tasks/T-105.md) | Claude (contract), Grok (database), ChatGPT/Codex (app) | Summary columns: topic, semester, year, attendance | Contract **PROPOSED** — [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62), waiting for owner (14.6, 5 questions) |
 | [T-109](tasks/T-109.md) | Grok | Work type from the plan in day/week schedule | **REWORK** — PR #63 (fix SQL test) |
-| [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **IN PROGRESS** — `codex/T-110` |
+| [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **REVIEW** — [PR #64](https://github.com/teachersergiy-wq/school_journal/pull/64), CI green |
 | [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | PLANNED |
