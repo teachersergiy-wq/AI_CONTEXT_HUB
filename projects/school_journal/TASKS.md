@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 03:55 (T-107 added; T-106 in REVIEW).
+Last updated: 2026-12-27 04:05 (T-106 ACCEPTED by Claude, PR #59; awaiting owner smoke test and merge signal).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -12,13 +12,13 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Database queue (Grok):** empty.
 
-**Claude queue:** 1) review T-106 (PR #59); 2) contract section for T-105; 3) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
+**Claude queue:** 1) owner smoke test and merge signal for T-106 (PR #59, ACCEPTED); 2) contract section for T-105; 3) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
 **Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **DONE** — [PR #57](https://github.com/teachersergiy-wq/school_journal/pull/57), `cd00a65`. Contract section 13 merged (PR #52, `40feeea`).
 
-**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **REVIEW** (PR #59); [T-107](tasks/T-107.md) work type from the plan PLANNED; [T-105](tasks/T-105.md) summary columns PLANNED.
+**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **ACCEPTED** (PR #59) — awaiting owner smoke test and «зливай»; [T-107](tasks/T-107.md) work type from the plan PLANNED; [T-105](tasks/T-105.md) summary columns PLANNED.
 
-**Application queue (ChatGPT or Codex):** 1) T-106 in review (PR #59); 2) T-107, after T-106 is merged; 3) T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** 1) T-106 ACCEPTED, awaiting owner merge signal (PR #59); 2) T-107, after T-106 is merged; 3) T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export excludes cancelled and replaced lessons but includes future ones (empty columns; on the PC the default range is the semester).
@@ -27,6 +27,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 - No unique constraint on students (nor on classes with an empty letter) in the database; found during T-100 review, not blocking (single-user access for now).
 - Minor, not blocking: `backup.yml`'s `actions/upload-artifact@v4` emits a Node.js 20 deprecation warning — no action needed unless GitHub makes it a hard failure.
 - Owner browser smoke test of T-100 at 360px/≥1024px still pending; whether a deactivated student disappears from the lesson window and journal grid not verified.
+- T-106: live Supabase writes not exercised yet (PR's own TODO); owner smoke test at ≥1024px still pending before merge.
 
 **Owner decisions:** D5–D9 in `DECISIONS.md`, D10 in `UI_REQUIREMENTS.md`, D11–D12 (2026-12-26).
 Only one executor per task. Before taking a task, the executor sets it to IN PROGRESS here with the branch name.
@@ -55,3 +56,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-101](tasks/T-101.md) | ChatGPT / Codex | Semesters, non-working days, bells | **DONE** — PR #55 squash `d331789` |
 | [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 **DONE** — PR #56 merged |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
+| [T-104](tasks/T-104.md) | ChatGPT / Codex | Compact desktop journal grid | **DONE** — PR #58 `6de4909` |
+| [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **ACCEPTED** — PR #59, awaiting owner smoke test and merge signal |
