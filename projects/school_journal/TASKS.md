@@ -64,6 +64,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-107](tasks/T-107.md) | ChatGPT / Codex | Work type from the lesson plan | **DONE** — PR #60, squash `26acd09` |
 | [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | **DONE** — PR #61, squash `4ceddb7` |
 | [T-105](tasks/T-105.md) | Claude (contract), Grok (database), ChatGPT/Codex (app) | Summary columns: topic, semester, year, attendance | Contract **PROPOSED** — [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62), waiting for owner (14.6, 5 questions) |
-| [T-109](tasks/T-109.md) | Grok | Work type from the plan in day/week schedule | PLANNED |
+| [T-109](tasks/T-109.md) | Grok | Work type from the plan in day/week schedule | **REWORK** — PR #63 (fix SQL test) |
 | [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **IN PROGRESS** — `codex/T-110` |
 | [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | PLANNED |
