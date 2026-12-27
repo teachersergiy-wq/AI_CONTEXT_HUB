@@ -2,13 +2,13 @@
 
 **Last updated:** 2026-12-27 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-105 database part (PR #67, squash `4191ba4`); app part up to T-110 (PR #64). The data contract is `DATA_CONTRACT.md` v1.5 (PR #66) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-105 database part (PR #67, squash `4191ba4`); app part up to T-111 (PR #65, squash `f00b84a`). The data contract is `DATA_CONTRACT.md` v1.5 (PR #66) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
 - T-105: contract (PR #62) and database (PR #67) DONE; migration applied 2026-12-27. App part (Codex/ChatGPT) PLANNED.
 - T-112 DONE: contract v1.5 merged.
 - Term names no longer carry «[ДЕМО]»: «I семестр», «II семестр» (owner's request, 2026-12-27).
-- T-111 (journal list and larger grid, D14): PR #65 open, not yet reviewed.
+- T-111 DONE: PR #65 merged 2026-12-27 (208/208 tests run by Claude before the merge). The Pages deploy and the look at 360px/≥1024px are not verified.
 - T-110 DONE: PR #64 merged. Pages deploy and the live screens are not verified.
 - T-109 DONE (PR #63, `913625d`, migration applied 2026-12-27).
 - T-108 DONE (PR #61). The owner has not approved the palettes yet.
@@ -43,6 +43,7 @@
 - New-user signup, manual linking and anonymous sign-ins are off; email confirmation is on; Site URL and Redirect URLs point to the Pages address.
 
 ## Not verified
+- T-111: journal cards, the 1.5× desktop grid and the sticky student column and date row in a real browser.
 - T-110: week cards on the phone, bottom «Тиждень», setup badge and theme cycle on the live app.
 - T-108: header and themes at 360px/≥1024px, sign-out and sign-in on the live app.
 - T-106 live Supabase writes (quick journal entry) and owner's ≥1024px smoke test.
