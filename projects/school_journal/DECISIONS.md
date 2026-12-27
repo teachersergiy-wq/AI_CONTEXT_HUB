@@ -177,3 +177,8 @@
 **Decided by:** owner, recorded by Claude.
 **Addition (owner, 2026-12-27):** «Зошит», «Повед.», «Д/З», «сер.» are collapsed by default, only «Тема» is shown; clicking the «Тема» header expands them, clicking again collapses (also from the keyboard).
 **Addition 2 (owner, 2026-12-27):** «Зошит», «Повед.», «Д/З»: pre-filled by an algorithm from the lesson records of the topic (from the previous control work to this one); the teacher sets the final value by hand and it replaces the default.
+
+## 2026-12-27 — D14: Simpler start, week, journal list and grid
+**Decision:** (1) «План уроків» and «Заміни» leave the top navigation on all screens; (2) a journal card (class · subject) opens the grid directly, with a «Уроки і план» button above it; (3) replacements stay reachable through the gear → «Облік»; (4) on schedule cards only «Заплановано» and «Звичайний» status labels go (week view also drops the work-type names), other statuses stay; (5) the setup reminder becomes a count badge on the gear; (6) the theme button cycles themes; (7) pale yellow = independent work, pale red = control work; (8) the grid is 50% larger on PC only, darker grid lines in the light theme.
+**Tasks:** T-109 (database), T-110, T-111 (app).
+**Decided by:** owner.
