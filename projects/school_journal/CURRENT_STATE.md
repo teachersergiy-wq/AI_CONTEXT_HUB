@@ -8,7 +8,7 @@
 - T-101 (semesters/non-working days/bells) DONE: PR #55 merged (`d331789`). 141/141 tests run locally on `main`; Pages deploy and the screen on the live app not checked by Claude.
 - T-102 (weekly schedule) DONE: PR #54 (applied) and PR #56 merged. The screen on the live app and a `set_weekly_schedule` call through the Data API are not verified.
 - T-103 (setup wizard) DONE: PR #57 merged (`cd00a65`). The live app is not verified.
-- PC journal grid (D13): T-104 (compact grid) IN PROGRESS (`codex/T-104`), T-105 (summary columns) PLANNED.
+- PC journal grid (D13): T-104 (compact grid) REWORK (PR #58, review 2026-12-27), T-105 (summary columns) PLANNED.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days were not entered at the last check (2026-12-26 22:31). Both can now be entered in the app.
 - Owner still needs to browser-test T-100 screens at 360px and ≥1024px; whether a deactivated student disappears from the lesson window and journal grid is not verified.
 - Next coordinator: start with `HANDOFF_CLAUDE.md`.
