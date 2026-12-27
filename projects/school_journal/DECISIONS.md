@@ -186,4 +186,4 @@
 ## 2026-12-27 — D15: Manual values and fixed formulas for summary columns
 **Decision:** manual values for «Зошит», «Повед.», «Д/З» and «Тема» override calculated values. Calculated values are grey; the teacher's values are black and bold. Clearing a manual value restores the calculated one. All four use the 1–12 scale.
 **Scope:** fixed formulas first, formula editor later. «Пропуски» counts «н» within each semester. N = 0 leaves calculated topic cells empty. The first topic of the year starts at the first journal lesson; a topic crossing semesters continues from the previous control work.
-**Decided by:** owner, 2026-12-27. D14 remains the start/week/journal decision.
+**Decided by:** owner, 2026-12-27. D14 remains the start/week/journal decision. Owner accepted DATA_CONTRACT v1.5 on 2026-12-27.
