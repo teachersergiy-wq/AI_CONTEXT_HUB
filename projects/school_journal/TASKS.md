@@ -67,5 +67,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **DONE** — PR #64, squash `894d385` |
 | [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | **DONE** — PR #65, squash `f00b84a` |
 | [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **DONE** — app PR #66, Hub PR #32 |
-| [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **PLANNED** |
+| [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **REVIEW** — app PR #70, CI passed |
 | [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone | **PLANNED** — after T-113 |
