@@ -7,7 +7,7 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 ## Owner
 - [ ] Decide whether CSV export should include cancelled, replaced and future lessons.
 - Second semester: `terms` row created (2027-01-11 – 2027-05-28), bell schedule corrected and copied to it — 1) 8:30–9:15 2) 9:25–10:10 3) 10:30–11:15 4) 11:35–12:20 5) 12:30–13:15 6) 13:25–14:10 7) 14:20–15:05 (owner, 2026-12-25; same for the whole year, first semester's slots 3–7 were wrong and have been corrected to match).
-- First semester's weekly schedule (`schedule_entries`) replaced with the owner's real pattern (2026-12-26): Monday slot 2, Tuesday slot 4, Friday slot 1, for 2026-09-01–2026-12-24. The owner had only added three individual lessons by hand for the first week, which does not define a recurring pattern — there is no screen yet for editing `schedule_entries` (see stage 2 of `UI_REQUIREMENTS.md`); Claude entered it directly. Owner still needs to run "Сформувати уроки семестру" for semester I to fill in the rest of the weeks.
+- First semester's weekly schedule (`schedule_entries`) replaced with the owner's real pattern (2026-12-26): Monday slot 2, Tuesday slot 4, Friday slot 1, for 2026-09-01–2026-12-24. The owner had only added three individual lessons by hand for the first week, which does not define a recurring pattern — there is no screen yet for editing `schedule_entries` (see stage 2 of `UI_REQUIREMENTS.md`); Claude entered it directly.
 - [ ] Second semester's weekly schedule will be different from the first (owner, 2026-12-26) — not yet specified. Needed before `generate_lessons` can create any regular lessons for the second semester.
 - [ ] Non-working days (`calendar_days`) for the second semester (holidays, spring break) not yet given.
 - Browser checks: closed by the owner's decision on 2026-12-25; defects will be handled if found.
@@ -15,7 +15,7 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - 2026-12-26: 5 leftover trial lessons in status cancelled/replaced (04.12, 07.12, 12.12, 13.12×2) deleted directly in the database at the owner's request — there is no delete action anywhere in the app for a lesson once it is cancelled or replaced (see the Quality item below).
 
 - [ ] Check the weekly schedule screen (T-102) in the live app.
-- [ ] Give the algorithms for T-105: defaults of «Зошит», «Повед.», «Д/З» and the «сер.» columns.
+- [ ] T-105: formulas for semester and year «сер.» have not been given; this is not blocking. Semester I has priority, semester II can wait until February.
 - [ ] Semester II starts 2027-01-11: enter its weekly schedule and non-working days in the app before then.
 
 - [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
