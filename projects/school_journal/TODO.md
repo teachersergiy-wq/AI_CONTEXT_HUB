@@ -16,7 +16,6 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 
 - [ ] Check the weekly schedule screen (T-102) in the live app.
 - [ ] T-105: formulas for semester and year «сер.» have not been given; this is not blocking. Semester I has priority, semester II can wait until February.
-- [ ] Semester II starts 2027-01-11: enter its weekly schedule and non-working days in the app before then.
 
 - [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
 
