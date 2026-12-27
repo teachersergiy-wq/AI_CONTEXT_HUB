@@ -14,3 +14,23 @@ Accepted by the owner as directions; order in `DECISIONS.md` D11.
 | 8 | Effects of replacement or cancellation | Codex 8 | confirmation about existing records | topic shift preview | later |
 | 9 | Semester summary and programme control | Codex 9, Claude 4 | planned list, "topics without lessons" | totals by status, moving topics | later |
 | 10 | Student summary | Claude 5 | grades and marks in the database | screen | later |
+
+## Settings gear and theme switch (owner, 2026-12-27) — PROPOSED, NOT DECIDED
+
+**Owner's idea:** a gear icon at the top right of the main screen opens «Налаштування», which holds important, rarely used actions, so they do not clutter other tabs:
+- «Початок семестру»: create, edit, delete; delete students, classes, subject journals; standard bell schedule; permanent weekly schedule for the semester; list of lesson topics;
+- sign out or change the teacher's account;
+- student management (add, edit, delete one student); journal management;
+- statistics; student/class reference extract; attendance; substitutions.
+
+Also a «Тема» icon on the main screen: light, dark, colour.
+
+**Claude's advice (not yet accepted):**
+1. Attendance is marked in the lesson window; substitutions stay near «Сьогодні» and «Тиждень»; statistics and extracts go to a separate «Звіти» section.
+2. Archive or deactivate instead of delete, so past grades survive; delete only empty records created by mistake.
+3. Theme under «Налаштування → Вигляд» (with «як у пристрої»); on the main screen if the owner prefers.
+4. The gear is available on the phone too; no existing function is hidden.
+5. Stages: A gear and regrouping (no DB); B themes (no DB); C statistics, extracts, printing; D substitutions, archiving and what else is missing. Check the code and database before cards C and D.
+6. Start A and B after semester II is entered and the new weekly schedule is checked.
+
+**Open:** the owner has not yet agreed to the structure; no task card.
