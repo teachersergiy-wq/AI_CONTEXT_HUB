@@ -2,13 +2,13 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 (T-108 PR #61, CI green, awaiting review).
+Last updated: 2026-12-27 (T-108 merged squash `4ceddb7` on owner's «зливай»; application queue empty).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
 
 ## Next up — check here before starting anything
-Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`), T-074 (PR #44), T-075 (PR #45, merged `5c42399`), T-097 (PR #46, #47 applied, #49 merged `ba80393`), T-077 (PR #50, merged `a2e03ad`), T-098 and T-099 (PR #51, merged 2026-12-26), T-100 (PR #53, merged squash `b3ea527`), T-102 part 1 (PR #54, merged `0d9ce79`, applied), T-106 (PR #59, merged `514fc65`), T-107 (PR #60, merged squash `26acd09`).
+Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`), T-074 (PR #44), T-075 (PR #45, merged `5c42399`), T-097 (PR #46, #47 applied, #49 merged `ba80393`), T-077 (PR #50, merged `a2e03ad`), T-098 and T-099 (PR #51, merged 2026-12-26), T-100 (PR #53, merged squash `b3ea527`), T-102 part 1 (PR #54, merged `0d9ce79`, applied), T-106 (PR #59, merged `514fc65`), T-107 (PR #60, merged squash `26acd09`), T-108 (PR #61, merged squash `4ceddb7`).
 
 **Database queue (Grok):** empty.
 
@@ -18,9 +18,10 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **DONE** (PR #60, `26acd09`); [T-105](tasks/T-105.md) summary columns PLANNED.
 
-**Application queue (ChatGPT or Codex):** [T-108](tasks/T-108.md) settings gear and theme switch — REVIEW (PR #61, CI green). T-105 app part later, after its contract and database parts are ready. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** empty. [T-108](tasks/T-108.md) settings gear and theme switch — **DONE** (PR #61, `4ceddb7`). T-105 app part later, after its contract and database parts are ready. Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
+- Owner: approve the T-108 palettes (dark, colour) and check the header and themes at 360px/≥1024px, sign-out and sign-in in the live app.
 - Owner decision needed: CSV export excludes cancelled and replaced lessons but includes future ones (empty columns; on the PC the default range is the semester).
 - Database hygiene (for Grok, later): `authenticated` also holds TRUNCATE, TRIGGER and REFERENCES on `lesson_plan_items`; check other tables.
 - No way in the app yet to delete a lesson once it is cancelled or replaced (see `TODO.md`).
@@ -60,6 +61,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-104](tasks/T-104.md) | ChatGPT / Codex | Compact desktop journal grid | **DONE** — PR #58 `6de4909` |
 | [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **DONE** — PR #59, merged `514fc65` |
 | [T-107](tasks/T-107.md) | ChatGPT / Codex | Work type from the lesson plan | **DONE** — PR #60, squash `26acd09` |
-| [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | PLANNED |
-
-| [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | **REVIEW** — PR #61, CI green |
+| [T-108](tasks/T-108.md) | ChatGPT / Codex | Settings gear and theme switch | **DONE** — PR #61, squash `4ceddb7` |
