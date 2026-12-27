@@ -5,7 +5,7 @@
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-105 database part (PR #67, squash `4191ba4`); app part up to T-114 (PR #71, squash `e63c955`). The data contract is `DATA_CONTRACT.md` v1.5 (PR #66) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-105: contract (PR #62), database (PR #67, applied 2026-12-27) and app part MERGED ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69), `8384449`; it includes the topic columns of PR #68, which was closed without merge). No Claude review of #69 is recorded; live screens not verified. Formulas of the semester and year «сер.» are not given.
+- T-105: contract (PR #62), database (PR #67, applied 2026-12-27) and app part MERGED ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69), `8384449`; it includes the topic columns of PR #68, which was closed without merge). Claude reviewed #69 on 2026-12-28: topic grades count lessons not yet held, see [T-115](tasks/T-115.md). Live screens not verified. Formulas of the semester and year «сер.» are not given.
 - D16 (journal grid on phone and PC): [T-113](tasks/T-113.md) and [T-114](tasks/T-114.md) ACCEPTED and merged ([PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`); checked by Claude in demo mode, not on a real phone or with live data.
 - T-112 DONE: contract v1.5 merged.
 - Term names no longer carry «[ДЕМО]»: «I семестр», «II семестр» (owner's request, 2026-12-27).
