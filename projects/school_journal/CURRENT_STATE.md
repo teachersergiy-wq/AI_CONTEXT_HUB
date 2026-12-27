@@ -2,11 +2,12 @@
 
 **Last updated:** 2026-12-27 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-110 (PR #64, squash `894d385`), including T-100, T-101, the PC quick-entry grid (T-106), plan-inherited work types (T-107, T-109) and settings with themes (T-108); contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + sections 13 and 14) plus `docs/DATA_CONTRACT_T-097.md` and `docs/DATA_CONTRACT_T-105.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-110 (PR #64, squash `894d385`), including T-100, T-101, the PC quick-entry grid (T-106), plan-inherited work types (T-107, T-109) and settings with themes (T-108). The data contract is `DATA_CONTRACT.md` **v1.5 ACCEPTED** (PR #66, 2026-12-27) plus `docs/DATA_CONTRACT_T-097.md` and `docs/DATA_CONTRACT_T-105.md` in the app repository.
 
 **Open now:**
-- T-105: contract [PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62) MERGED 2026-12-27. The owner's answers are in `docs/DATA_CONTRACT_T-105.md`, which wins over section 14 and 4.21–4.23. No open question blocks the migration. `DATA_CONTRACT.md` text is still outdated (marked PROPOSED): see [T-112](tasks/T-112.md). Migration (Grok) and app part PLANNED.
+- T-105: contract DONE (PR #62, #66). Next: migration by Grok (not blocked), then the app part.
 - T-111 (journal list and larger grid, D14): PR #65 open, not yet reviewed.
+- T-112 (document alignment) DONE.
 - T-110 DONE: PR #64 merged. Pages deploy and the live screens are not verified.
 - T-109 DONE (PR #63, `913625d`, migration applied 2026-12-27).
 - T-108 DONE (PR #61). The owner has not approved the palettes yet.
