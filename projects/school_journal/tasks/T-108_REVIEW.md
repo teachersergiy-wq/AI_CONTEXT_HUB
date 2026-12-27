@@ -13,4 +13,4 @@ Still open after that: 360 / ≥1024 px check and the owner's approval of the pa
 
 Both blockers are fixed. CI is green; Claude read the new commit and did not run tests or a browser. Changing the date or semester of the weekly schedule now also asks before dropping edits (closes the T-102 follow-up).
 
-Not merged: waits for the owner's «зливай №61». After merge: check 360 / ≥1024 px in the live app and approve the palettes.
+**Merged** 2026-12-27 on the owner's «зливай»: squash `4ceddb7`. Still open: check 360 / ≥1024 px, sign-out and sign-in in the live app; approve the palettes.
