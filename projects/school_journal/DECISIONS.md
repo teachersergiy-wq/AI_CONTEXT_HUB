@@ -187,3 +187,8 @@
 **Decision:** manual values for «Зошит», «Повед.», «Д/З» and «Тема» override calculated values. Calculated values are grey; the teacher's values are black and bold. Clearing a manual value restores the calculated one. All four use the 1–12 scale.
 **Scope:** fixed formulas first, formula editor later. «Пропуски» counts «н» within each semester. N = 0 leaves calculated topic cells empty. The first topic of the year starts at the first journal lesson; a topic crossing semesters continues from the previous control work.
 **Decided by:** owner, 2026-12-27. D14 remains the start/week/journal decision. Owner accepted DATA_CONTRACT v1.5 on 2026-12-27.
+
+## 2026-12-28 — D16: One journal grid for phone and PC
+**Decision:** (1) the phone shows dates and continuous lesson numbers as on the PC; (2) month-by-month view is removed, the grid scrolls horizontally and opens with the first not-yet-held lesson at the right edge; (3) semester, quick-entry icon and export icon move into the «Журнали / клас / предмет» line, on phone and PC; (4) the grid hint text and the «Показати майбутні» switch are removed. Accepted with Claude's proposals: topic, semester and year columns are shown on the phone too; the quick-entry icon appears on the phone only together with its touch panel.
+**Tasks:** T-113, T-114.
+**Decided by:** owner.

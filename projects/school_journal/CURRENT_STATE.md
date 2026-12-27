@@ -1,11 +1,12 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-27 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-28 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-105 database part (PR #67, squash `4191ba4`); app part up to T-111 (PR #65, squash `f00b84a`). The data contract is `DATA_CONTRACT.md` v1.5 (PR #66) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-105 database part (PR #67, squash `4191ba4`); app part up to T-105 (PR #69, squash `8384449`). The data contract is `DATA_CONTRACT.md` v1.5 (PR #66) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-105: contract (PR #62) and database (PR #67) DONE; migration applied 2026-12-27. App part (Codex/ChatGPT) PLANNED.
+- T-105: contract (PR #62), database (PR #67, applied 2026-12-27) and app part MERGED ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69), `8384449`; it includes the topic columns of PR #68, which was closed without merge). No Claude review of #69 is recorded; live screens not verified. Formulas of the semester and year «сер.» are not given.
+- D16 (journal grid on phone and PC): [T-113](tasks/T-113.md), [T-114](tasks/T-114.md) PLANNED.
 - T-112 DONE: contract v1.5 merged.
 - Term names no longer carry «[ДЕМО]»: «I семестр», «II семестр» (owner's request, 2026-12-27).
 - T-111 DONE: PR #65 merged 2026-12-27 (208/208 tests run by Claude before the merge). The Pages deploy and the look at 360px/≥1024px are not verified.

@@ -19,8 +19,8 @@ Operating rules: `WORKFLOW.md`. Task board: `TASKS.md`.
 ## Architecture (decided)
 - Platform: PWA, mobile-first.
 - Backend: Supabase (Postgres, Auth, RLS), a **separate** Supabase project in the owner's Supabase organization `pnpmwnmaxvnsgtlgsema`. Never share it with tutor-calendar, multiplication-practice or the Hub public context API.
-- Code repository: `teachersergiy-wq/school_journal` (private). Grok and ChatGPT may commit to it directly.
-- Hosting of the PWA: not decided (T-006); must be free.
+- Code repository: `teachersergiy-wq/school_journal` (public). `main` requires pull requests.
+- Hosting of the PWA: GitHub Pages via Actions, `https://teachersergiy-wq.github.io/school_journal/` (free).
 - The old Python desktop gradebook (`journal_gui.py`, "Етап 9") is a source of requirements only, not the base of the new app.
 
 ## Constraint: fully free
