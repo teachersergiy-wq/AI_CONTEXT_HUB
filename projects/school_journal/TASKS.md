@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-28 (T-105 app merged; T-113, T-114 added).
+Last updated: 2026-12-28 (T-113 merged and accepted).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -18,7 +18,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **DONE** (PR #60, `26acd09`); [T-105](tasks/T-105.md) summary columns — contract **[PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62) merged 2026-12-27**; database part DONE (PR #67), app part merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)).
 
-**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — **DONE** ([PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65), `f00b84a`). [T-112](tasks/T-112.md) document sync — **DONE** ([PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66)). [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part: merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)), review not recorded. **Next:** [T-113](tasks/T-113.md), then [T-114](tasks/T-114.md) (D16). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — **DONE** ([PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65), `f00b84a`). [T-112](tasks/T-112.md) document sync — **DONE** ([PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66)). [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part: merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)), review not recorded. [T-113](tasks/T-113.md) — **ACCEPTED** ([PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`). **Next:** [T-114](tasks/T-114.md) (D16). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner: check T-110 on the live app (week cards on the phone, bottom «Тиждень», setup badge, theme cycle).
@@ -67,5 +67,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-110](tasks/T-110.md) | ChatGPT / Codex | Start screen, week view, setup badge, theme cycle | **DONE** — PR #64, squash `894d385` |
 | [T-111](tasks/T-111.md) | ChatGPT / Codex | Journal list and larger grid | **DONE** — PR #65, squash `f00b84a` |
 | [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **DONE** — app PR #66, Hub PR #32 |
-| [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **REVIEW** — app PR #70, CI passed |
-| [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone | **PLANNED** — after T-113 |
+| [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **ACCEPTED** — [PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`, merged |
+| [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone, narrow column headers | **PLANNED** — next |
