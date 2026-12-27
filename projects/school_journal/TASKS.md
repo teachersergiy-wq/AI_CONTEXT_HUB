@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-27 04:05 (T-106 ACCEPTED by Claude, PR #59; awaiting owner smoke test and merge signal).
+Last updated: 2026-12-27 04:14 (T-107 PR #60, CI green, awaiting review).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -16,9 +16,9 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **DONE** — [PR #57](https://github.com/teachersergiy-wq/school_journal/pull/57), `cd00a65`. Contract section 13 merged (PR #52, `40feeea`).
 
-**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **IN PROGRESS** (`codex/T-107`); [T-105](tasks/T-105.md) summary columns PLANNED.
+**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **REVIEW** (PR #60, CI green); [T-105](tasks/T-105.md) summary columns PLANNED.
 
-**Application queue (ChatGPT or Codex):** 1) T-106 DONE (PR #59, `514fc65`); 2) T-107 IN PROGRESS (`codex/T-107`); 3) T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** 1) T-106 DONE (PR #59, `514fc65`); 2) T-107 REVIEW (PR #60, CI green); 3) T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export excludes cancelled and replaced lessons but includes future ones (empty columns; on the PC the default range is the semester).
@@ -58,3 +58,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
 | [T-104](tasks/T-104.md) | ChatGPT / Codex | Compact desktop journal grid | **DONE** — PR #58 `6de4909` |
 | [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **DONE** — PR #59, `514fc65`
+| [T-107](tasks/T-107.md) | ChatGPT / Codex | Work type from lesson plan | **REVIEW** — PR #60, CI green |
