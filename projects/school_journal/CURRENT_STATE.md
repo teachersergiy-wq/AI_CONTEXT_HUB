@@ -1,15 +1,16 @@
 # Current State — School Journal
 
-**Last updated:** 2026-12-27 04:07 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
+**Last updated:** 2026-12-27 04:24 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-104 (PR #58, `6de4909`), including T-100 and T-101; contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-106 (PR #59, squash `514fc65`), including T-100, T-101 and the PC quick-entry grid; contract section 13 merged (PR #52). The data contract is `DATA_CONTRACT.md` (v1.4 + section 13) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
 
 **Open now:**
-- T-106 (PC quick journal entry) ACCEPTED by Claude: [PR #59](https://github.com/teachersergiy-wq/school_journal/pull/59), `codex/T-106`, `e2dac9d`; CI green, `mergeable_state: clean`, no schema changes. Not yet merged — live Supabase writes untested, owner smoke test at ≥1024px still pending.
+- T-107 (work type inherited from the lesson plan) ACCEPTED by Claude: [PR #60](https://github.com/teachersergiy-wq/school_journal/pull/60), `codex/T-107`, `e15aae9`; CI green, `mergeable_state: clean`, no schema changes. Not yet merged — awaiting owner's «зливай» signal.
+- T-106 (PC quick journal entry) merged into `main` (squash `514fc65`). Live Supabase writes through the quick-entry UI and the owner's ≥1024px smoke test are still not exercised/verified.
 - T-101 (semesters/non-working days/bells) DONE: PR #55 merged (`d331789`). 141/141 tests run locally on `main`; Pages deploy and the screen on the live app not checked by Claude.
 - T-102 (weekly schedule) DONE: PR #54 (applied) and PR #56 merged. The screen on the live app and a `set_weekly_schedule` call through the Data API are not verified.
 - T-103 (setup wizard) DONE: PR #57 merged (`cd00a65`). The live app is not verified.
-- PC journal grid (D13): T-104 (compact grid) DONE (PR #58 merged, `6de4909`; the live app is not verified), T-106 (quick entry) ACCEPTED pending merge, T-105 (summary columns) PLANNED.
+- PC journal grid (D13): T-104 (compact grid) DONE (PR #58 merged, `6de4909`), T-106 (quick entry) DONE (merged `514fc65`), T-107 (work type from plan) ACCEPTED pending merge, T-105 (summary columns) PLANNED.
 - Urgent: semester II starts 2027-01-11; its weekly schedule and non-working days were not entered at the last check (2026-12-26 22:31). Both can now be entered in the app.
 - Owner still needs to browser-test T-100 screens at 360px and ≥1024px; whether a deactivated student disappears from the lesson window and journal grid is not verified.
 - Next coordinator: start with `HANDOFF_CLAUDE.md`.
@@ -25,7 +26,7 @@
 
 ## Database (checked by Claude, 2026-12-26)
 - Project `school_jurnal_supabase`, ref `jhvlgjjpwtxpxmshdqza`, Free, `eu-west-2`. The old project `dtpyvyedcptdkdsowmco` is lost (`MIGRATION_TO_NEW_SUPABASE.md`).
-- 27 migrations; the last is `20261226090000_t102_set_weekly_schedule` (applied 2026-12-26 on the owner's signal «застосовуй»). T-106 (PR #59) makes no migration changes.
+- 27 migrations; the last is `20261226090000_t102_set_weekly_schedule` (applied 2026-12-26 on the owner's signal «застосовуй»). T-106 (merged) and T-107 (PR #60) make no migration changes.
 - `set_weekly_schedule`: SECURITY INVOKER; `authenticated` can execute, `anon` cannot. `supabase/tests/t102_set_weekly_schedule.sql` passed in a rolled-back transaction; schedule rows unchanged (hash compared). A call through the Data API (with `safeupdate`) has not been tested.
 - Security Advisor: only the leaked-password warning.
 - `get_day_schedule` and `get_week_schedule` return every lesson of the date; `anon` cannot execute them (checked 2026-12-25).
@@ -40,6 +41,7 @@
 
 ## Not verified
 - T-106 live Supabase writes (quick journal entry) and owner's ≥1024px smoke test.
+- T-107: home and week screens (`get_day_schedule`/`get_week_schedule`) do not yet show the plan-inherited work type — out of scope for that card.
 - Behavioural Row-Level Security re-run (T-023B).
 - SQL test files `t072_lessons.sql`, `t094_replacements.sql` and `t097_outside_schedule.sql`.
 - Two-teacher isolation (T-050).
