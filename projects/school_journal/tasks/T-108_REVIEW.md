@@ -8,3 +8,9 @@ CI is green. Review by reading the diff and `weekly-schedule-ui.js`; contrast co
 Required: fixes plus behaviour tests (unsaved grid → confirm). Accepted otherwise: light theme values unchanged, settings links and return flow, sign-out flow (from the code).
 
 Still open after that: 360 / ≥1024 px check and the owner's approval of the palettes.
+
+## Round 2 (head `d381023`): ACCEPTED
+
+Both blockers are fixed. CI is green; Claude read the new commit and did not run tests or a browser. Changing the date or semester of the weekly schedule now also asks before dropping edits (closes the T-102 follow-up).
+
+Not merged: waits for the owner's «зливай №61». After merge: check 360 / ≥1024 px in the live app and approve the palettes.
