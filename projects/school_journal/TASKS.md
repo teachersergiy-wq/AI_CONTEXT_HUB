@@ -16,9 +16,9 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Setup forms (D11, 2026-12-26):** T-100 — **DONE**, PR #53. [T-101](tasks/T-101.md) — DONE, [PR #55](https://github.com/teachersergiy-wq/school_journal/pull/55). [T-102](tasks/T-102.md) — **DONE**, PR #54 and #56 (`28fa59c`). [T-103](tasks/T-103.md) (wizard) **DONE** — [PR #57](https://github.com/teachersergiy-wq/school_journal/pull/57), `cd00a65`. Contract section 13 merged (PR #52, `40feeea`).
 
-**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **ACCEPTED** (PR #59) — awaiting owner smoke test and «зливай»; [T-107](tasks/T-107.md) work type from the plan PLANNED; [T-105](tasks/T-105.md) summary columns PLANNED.
+**PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan PLANNED; [T-105](tasks/T-105.md) summary columns PLANNED.
 
-**Application queue (ChatGPT or Codex):** 1) T-106 ACCEPTED, awaiting owner merge signal (PR #59); 2) T-107, after T-106 is merged; 3) T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** 1) T-106 DONE (PR #59, `514fc65`); 2) T-107, after T-106 is merged; 3) T-105 app part (after its contract and database parts). Later stages: `UI_REQUIREMENTS.md`.
 
 **Open small items (not blocking):**
 - Owner decision needed: CSV export excludes cancelled and replaced lessons but includes future ones (empty columns; on the PC the default range is the semester).
@@ -57,4 +57,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-102](tasks/T-102.md) | Part 1: Grok; Part 2: ChatGPT/Codex | Weekly schedule grid | Part 1 **DONE** — PR #54, applied; part 2 **DONE** — PR #56 merged |
 | [T-043](tasks/T-043.md) | Grok (PR opened by ChatGPT) | Free backup/export | **DONE** — PR #43 squash `7e039dd`; weekly run confirmed green 23.12.2026 |
 | [T-104](tasks/T-104.md) | ChatGPT / Codex | Compact desktop journal grid | **DONE** — PR #58 `6de4909` |
-| [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **ACCEPTED** — PR #59, awaiting owner smoke test and merge signal |
+| [T-106](tasks/T-106.md) | ChatGPT / Codex | PC quick journal entry | **DONE** — PR #59, `514fc65`
