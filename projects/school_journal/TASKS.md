@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-29 (T-116 and T-117 planned).
+Last updated: 2026-12-29 (T-116 in progress; T-117 planned).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -20,7 +20,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — **DONE** ([PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65), `f00b84a`). [T-112](tasks/T-112.md) document sync — **DONE** ([PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66)). [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part: merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)), review not recorded. [T-113](tasks/T-113.md) — **ACCEPTED** ([PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`). [T-114](tasks/T-114.md) — **ACCEPTED** ([PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`); D16 is implemented. Later stages: `UI_REQUIREMENTS.md`.
 
-**Navigation (owner, 2026-12-29):** [T-116](tasks/T-116.md) journal tabs and shared context — PLANNED; then [T-117](tasks/T-117.md) previous/next — PLANNED, after T-116.
+**Navigation (owner, 2026-12-29):** [T-116](tasks/T-116.md) journal tabs and shared context — IN PROGRESS (`codex/T-116`); then [T-117](tasks/T-117.md) previous/next — PLANNED, after T-116.
 
 **Open small items (not blocking):**
 - Owner: check T-110 on the live app (week cards on the phone, bottom «Тиждень», setup badge, theme cycle).
@@ -72,5 +72,5 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **ACCEPTED** — [PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`, merged |
 | [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone, narrow column headers | **ACCEPTED** — [PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`, merged |
 | [T-115](tasks/T-115.md) | ChatGPT / Codex | Topic grades must ignore lessons not yet held | **ACCEPTED** — [PR #72](https://github.com/teachersergiy-wq/school_journal/pull/72), `20bfce7`, merged |
-| [T-116](tasks/T-116.md) | ChatGPT / Codex | Journal tabs and shared context | PLANNED |
+| [T-116](tasks/T-116.md) | ChatGPT / Codex | Journal tabs and shared context | **IN PROGRESS** — `codex/T-116` |
 | [T-117](tasks/T-117.md) | ChatGPT / Codex | Previous/next for lessons and students | PLANNED — after T-116 |
