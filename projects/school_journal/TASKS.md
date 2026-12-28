@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-28 (T-115 added after the review of PR #69).
+Last updated: 2026-12-28 (T-115 merged and accepted).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -69,4 +69,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **DONE** — app PR #66, Hub PR #32 |
 | [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **ACCEPTED** — [PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`, merged |
 | [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone, narrow column headers | **ACCEPTED** — [PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`, merged |
-| [T-115](tasks/T-115.md) | ChatGPT / Codex | Topic grades must ignore lessons not yet held | **REVIEW** — app PR #72, CI passed |
+| [T-115](tasks/T-115.md) | ChatGPT / Codex | Topic grades must ignore lessons not yet held | **ACCEPTED** — [PR #72](https://github.com/teachersergiy-wq/school_journal/pull/72), `20bfce7`, merged |
