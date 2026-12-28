@@ -69,4 +69,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-112](tasks/T-112.md) | Codex | Align documents after T-105 | **DONE** — app PR #66, Hub PR #32 |
 | [T-113](tasks/T-113.md) | ChatGPT / Codex | One journal grid for phone and PC | **ACCEPTED** — [PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`, merged |
 | [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone, narrow column headers | **ACCEPTED** — [PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`, merged |
-| [T-115](tasks/T-115.md) | ChatGPT / Codex | Topic grades must ignore lessons not yet held | **PLANNED** — priority |
+| [T-115](tasks/T-115.md) | ChatGPT / Codex | Topic grades must ignore lessons not yet held | **REVIEW** — app PR #72, CI passed |
