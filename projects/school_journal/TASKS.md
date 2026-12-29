@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-29 (T-116 done; T-117 in progress).
+Last updated: 2026-12-29 (T-117 done; T-118 and T-119 planned).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -10,7 +10,7 @@ Last updated: 2026-12-29 (T-116 done; T-117 in progress).
 ## Next up — check here before starting anything
 Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, applied), T-073 (PR #31, applied), T-091 (PR #32, applied), T-092 (PR #35, applied), T-061b (PR #34), T-061c (PR #37), T-093 (PR #38), T-095 (PR #39), T-094 (PR #36, applied), T-076 (PR #40, applied), T-078 (PR #41, applied and merged), T-081 (PR #42, merged — `DATA_CONTRACT.md` is now **v1.4**), T-043 (PR #43, merged `7e039dd`), T-074 (PR #44), T-075 (PR #45, merged `5c42399`), T-097 (PR #46, #47 applied, #49 merged `ba80393`), T-077 (PR #50, merged `a2e03ad`), T-098 and T-099 (PR #51, merged 2026-12-26), T-100 (PR #53, merged squash `b3ea527`), T-102 part 1 (PR #54, merged `0d9ce79`, applied), T-106 (PR #59, merged `514fc65`), T-107 (PR #60, merged squash `26acd09`), T-108 (PR #61, merged squash `4ceddb7`), T-110 (PR #64, merged squash `894d385`), T-111 (PR #65, merged squash `f00b84a`), T-105 app part (PR #69, merged `8384449`; Claude review not recorded).
 
-**Database queue (Grok):** empty. T-105 migration DONE (PR #67, `4191ba4`, applied 2026-12-27). [T-109](tasks/T-109.md) done, PR #63, applied.
+**Database queue (Grok):** [T-118](tasks/T-118.md) lesson delete guard and restore — PLANNED. T-105 migration DONE (PR #67, `4191ba4`, applied 2026-12-27). [T-109](tasks/T-109.md) done, PR #63, applied.
 
 **Claude queue:** 1) T-023B live run (`t072_lessons.sql`, `t094_replacements.sql`, `rls_checks.sql` in rolled-back transactions, report in `docs/RLS_TEST_REPORT.md`).
 
@@ -20,7 +20,9 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — **DONE** ([PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65), `f00b84a`). [T-112](tasks/T-112.md) document sync — **DONE** ([PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66)). [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part: merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)), review not recorded. [T-113](tasks/T-113.md) — **ACCEPTED** ([PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`). [T-114](tasks/T-114.md) — **ACCEPTED** ([PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`); D16 is implemented. Later stages: `UI_REQUIREMENTS.md`.
 
-**Navigation (owner, 2026-12-29):** [T-116](tasks/T-116.md) journal tabs and shared context — DONE (PR #73, `809dcfa`); [T-117](tasks/T-117.md) previous/next — IN PROGRESS (`codex/T-117`).
+**Navigation (owner, 2026-12-29):** [T-116](tasks/T-116.md) journal tabs and shared context — DONE (PR #73, `809dcfa`); [T-117](tasks/T-117.md) previous/next — DONE (PR #74, `2bbffbf`).
+
+**Data safety (owner, 2026-12-29):** deleting held lessons or lessons with marks is **forbidden**. [T-118](tasks/T-118.md) (Grok) first, then [T-119](tasks/T-119.md) (Codex).
 
 **Open small items (not blocking):**
 - Owner: check T-110 on the live app (week cards on the phone, bottom «Тиждень», setup badge, theme cycle).
@@ -73,4 +75,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-114](tasks/T-114.md) | ChatGPT / Codex | Quick entry panel for the phone, narrow column headers | **ACCEPTED** — [PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`, merged |
 | [T-115](tasks/T-115.md) | ChatGPT / Codex | Topic grades must ignore lessons not yet held | **ACCEPTED** — [PR #72](https://github.com/teachersergiy-wq/school_journal/pull/72), `20bfce7`, merged |
 | [T-116](tasks/T-116.md) | ChatGPT / Codex | Journal tabs and shared context | **DONE** — PR #73, `809dcfa` |
-| [T-117](tasks/T-117.md) | ChatGPT / Codex | Previous/next for lessons and students | **IN PROGRESS** — `codex/T-117` |
+| [T-117](tasks/T-117.md) | ChatGPT / Codex | Previous/next for lessons and students | **DONE** — PR #74, `2bbffbf` |
+| [T-118](tasks/T-118.md) | Grok | Lesson delete guard and restore (database) | PLANNED |
+| [T-119](tasks/T-119.md) | ChatGPT / Codex | Lesson delete guard and restore (app) | PLANNED — after T-118 |
