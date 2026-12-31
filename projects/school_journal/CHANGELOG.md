@@ -1,5 +1,9 @@
 # Changelog — School Journal
 
+## 2026-12-31 — T-120 implementation submitted for review
+- Recorded owner decision D17 and moved T-120 to REVIEW after opening school_journal PR #77.
+- No database migration or existing-data rewrite; CI was pending at handoff.
+
 ## 2026-12-28 — D16 and record sync
 - Hub records aligned with the repository state after the Codex audit (Hub PR #34).
 - D16 recorded; cards T-113 and T-114 added.

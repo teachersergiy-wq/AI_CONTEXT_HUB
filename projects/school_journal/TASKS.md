@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-31 (T-119 DONE, PR #76 merged).
+Last updated: 2026-12-31 (T-119 DONE, T-120 in review).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -78,3 +78,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-117](tasks/T-117.md) | ChatGPT / Codex | Previous/next for lessons and students | **DONE** — PR #74, `2bbffbf` |
 | [T-118](tasks/T-118.md) | Grok | Lesson delete guard and restore (database) | **DONE (applied 2026-12-30)** |
 | [T-119](tasks/T-119.md) | ChatGPT / Codex | Lesson delete guard and restore (app) | **DONE** — PR #76, `25ed722` |
+| [T-120](tasks/T-120.md) | ChatGPT / Codex | Control cell is the weighted control grade in topic average (D17) | **REVIEW** — [app PR #77](https://github.com/teachersergiy-wq/school_journal/pull/77) |
