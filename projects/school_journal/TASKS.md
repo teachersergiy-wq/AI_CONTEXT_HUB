@@ -79,3 +79,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-118](tasks/T-118.md) | Grok | Lesson delete guard and restore (database) | **DONE (applied 2026-12-30)** |
 | [T-119](tasks/T-119.md) | ChatGPT / Codex | Lesson delete guard and restore (app) | **DONE** — PR #76, `25ed722` |
 | [T-120](tasks/T-120.md) | ChatGPT / Codex | Control cell is the weighted control grade in topic average (D17) | **DONE** — PR #77, squash `7d3163c`; Hub PR #39 |
+| [T-121](tasks/T-121.md) | Grok | Lesson homework text; no holding of future lessons (D18) | PLANNED |
+| [T-122](tasks/T-122.md) | ChatGPT / Codex | Lessons screen: header, buttons, add-lesson window (D18) | IN PROGRESS — `codex/T-122` |
+| [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | PLANNED — after T-121, T-122 |
