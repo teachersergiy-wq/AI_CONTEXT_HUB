@@ -2,7 +2,7 @@
 
 ## 2026-12-31 — T-120 implementation submitted for review
 - Recorded owner decision D17 and moved T-120 to REVIEW after opening school_journal PR #77.
-- No database migration or existing-data rewrite; CI was pending at handoff.
+- No database migration or existing-data rewrite; CI passed on app PR #77 (run 52959864315): 252/252 tests; static checks, build and Pages subpath check all green.
 
 ## 2026-12-28 — D16 and record sync
 - Hub records aligned with the repository state after the Codex audit (Hub PR #34).
