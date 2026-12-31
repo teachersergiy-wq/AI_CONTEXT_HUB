@@ -192,3 +192,12 @@
 **Decision:** (1) the phone shows dates and continuous lesson numbers as on the PC; (2) month-by-month view is removed, the grid scrolls horizontally and opens with the first not-yet-held lesson at the right edge; (3) semester, quick-entry icon and export icon move into the «Журнали / клас / предмет» line, on phone and PC; (4) the grid hint text and the «Показати майбутні» switch are removed. Accepted with Claude's proposals: topic, semester and year columns are shown on the phone too; the quick-entry icon appears on the phone only together with its touch panel.
 **Tasks:** T-113, T-114.
 **Decided by:** owner.
+
+
+## 2026-12-31 — D17: Control grade is the journal cell on a control lesson
+**Decision (variant 1):** on a lesson whose effective work type is `control`, the grade in the journal cell is the control grade, regardless of the assessment's `kind`. It receives the control weight W and is excluded from the sum of ordinary lesson grades. If the journal cell is empty, use the first assessment with `kind = 'control'` on that lesson. If the cell and another control assessment outside the cell both exist, use the cell.
+
+**Scope:** no database, schema, existing-record or quick-entry changes. Preserve make-up replacement, absence/unheld control behavior, default W = 1.5, and ordinary lesson calculations.
+
+**Task:** T-120 (ChatGPT / Codex).
+**Decided by:** owner, 2026-12-31.
