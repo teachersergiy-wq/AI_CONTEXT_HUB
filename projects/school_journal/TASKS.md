@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2026-12-30 (T-118 DONE, applied to NEW DB; T-119 IN PROGRESS, PR #76 open).
+Last updated: 2026-12-31 (T-119 DONE, PR #76 merged).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -22,7 +22,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **Navigation (owner, 2026-12-29):** [T-116](tasks/T-116.md) journal tabs and shared context — DONE (PR #73, `809dcfa`); [T-117](tasks/T-117.md) previous/next — DONE (PR #74, `2bbffbf`).
 
-**Data safety (owner, 2026-12-29):** deleting held lessons or lessons with marks is **forbidden**. [T-118](tasks/T-118.md) (Grok) — **DONE (applied 2026-12-30)**; [T-119](tasks/T-119.md) (ChatGPT/Codex) — **IN PROGRESS**, [PR #76](https://github.com/teachersergiy-wq/school_journal/pull/76) open.
+**Data safety (owner, 2026-12-29):** deleting held lessons or lessons with marks is **forbidden**. [T-118](tasks/T-118.md) (Grok) — **DONE (applied 2026-12-30)**; [T-119](tasks/T-119.md) (ChatGPT/Codex) — **DONE** (PR #76, `25ed722`).
 
 **Open small items (not blocking):**
 - Owner: check T-110 on the live app (week cards on the phone, bottom «Тиждень», setup badge, theme cycle).
@@ -77,4 +77,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-116](tasks/T-116.md) | ChatGPT / Codex | Journal tabs and shared context | **DONE** — PR #73, `809dcfa` |
 | [T-117](tasks/T-117.md) | ChatGPT / Codex | Previous/next for lessons and students | **DONE** — PR #74, `2bbffbf` |
 | [T-118](tasks/T-118.md) | Grok | Lesson delete guard and restore (database) | **DONE (applied 2026-12-30)** |
-| [T-119](tasks/T-119.md) | ChatGPT / Codex | Lesson delete guard and restore (app) | **IN PROGRESS** — `codex/T-119`, [PR #76](https://github.com/teachersergiy-wq/school_journal/pull/76) |
+| [T-119](tasks/T-119.md) | ChatGPT / Codex | Lesson delete guard and restore (app) | **DONE** — PR #76, `25ed722` |
