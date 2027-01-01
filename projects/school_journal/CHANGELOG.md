@@ -1,3 +1,7 @@
+## 2027-01-01 — D19 / T-125 submitted for review
+- Recorded D19 and started T-125 on `codex/T-125`; added the app implementation as [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81).
+- CI and visual verification pending; no merge or database/schema changes.
+
 # Changelog — School Journal
 
 ## 2026-12-31 — T-120 implementation submitted for review
