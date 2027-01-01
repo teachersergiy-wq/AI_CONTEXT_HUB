@@ -17,6 +17,7 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - [ ] Check the weekly schedule screen (T-102) in the live app.
 - [x] D19 (2027-01-01): semester and annual «сер.» formulas and presentation rules decided; see `DECISION_D19.md`.
 - [x] T-125: merged ([school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), `dd2d941`, 2027-01-01). Visual check not performed (owner rule 2026-12-25).
+- [ ] T-126: app implementation submitted for review ([PR #83](https://github.com/teachersergiy-wq/school_journal/pull/83)); CI passed. Browser verification at 360px/1280px remains unavailable.
 
 - [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
 
