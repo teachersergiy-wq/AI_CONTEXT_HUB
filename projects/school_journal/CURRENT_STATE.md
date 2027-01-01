@@ -5,6 +5,7 @@
 **Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. App `main` includes T-127 (PR #84, squash `f55c2085872ae6bc01bca833d4358596d574dd0d`, 2027-01-01); CI #508 passed. GitHub Pages deployment #75 succeeded on merge commit `f55c208`. The data contract on `main` is v1.7.
 
 **Open now:**
+- T-128 remains in REVIEW on app PR #86 (open, not merged). REWORK fixes for draft preservation, post-pointer/touch caret restoration, and stale lesson-save responses are pushed to `codex/T-128` at `50657e80d8982b9c781011d8972b35f816f09bb1`; CI #514 passed (298/298 tests, static checks, build and Pages subpath). See [task handoff](tasks/T-128.md). No schema changes.
 - T-127 DONE: [review](tasks/T-127_REVIEW.md); [school_journal PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84) squash-merged as `f55c2085872ae6bc01bca833d4358596d574dd0d`. CI #508 passed (static checks, unit tests, build and Pages subpath). GitHub Pages deployment #75 succeeded on merge commit `f55c208`. No database/schema changes.
 - T-126 ACCEPTED and merged: [school_journal PR #83](https://github.com/teachersergiy-wq/school_journal/pull/83), squash `a9578f8`.
 - D19 (2027-01-01) defines semester and annual averages. T-125 DONE: [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81) merged after Claude's review; CI passed. Visual checks at 360px/1280px, the Pages deploy and live screens are not verified. No database/schema changes.
