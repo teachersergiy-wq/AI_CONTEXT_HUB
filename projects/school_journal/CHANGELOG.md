@@ -1,7 +1,7 @@
 ## 2027-01-01 — T-127 DONE; T-126 and T-127 merged
 - T-126 app PR #83 squash-merged to `main` (`a9578f8`).
 - T-127 accepted per `tasks/T-127_REVIEW.md`; app PR #84 squash-merged to `main` as `f55c2085872ae6bc01bca833d4358596d574dd0d`.
-- CI #508 on the merged PR head passed (static checks, unit tests, build and Pages subpath). GitHub Pages deployment after merge is being verified.
+- CI #508 on the merged PR head passed (static checks, unit tests, build and Pages subpath). GitHub Pages deployment #75 succeeded on merge commit `f55c208`.
 
 ## 2027-01-01 — T-125 REWORK
 - Applied tolerant average truncation, separated manual summary input from calculated placeholder, and skipped no-op summary writes.
