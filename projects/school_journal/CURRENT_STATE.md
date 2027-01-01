@@ -2,10 +2,10 @@
 
 **Last updated:** 2027-01-01 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. Code merged up to T-105 database part (PR #67, squash `4191ba4`); app part up to T-115 (PR #72, squash `20bfce7`). The data contract is `DATA_CONTRACT.md` v1.5 (PR #66) plus `docs/DATA_CONTRACT_T-097.md` in the app repository.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. App `main` is merged through T-123 (PR #80, 2027-01-01); the data contract on `main` is v1.6. Proposed v1.7 and T-125 implementation are under review in school_journal PR #81.
 
 **Open now:**
-- D19 (2027-01-01) defines semester and annual averages. T-125 app implementation is in progress on `codex/T-125`; [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81) is open. CI passed on [run #491](https://github.com/teachersergiy-wq/school_journal/actions/runs/53133896826) (static checks, unit tests, build and Pages subpath); visual checks remain pending. No database/schema changes.
+- D19 (2027-01-01) defines semester and annual averages. T-125 app implementation is under review on `codex/T-125`; [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81) is open. CI passed on [run #491](https://github.com/teachersergiy-wq/school_journal/actions/runs/53133896826) (static checks, unit tests, build and Pages subpath); visual checks remain pending. No database/schema changes.
 - T-105: contract (PR #62), database (PR #67, applied 2026-12-27) and app part MERGED ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69), `8384449`; it includes the topic columns of PR #68, which was closed without merge). Claude reviewed #69 on 2026-12-28: the defect found (topic grades counted lessons not yet held) is fixed by [T-115](tasks/T-115.md) ([PR #72](https://github.com/teachersergiy-wq/school_journal/pull/72), `20bfce7`). Live screens not verified. Semester and year «сер.» formulas were subsequently defined by owner decision D19 (2027-01-01).
 - D16 (journal grid on phone and PC): [T-113](tasks/T-113.md) and [T-114](tasks/T-114.md) ACCEPTED and merged ([PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`); checked by Claude in demo mode, not on a real phone or with live data.
 - T-112 DONE: contract v1.5 merged.
