@@ -7,4 +7,4 @@
 **Decided by:** owner.
 
 ## Реєстри
-D18 внесено до `DECISIONS.md`, а T-121–T-123 — до `TASKS.md` (2027-01-01). T-121 і T-122 виконані (DONE); T-123 — PLANNED.
+D18 внесено до `DECISIONS.md`, а T-121–T-123 — до `TASKS.md` (2027-01-01). T-121, T-122 і T-123 виконані (DONE).
