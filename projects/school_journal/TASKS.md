@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2027-01-01 (T-123 DONE, PR #80 merged; T-124 added).
+Last updated: 2027-01-01 (T-123 DONE; T-125 IN PROGRESS, app PR #81 open; T-124 remains PLANNED).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -18,7 +18,7 @@ Already DONE, do **not** redo: T-033 (PR #33), T-064 (PR #30), T-072 (PR #29, ap
 
 **PC journal (D13, 2026-12-27):** [T-104](tasks/T-104.md) compact grid **DONE** (PR #58, `6de4909`); [T-106](tasks/T-106.md) quick entry **DONE** (PR #59, `514fc65`); [T-107](tasks/T-107.md) work type from the plan **DONE** (PR #60, `26acd09`); [T-105](tasks/T-105.md) summary columns — contract **[PR #62](https://github.com/teachersergiy-wq/school_journal/pull/62) merged 2026-12-27**; database part DONE (PR #67), app part merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)).
 
-**Application queue (ChatGPT or Codex):** [T-111](tasks/T-111.md) (D14) — **DONE** ([PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65), `f00b84a`). [T-112](tasks/T-112.md) document sync — **DONE** ([PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66)). [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part: merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)), review not recorded. [T-113](tasks/T-113.md) — **ACCEPTED** ([PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`). [T-114](tasks/T-114.md) — **ACCEPTED** ([PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`); D16 is implemented. Later stages: `UI_REQUIREMENTS.md`.
+**Application queue (ChatGPT or Codex):** [T-125](tasks/T-125.md) — **IN PROGRESS**, app [PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), D19; CI pending.  [T-111](tasks/T-111.md) (D14) — **DONE** ([PR #65](https://github.com/teachersergiy-wq/school_journal/pull/65), `f00b84a`). [T-112](tasks/T-112.md) document sync — **DONE** ([PR #66](https://github.com/teachersergiy-wq/school_journal/pull/66)). [T-110](tasks/T-110.md) start screen and week view — **DONE** (PR #64, `894d385`). T-105 app part: merged ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69)), review not recorded. [T-113](tasks/T-113.md) — **ACCEPTED** ([PR #70](https://github.com/teachersergiy-wq/school_journal/pull/70), `9b1155a`). [T-114](tasks/T-114.md) — **ACCEPTED** ([PR #71](https://github.com/teachersergiy-wq/school_journal/pull/71), `e63c955`); D16 is implemented. Later stages: `UI_REQUIREMENTS.md`.
 
 **Navigation (owner, 2026-12-29):** [T-116](tasks/T-116.md) journal tabs and shared context — DONE (PR #73, `809dcfa`); [T-117](tasks/T-117.md) previous/next — DONE (PR #74, `2bbffbf`).
 
@@ -82,6 +82,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-121](tasks/T-121.md) | Grok | Lesson homework text; no holding of future lessons (D18) | **DONE** — PR #78 `094790e`, applied 2027-01-01 |
 | [T-122](tasks/T-122.md) | ChatGPT / Codex | Lessons screen: header, buttons, add-lesson window (D18) | **DONE** — [app PR #79](https://github.com/teachersergiy-wq/school_journal/pull/79), merged `3b7e985`; CI 256/256, demo check at 360px and 1280px |
 | [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | **DONE** — [app PR #80](https://github.com/teachersergiy-wq/school_journal/pull/80), merged `554c135`; CI 269/269, demo check at 360px and 1280px |
-| [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **IN PROGRESS** — `codex/T-125` |
+| [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **IN PROGRESS** — `codex/T-125`, [app PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81) |
 
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | PLANNED |
