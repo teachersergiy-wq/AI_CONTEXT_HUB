@@ -1,3 +1,12 @@
+## 2027-01-01 — T-125 REWORK
+- Applied tolerant average truncation, separated manual summary input from calculated placeholder, and skipped no-op summary writes.
+- Moved annual lesson loading into the summary error boundary so a failed fetch does not block the journal grid.
+- Regression tests added; CI run #53135661629 passed. Visual checks at 360px/1280px in three themes remain pending.
+
+## 2027-01-01 — D19 / T-125 submitted for review
+- Recorded D19 and started T-125 on `codex/T-125`; added the app implementation as [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81).
+- CI passed (run #491: static checks, unit tests, build and Pages subpath). Visual verification remains pending; no merge or database/schema changes.
+
 # Changelog — School Journal
 
 ## 2026-12-31 — T-120 implementation submitted for review

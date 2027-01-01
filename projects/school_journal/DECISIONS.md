@@ -206,3 +206,18 @@
 **Decision:** власник подав ТЗ і прийняв («далі») пропозиції Claude: (1) домашнє завдання — текст, заданий на уроці, редагується в рядку списку; (2) повернути в заплановані можна лише урок без позначок (правила D6 і T-118 чинні); (3) майбутній урок не можна позначити проведеним; (4) список показує вибраний семестр; (5) з додаткових позначок у рядку лишаються «дод.»/«зам.», на телефоні допускаються два рядки; (6) дублі заголовків прибираються на всіх вкладках журналу.
 **Tasks:** T-121, T-122, T-123.
 **Decided by:** owner.
+
+
+## 2027-01-01 — D19: Семестрові та річні середні оцінки
+**Decision:**
+- Semester I columns: «Пропуски», «сер. І семестр», «І семестр».
+- Semester II columns: «Пропуски», «сер. ІІ семестр», «ІІ семестр», «сер. рік», «сер. тем. рік», «Рік».
+- Semester average is the weighted average of topic grades, weights 0.95, 1.00, 1.05, 1.10… (step 0.05), restarting at 0.95 each semester. Use teacher-entered topic grade, otherwise calculated topic grade. A calculated topic grade counts only after the control lesson is held; a manually entered topic grade counts immediately. A topic belongs to the semester in which its control lesson is held. A topic without a grade is skipped and the next topic takes its weight.
+- If at least 3 topics are missing in a semester (only topics with a held control lesson count), the semester average and default semester grade are empty; manual entry remains possible.
+- Annual semester average = (semester I × 1 + semester II × 1.05) / 2.05 using entered semester grades, otherwise calculated grades. If either semester grade is missing, annual average and default annual grade are empty.
+- Annual topic average is the simple average of all topic grades, with no increasing weights; it is empty if either semester has at least 3 missing topics.
+- «І семестр», «ІІ семестр», «Рік» and «Тема» default to the corresponding exact average rounded once to an integer (0.5 up, minimum 1). Average columns display two decimal places by truncation, not rounding (e.g. 3.4999 → 3.49).
+- Average columns use a font 15% smaller. Entered grades are black/bold; calculated grades are grey/regular, at the same size. Topic blocks and columns expanded by «Тема» use a light-grey background with corresponding darker readable calculated values in dark and colour themes.
+**Scope:** no database or schema changes; implement calculations and presentation in the app and keep mock repository behaviour identical.
+**Task:** T-125 (ChatGPT / Codex).
+**Decided by:** owner, 2027-01-01.
