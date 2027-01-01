@@ -1,3 +1,8 @@
+## 2027-01-01 — T-128 REWORK fixes submitted for review
+- Fixed the three findings in app PR #86: preserve student-form drafts on lesson-homework save, restore the template caret after native pointer/touch placement, and prevent stale save responses from updating another lesson.
+- Added behavioral tests for draft preservation, caret restoration, and stale/matching lesson save responses.
+- CI #514 passed on `50657e80d8982b9c781011d8972b35f816f09bb1`: 298/298 tests, static checks, build and Pages subpath. PR #86 remains open and unmerged.
+
 ## 2027-01-01 — T-127 DONE; T-126 and T-127 merged
 - T-126 app PR #83 squash-merged to `main` (`a9578f8`).
 - T-127 accepted per `tasks/T-127_REVIEW.md`; app PR #84 squash-merged to `main` as `f55c2085872ae6bc01bca833d4358596d574dd0d`.
