@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2027-01-01 (T-125 DONE, app PR #81 merged `dd2d941`; T-124 remains PLANNED).
+Last updated: 2027-01-01 (T-124 IN PROGRESS, app branch `codex/T-124` from `dd2d941`).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -84,4 +84,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | **DONE** — [app PR #80](https://github.com/teachersergiy-wq/school_journal/pull/80), merged `554c135`; CI 269/269, demo check at 360px and 1280px |
 | [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **DONE** — [app PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), squash `dd2d941` |
 
-| [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | PLANNED |
+| [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **IN PROGRESS** — app branch `codex/T-124` from `dd2d941` |
