@@ -1,3 +1,9 @@
+## 2027-01-01 — T-128 REWORK 2
+- Persisted lesson-scoped homework save errors in state so they remain visible after the lesson form re-renders.
+- Successful saves update the matching `s.lessons` item by ID regardless of the active screen; the open form prefers `d.lesson.homeworkText`.
+- Added tests for both behaviors and for draft restoration using the real `captureLessonDrafts` / `restoreLessonDrafts` functions.
+- CI #519 passed on `7b2d75627b2474f8b5572c124c7b5f686530476f`: 302/302 tests, static checks, build and Pages subpath. PR #86 remains open and unmerged.
+
 ## 2027-01-01 — T-128 REWORK fixes submitted for review
 - Fixed the three findings in app PR #86: preserve student-form drafts on lesson-homework save, restore the template caret after native pointer/touch placement, and prevent stale save responses from updating another lesson.
 - Added behavioral tests for draft preservation, caret restoration, and stale/matching lesson save responses.
