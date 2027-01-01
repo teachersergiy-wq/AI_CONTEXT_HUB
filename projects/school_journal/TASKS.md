@@ -84,6 +84,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | **DONE** — [app PR #80](https://github.com/teachersergiy-wq/school_journal/pull/80), merged `554c135`; CI 269/269, demo check at 360px and 1280px |
 | [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **DONE** — [app PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), squash `dd2d941` |
 | [T-126](tasks/T-126.md) | ChatGPT / Codex | Topic, semester and year grades +10% font without changing cell dimensions | **ACCEPTED** — [review](tasks/T-126_REVIEW.md); app PR #83 squash-merged `a9578f8` |
-| [T-127](tasks/T-127.md) | ChatGPT / Codex | Term column labels, absent-cell borders, footer font (D20) | **ACCEPTED** — [review](tasks/T-127_REVIEW.md); [app PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84), rebased onto `main`; CI rerun pending |
+| [T-127](tasks/T-127.md) | ChatGPT / Codex | Term column labels, absent-cell borders, footer font (D20) | **ACCEPTED** — [review](tasks/T-127_REVIEW.md); [app PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84), rebased onto `main`; CI #508 passed |
 
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
