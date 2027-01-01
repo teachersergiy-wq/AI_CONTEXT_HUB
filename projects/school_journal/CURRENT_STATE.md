@@ -2,7 +2,7 @@
 
 **Last updated:** 2027-01-01 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. App `main` is merged through T-125 (PR #81, `dd2d941`, 2027-01-01); the data contract on `main` is v1.7.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. App `main` is merged through T-124 (PR #82, `f0d8c37`, 2027-01-01; browser check not performed); the data contract on `main` is v1.7.
 
 **Open now:**
 - D19 (2027-01-01) defines semester and annual averages. T-125 DONE: [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81) merged after Claude's review; CI passed. Visual checks at 360px/1280px, the Pages deploy and live screens are not verified. No database/schema changes.
