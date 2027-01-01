@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2027-01-01 (T-123 DONE, PR #80 merged).
+Last updated: 2027-01-01 (T-123 DONE, PR #80 merged; T-124 added).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -82,3 +82,4 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-121](tasks/T-121.md) | Grok | Lesson homework text; no holding of future lessons (D18) | **DONE** — PR #78 `094790e`, applied 2027-01-01 |
 | [T-122](tasks/T-122.md) | ChatGPT / Codex | Lessons screen: header, buttons, add-lesson window (D18) | **DONE** — [app PR #79](https://github.com/teachersergiy-wq/school_journal/pull/79), merged `3b7e985`; CI 256/256, demo check at 360px and 1280px |
 | [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | **DONE** — [app PR #80](https://github.com/teachersergiy-wq/school_journal/pull/80), merged `554c135`; CI 269/269, demo check at 360px and 1280px |
+| [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | PLANNED |
