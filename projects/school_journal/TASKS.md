@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2027-01-01 (T-126 and T-127 merged; app CI #508 and GitHub Pages deployment #75 passed).
+Last updated: 2027-01-01 (T-127 merged; T-128 PR #86 open for review, CI #512 passed).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -85,6 +85,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **DONE** — [app PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), squash `dd2d941` |
 | [T-126](tasks/T-126.md) | ChatGPT / Codex | Topic, semester and year grades +10% font without changing cell dimensions | **ACCEPTED** — [review](tasks/T-126_REVIEW.md); app PR #83 squash-merged `a9578f8` |
 | [T-127](tasks/T-127.md) | ChatGPT / Codex | Term column labels, absent-cell borders, footer font (D20) | **DONE** — [review](tasks/T-127_REVIEW.md); [app PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84), squash `f55c208`; CI #508 passed |
-| [T-128](tasks/T-128.md) | ChatGPT / Codex | Homework field in lesson window (D20) | **IN PROGRESS** — `codex/T-128` from `f55c208` |
+| [T-128](tasks/T-128.md) | ChatGPT / Codex | Homework field in lesson window (D20) | **REVIEW** — [app PR #86](https://github.com/teachersergiy-wq/school_journal/pull/86); CI #512 passed; 360px/1280px visual checks pending |
 
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
