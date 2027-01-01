@@ -82,4 +82,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-121](tasks/T-121.md) | Grok | Lesson homework text; no holding of future lessons (D18) | **DONE** — PR #78 `094790e`, applied 2027-01-01 |
 | [T-122](tasks/T-122.md) | ChatGPT / Codex | Lessons screen: header, buttons, add-lesson window (D18) | **DONE** — [app PR #79](https://github.com/teachersergiy-wq/school_journal/pull/79), merged `3b7e985`; CI 256/256, demo check at 360px and 1280px |
 | [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | **DONE** — [app PR #80](https://github.com/teachersergiy-wq/school_journal/pull/80), merged `554c135`; CI 269/269, demo check at 360px and 1280px |
+| [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **IN PROGRESS** — `codex/T-125` |
+
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | PLANNED |
