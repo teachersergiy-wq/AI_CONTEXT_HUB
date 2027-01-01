@@ -88,6 +88,6 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-127 REWORK](tasks/T-127.md#rework) | ChatGPT / Codex | Average footer headings and buttons must match footer typography | **DONE** — [app PR #87](https://github.com/teachersergiy-wq/school_journal/pull/87), merged `703cd57`; CI #528 passed (303/303); demo font check at 360px/1280px |
 | [T-128](tasks/T-128.md) | ChatGPT / Codex | Homework field in lesson window (D20) | **DONE** — [app PR #86](https://github.com/teachersergiy-wq/school_journal/pull/86), merged `ae48dd0`; CI #519 passed, 302/302 tests |
 | [T-129](tasks/T-129.md) | ChatGPT / Codex | List of grades behind each average (D20) | **PLANNED** |
-| [T-130](tasks/T-130.md) | ChatGPT / Codex | Complete offline file list in the service worker | **PLANNED** |
+| [T-130](tasks/T-130.md) | ChatGPT / Codex | Complete offline file list in the service worker | **IN PROGRESS** — `codex/T-130` |
 
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
