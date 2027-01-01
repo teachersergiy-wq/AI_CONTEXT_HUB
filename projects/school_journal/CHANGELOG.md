@@ -1,3 +1,9 @@
+## 2027-01-01 — T-126 submitted for review
+
+- Opened [school_journal PR #83](https://github.com/teachersergiy-wq/school_journal/pull/83) from `codex/T-126`.
+- Only editable thematic, semester and annual grade values were enlarged by 10%: 15.4px through 1023px, 19.8px from 1024px. Cell geometry and unrelated/average values are unchanged.
+- CSS regression checks, static checks, unit tests, build and Pages subpath passed (CI run #504). Browser checks at 360px and 1280px were not performed because no browser session was available. No database/schema changes.
+
 ## 2027-01-01 — T-125 REWORK
 - Applied tolerant average truncation, separated manual summary input from calculated placeholder, and skipped no-op summary writes.
 - Moved annual lesson loading into the summary error boundary so a failed fetch does not block the journal grid.
