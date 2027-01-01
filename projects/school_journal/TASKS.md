@@ -85,6 +85,7 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **DONE** — [app PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), squash `dd2d941` |
 | [T-126](tasks/T-126.md) | ChatGPT / Codex | Topic, semester and year grades +10% font without changing cell dimensions | **ACCEPTED** — [review](tasks/T-126_REVIEW.md); app PR #83 squash-merged `a9578f8` |
 | [T-127](tasks/T-127.md) | ChatGPT / Codex | Term column labels, absent-cell borders, footer font (D20) | **DONE** — [review](tasks/T-127_REVIEW.md); [app PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84), squash `f55c208`; CI #508 passed |
+| [T-127 REWORK](tasks/T-127.md#rework) | ChatGPT / Codex | Average footer headings and buttons must match footer typography | **IN PROGRESS** — `codex/T-127-rework`, based on app `main` `ae48dd0` |
 | [T-128](tasks/T-128.md) | ChatGPT / Codex | Homework field in lesson window (D20) | **REVIEW** — REWORK 2 fixes pushed to [app PR #86](https://github.com/teachersergiy-wq/school_journal/pull/86); CI #519 passed, 302/302 tests; demo layout checked at 360px/1280px |
 
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
