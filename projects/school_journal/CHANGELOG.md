@@ -1,6 +1,6 @@
 ## 2027-01-01 — T-127 ACCEPTED; T-126 merged
 - T-126 app PR #83 squash-merged to `main` (`a9578f8`).
-- T-127 accepted per `tasks/T-127_REVIEW.md`; app PR #84 rebased onto the updated app `main` and remains open/unmerged. CI on the rebased head is pending.
+- T-127 accepted per `tasks/T-127_REVIEW.md`; app PR #84 rebased onto the updated app `main` and remains open/unmerged. CI #508 on the rebased head passed (static checks, unit tests, build and Pages subpath).
 
 ## 2027-01-01 — T-125 REWORK
 - Applied tolerant average truncation, separated manual summary input from calculated placeholder, and skipped no-op summary writes.
