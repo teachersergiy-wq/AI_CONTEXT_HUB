@@ -2,10 +2,10 @@
 
 **Last updated:** 2027-01-01 (Europe/Kyiv). Only the present state is kept here; earlier versions are in git history.
 
-**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. App `main` includes T-127 (PR #84, squash `f55c2085872ae6bc01bca833d4358596d574dd0d`, 2027-01-01); CI #508 passed. GitHub Pages deployment verification is pending. The data contract on `main` is v1.7.
+**Status:** the class journal runs against the Supabase project `jhvlgjjpwtxpxmshdqza`. App `main` includes T-127 (PR #84, squash `f55c2085872ae6bc01bca833d4358596d574dd0d`, 2027-01-01); CI #508 passed. GitHub Pages deployment #75 succeeded on merge commit `f55c208`. The data contract on `main` is v1.7.
 
 **Open now:**
-- T-127 DONE: [review](tasks/T-127_REVIEW.md); [school_journal PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84) squash-merged as `f55c2085872ae6bc01bca833d4358596d574dd0d`. CI #508 passed (static checks, unit tests, build and Pages subpath). GitHub Pages deployment after merge is being verified. No database/schema changes.
+- T-127 DONE: [review](tasks/T-127_REVIEW.md); [school_journal PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84) squash-merged as `f55c2085872ae6bc01bca833d4358596d574dd0d`. CI #508 passed (static checks, unit tests, build and Pages subpath). GitHub Pages deployment #75 succeeded on merge commit `f55c208`. No database/schema changes.
 - T-126 ACCEPTED and merged: [school_journal PR #83](https://github.com/teachersergiy-wq/school_journal/pull/83), squash `a9578f8`.
 - D19 (2027-01-01) defines semester and annual averages. T-125 DONE: [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81) merged after Claude's review; CI passed. Visual checks at 360px/1280px, the Pages deploy and live screens are not verified. No database/schema changes.
 - T-105: contract (PR #62), database (PR #67, applied 2026-12-27) and app part MERGED ([PR #69](https://github.com/teachersergiy-wq/school_journal/pull/69), `8384449`; it includes the topic columns of PR #68, which was closed without merge). Claude reviewed #69 on 2026-12-28: the defect found (topic grades counted lessons not yet held) is fixed by [T-115](tasks/T-115.md) ([PR #72](https://github.com/teachersergiy-wq/school_journal/pull/72), `20bfce7`). Live screens not verified. Semester and year «сер.» formulas were subsequently defined by owner decision D19 (2027-01-01).
