@@ -82,6 +82,7 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-121](tasks/T-121.md) | Grok | Lesson homework text; no holding of future lessons (D18) | **DONE** — PR #78 `094790e`, applied 2027-01-01 |
 | [T-122](tasks/T-122.md) | ChatGPT / Codex | Lessons screen: header, buttons, add-lesson window (D18) | **DONE** — [app PR #79](https://github.com/teachersergiy-wq/school_journal/pull/79), merged `3b7e985`; CI 256/256, demo check at 360px and 1280px |
 | [T-123](tasks/T-123.md) | ChatGPT / Codex | Lessons screen: list, homework, status (D18) | **DONE** — [app PR #80](https://github.com/teachersergiy-wq/school_journal/pull/80), merged `554c135`; CI 269/269, demo check at 360px and 1280px |
+| [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
 | [T-125](tasks/T-125.md) | ChatGPT / Codex | Semester and annual averages, summary columns (D19) | **DONE** — [app PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81), squash `dd2d941` |
 | [T-126](tasks/T-126.md) | ChatGPT / Codex | Topic, semester and year grades +10% font without changing cell dimensions | **ACCEPTED** — [review](tasks/T-126_REVIEW.md); app PR #83 squash-merged `a9578f8` |
 | [T-127](tasks/T-127.md) | ChatGPT / Codex | Term column labels, absent-cell borders, footer font (D20) | **DONE** — [review](tasks/T-127_REVIEW.md); [app PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84), squash `f55c208`; CI #508 passed |
@@ -90,4 +91,3 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-129](tasks/T-129.md) | ChatGPT / Codex | List of grades behind each average (D20) | **PLANNED** |
 | [T-130](tasks/T-130.md) | ChatGPT / Codex | Complete offline file list in the service worker | **PLANNED** |
 
-| [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
