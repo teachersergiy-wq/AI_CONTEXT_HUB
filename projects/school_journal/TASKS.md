@@ -2,7 +2,7 @@
 
 Priority: **class journal first**, attendance and meals second. Everything must be free. Single user for now, ready for several teachers; repository stays public.
 Status legend: PLANNED, IN PROGRESS, REVIEW, ACCEPTED, REWORK, BLOCKED, DEFERRED, DONE, PARTIAL.
-Last updated: 2027-01-02 (T-129 review corrections committed to PR #89; awaiting CI and browser verification).
+Last updated: 2027-01-02 (T-129 merged via app PR #89; latest CI #544 passed).
 **Old vs new database:** dates marked "OLD DB" were achieved on the lost project `dtpyvyedcptdkdsowmco` and do not prove anything for the new project. "NEW DB" marks what was confirmed on `jhvlgjjpwtxpxmshdqza`.
 
 **Browser checks (owner, 2026-12-25):** treat as done; defects will be handled if found. Earlier "manual check pending" notes are closed.
@@ -87,7 +87,7 @@ Full historical rows for Phases 0–4 and the Schedule table remain as last revi
 | [T-127](tasks/T-127.md) | ChatGPT / Codex | Term column labels, absent-cell borders, footer font (D20) | **DONE** — [review](tasks/T-127_REVIEW.md); [app PR #84](https://github.com/teachersergiy-wq/school_journal/pull/84), squash `f55c208`; CI #508 passed |
 | [T-127 REWORK](tasks/T-127.md#rework) | ChatGPT / Codex | Average footer headings and buttons must match footer typography | **DONE** — [app PR #87](https://github.com/teachersergiy-wq/school_journal/pull/87), merged `703cd57`; CI #528 passed (303/303); demo font check at 360px/1280px |
 | [T-128](tasks/T-128.md) | ChatGPT / Codex | Homework field in lesson window (D20) | **DONE** — [app PR #86](https://github.com/teachersergiy-wq/school_journal/pull/86), merged `ae48dd0`; CI #519 passed, 302/302 tests |
-| [T-129](tasks/T-129.md) | ChatGPT / Codex | List of grades behind each average (D20) | **REVIEW** — [app PR #89](https://github.com/teachersergiy-wq/school_journal/pull/89); valid semester average no longer displays empty-data reason; regression tests added |
+| [T-129](tasks/T-129.md) | ChatGPT / Codex | List of grades behind each average (D20) | **DONE** — [app PR #89](https://github.com/teachersergiy-wq/school_journal/pull/89), squash `6d297df`; latest CI #544 passed; browser checks at 360px/1280px pending |
 | [T-130](tasks/T-130.md) | ChatGPT / Codex | Complete offline file list in the service worker | **DONE** — [app PR #88](https://github.com/teachersergiy-wq/school_journal/pull/88), squash `49f72c0`; CI 305/305 passed; browser offline reload not manually verified |
 
 | [T-124](tasks/T-124.md) | ChatGPT / Codex | Planned list: table header overlaps the first row | **DONE** — [app PR #82](https://github.com/teachersergiy-wq/school_journal/pull/82), squash `f0d8c37`; CI passed, browser check not performed |
