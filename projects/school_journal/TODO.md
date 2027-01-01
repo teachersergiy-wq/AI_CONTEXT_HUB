@@ -2,7 +2,7 @@
 
 Open items only. Task statuses are in `TASKS.md`; the earlier list is in git history.
 
-**Last updated:** 2026-12-27
+**Last updated:** 2027-01-01
 
 ## Owner
 - [ ] Decide whether CSV export should include cancelled, replaced and future lessons.
@@ -15,7 +15,8 @@ Open items only. Task statuses are in `TASKS.md`; the earlier list is in git his
 - 2026-12-26: 5 leftover trial lessons in status cancelled/replaced (04.12, 07.12, 12.12, 13.12×2) deleted directly in the database at the owner's request — there is no delete action anywhere in the app for a lesson once it is cancelled or replaced (see the Quality item below).
 
 - [ ] Check the weekly schedule screen (T-102) in the live app.
-- [ ] T-105: formulas for semester and year «сер.» have not been given; this is not blocking. Semester I has priority, semester II can wait until February.
+- [x] D19 (2027-01-01): semester and annual «сер.» formulas and presentation rules decided; see `DECISION_D19.md`.
+- [ ] T-125: app implementation submitted as [school_journal PR #81](https://github.com/teachersergiy-wq/school_journal/pull/81); CI and visual verification pending.
 
 - [ ] (Recheck: 909 plan topics in total on 2026-12-26.) Semester I: 105 plan topics for 48 lessons (algebra 8) — the list looks like a year plan; the owner decides whether part moves to semester II.
 
